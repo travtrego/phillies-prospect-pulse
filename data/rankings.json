@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T18:15:11.317Z",
+  "updatedAt": "2026-11-29T18:42:53.557Z",
   "methodology": {
     "scouting": 30,
     "performance": 25,
@@ -138,15 +138,15 @@
       "position": "3B",
       "affiliate": "Lehigh Valley IronPigs",
       "level": "AAA",
-      "score": 56.5,
-      "previousRank": 7,
+      "score": 56.4,
+      "previousRank": 6,
       "rank": 6,
-      "change": 1,
+      "change": 0,
       "components": {
         "scouting": 12,
         "performance": 17.5,
         "ageLevel": 7.5,
-        "sentiment": 10.5,
+        "sentiment": 10.4,
         "movement": 4,
         "risk": 5
       },
@@ -163,9 +163,9 @@
       "affiliate": "Lehigh Valley IronPigs",
       "level": "AAA",
       "score": 56.3,
-      "previousRank": 6,
+      "previousRank": 7,
       "rank": 7,
-      "change": -1,
+      "change": 0,
       "components": {
         "scouting": 12,
         "performance": 17.8,
@@ -221,9 +221,8 @@
         "movement": 4,
         "risk": 5
       },
-      "mediaMentions": 1,
+      "mediaMentions": 0,
       "reasons": [
-        "1 recent media mention",
         "Advanced to AA"
       ]
     },
@@ -234,9 +233,9 @@
       "affiliate": "Lehigh Valley IronPigs",
       "level": "AAA",
       "score": 53.9,
-      "previousRank": 11,
+      "previousRank": 10,
       "rank": 10,
-      "change": 1,
+      "change": 0,
       "components": {
         "scouting": 12,
         "performance": 15.2,
@@ -258,9 +257,9 @@
       "affiliate": "Jersey Shore BlueClaws",
       "level": "A+",
       "score": 53.8,
-      "previousRank": 10,
+      "previousRank": 11,
       "rank": 11,
-      "change": -1,
+      "change": 0,
       "components": {
         "scouting": 12,
         "performance": 16.4,
@@ -275,39 +274,15 @@
       ]
     },
     {
-      "playerId": 680994,
-      "player": "Nick Biddison",
-      "position": "IF",
-      "affiliate": "Lehigh Valley IronPigs",
-      "level": "AAA",
-      "score": 53.7,
-      "previousRank": 14,
-      "rank": 12,
-      "change": 2,
-      "components": {
-        "scouting": 12,
-        "performance": 13,
-        "ageLevel": 7.5,
-        "sentiment": 10,
-        "movement": 6.2,
-        "risk": 5
-      },
-      "mediaMentions": 0,
-      "reasons": [
-        "Promoted to AAA",
-        "Advanced to AAA"
-      ]
-    },
-    {
       "playerId": 664129,
       "player": "Geoff Hartlieb",
       "position": "P",
       "affiliate": "Lehigh Valley IronPigs",
       "level": "AAA",
       "score": 53.6,
-      "previousRank": 16,
-      "rank": 13,
-      "change": 3,
+      "previousRank": 13,
+      "rank": 12,
+      "change": 1,
       "components": {
         "scouting": 12,
         "performance": 15,
@@ -329,9 +304,9 @@
       "affiliate": "Jersey Shore BlueClaws",
       "level": "A+",
       "score": 53.6,
-      "previousRank": 13,
-      "rank": 14,
-      "change": -1,
+      "previousRank": 14,
+      "rank": 13,
+      "change": 1,
       "components": {
         "scouting": 12,
         "performance": 16.2,
@@ -343,6 +318,30 @@
       "mediaMentions": 0,
       "reasons": [
         "Promoted to High-A"
+      ]
+    },
+    {
+      "playerId": 680994,
+      "player": "Nick Biddison",
+      "position": "IF",
+      "affiliate": "Lehigh Valley IronPigs",
+      "level": "AAA",
+      "score": 53.6,
+      "previousRank": 12,
+      "rank": 14,
+      "change": -2,
+      "components": {
+        "scouting": 12,
+        "performance": 13,
+        "ageLevel": 7.5,
+        "sentiment": 10,
+        "movement": 6.1,
+        "risk": 5
+      },
+      "mediaMentions": 0,
+      "reasons": [
+        "Promoted to AAA",
+        "Advanced to AAA"
       ]
     },
     {
@@ -375,21 +374,21 @@
       "position": "SS",
       "affiliate": "Reading Fightin Phils",
       "level": "AA",
-      "score": 53.4,
-      "previousRank": 12,
+      "score": 53.5,
+      "previousRank": 16,
       "rank": 16,
-      "change": -4,
+      "change": 0,
       "components": {
         "scouting": 12,
         "performance": 16.9,
         "ageLevel": 6.4,
-        "sentiment": 9.1,
+        "sentiment": 9.2,
         "movement": 4,
         "risk": 5
       },
-      "mediaMentions": 22,
+      "mediaMentions": 23,
       "reasons": [
-        "22 recent media mentions",
+        "23 recent media mentions",
         "Strong positive prospect coverage",
         "Material negative recent coverage",
         "Advanced to AA"
@@ -474,7 +473,7 @@
       "position": "P",
       "affiliate": "Jersey Shore BlueClaws",
       "level": "A+",
-      "score": 53.1,
+      "score": 53,
       "previousRank": 20,
       "rank": 20,
       "change": 0,
@@ -483,7 +482,7 @@
         "performance": 15.5,
         "ageLevel": 5.3,
         "sentiment": 10,
-        "movement": 5.3,
+        "movement": 5.2,
         "risk": 5
       },
       "mediaMentions": 0,
@@ -612,7 +611,7 @@
       "position": "SS",
       "affiliate": "Jersey Shore BlueClaws",
       "level": "A+",
-      "score": 51.5,
+      "score": 51.4,
       "previousRank": 26,
       "rank": 26,
       "change": 0,
@@ -621,7 +620,7 @@
         "performance": 13.9,
         "ageLevel": 5.3,
         "sentiment": 10,
-        "movement": 5.3,
+        "movement": 5.2,
         "risk": 5
       },
       "mediaMentions": 1,
@@ -660,9 +659,9 @@
       "affiliate": "Jersey Shore BlueClaws",
       "level": "A+",
       "score": 51.1,
-      "previousRank": 29,
+      "previousRank": 28,
       "rank": 28,
-      "change": 1,
+      "change": 0,
       "components": {
         "scouting": 12,
         "performance": 14.6,
@@ -683,9 +682,9 @@
       "affiliate": "Reading Fightin Phils",
       "level": "AA",
       "score": 51,
-      "previousRank": 28,
+      "previousRank": 29,
       "rank": 29,
-      "change": -1,
+      "change": 0,
       "components": {
         "scouting": 12,
         "performance": 12.5,
@@ -701,29 +700,6 @@
       ]
     },
     {
-      "playerId": 807737,
-      "player": "TJayy Walton",
-      "position": "LF",
-      "affiliate": "Jersey Shore BlueClaws",
-      "level": "A+",
-      "score": 51,
-      "previousRank": 30,
-      "rank": 30,
-      "change": 0,
-      "components": {
-        "scouting": 12,
-        "performance": 13.4,
-        "ageLevel": 5.3,
-        "sentiment": 10,
-        "movement": 5.3,
-        "risk": 5
-      },
-      "mediaMentions": 0,
-      "reasons": [
-        "Promoted to High-A"
-      ]
-    },
-    {
       "playerId": 800179,
       "player": "Nolan Beltran",
       "position": "SS",
@@ -731,8 +707,8 @@
       "level": "A",
       "score": 50.9,
       "previousRank": 31,
-      "rank": 31,
-      "change": 0,
+      "rank": 30,
+      "change": 1,
       "components": {
         "scouting": 12,
         "performance": 15.7,
@@ -754,8 +730,8 @@
       "level": "AAA",
       "score": 50.9,
       "previousRank": 32,
-      "rank": 32,
-      "change": 0,
+      "rank": 31,
+      "change": 1,
       "components": {
         "scouting": 12,
         "performance": 12.4,
@@ -770,12 +746,35 @@
       ]
     },
     {
+      "playerId": 807737,
+      "player": "TJayy Walton",
+      "position": "LF",
+      "affiliate": "Jersey Shore BlueClaws",
+      "level": "A+",
+      "score": 50.9,
+      "previousRank": 30,
+      "rank": 32,
+      "change": -2,
+      "components": {
+        "scouting": 12,
+        "performance": 13.4,
+        "ageLevel": 5.3,
+        "sentiment": 10,
+        "movement": 5.2,
+        "risk": 5
+      },
+      "mediaMentions": 0,
+      "reasons": [
+        "Promoted to High-A"
+      ]
+    },
+    {
       "playerId": 701320,
       "player": "Camron Hill",
       "position": "P",
       "affiliate": "Jersey Shore BlueClaws",
       "level": "A+",
-      "score": 50.7,
+      "score": 50.6,
       "previousRank": 33,
       "rank": 33,
       "change": 0,
@@ -784,7 +783,7 @@
         "performance": 14,
         "ageLevel": 5.3,
         "sentiment": 10,
-        "movement": 4.4,
+        "movement": 4.3,
         "risk": 5
       },
       "mediaMentions": 0,
@@ -833,9 +832,8 @@
         "movement": 4.2,
         "risk": 5
       },
-      "mediaMentions": 1,
+      "mediaMentions": 0,
       "reasons": [
-        "1 recent media mention",
         "Promoted to Single-A"
       ]
     },
@@ -1031,9 +1029,9 @@
       "affiliate": "Reading Fightin Phils",
       "level": "AA",
       "score": 49.3,
-      "previousRank": 45,
+      "previousRank": 44,
       "rank": 44,
-      "change": 1,
+      "change": 0,
       "components": {
         "scouting": 12,
         "performance": 11.6,
@@ -1055,9 +1053,9 @@
       "affiliate": "Reading Fightin Phils",
       "level": "AA",
       "score": 49.3,
-      "previousRank": 46,
+      "previousRank": 45,
       "rank": 45,
-      "change": 1,
+      "change": 0,
       "components": {
         "scouting": 12,
         "performance": 11.9,
@@ -1078,9 +1076,9 @@
       "affiliate": "Clearwater Threshers",
       "level": "A",
       "score": 49.3,
-      "previousRank": 44,
+      "previousRank": 46,
       "rank": 46,
-      "change": -2,
+      "change": 0,
       "components": {
         "scouting": 12,
         "performance": 13.5,
@@ -1147,7 +1145,7 @@
       "position": "SS",
       "affiliate": "Clearwater Threshers",
       "level": "A",
-      "score": 49,
+      "score": 48.9,
       "previousRank": 49,
       "rank": 49,
       "change": 0,
@@ -1156,7 +1154,7 @@
         "performance": 12.5,
         "ageLevel": 4.2,
         "sentiment": 10,
-        "movement": 5.3,
+        "movement": 5.2,
         "risk": 5
       },
       "mediaMentions": 0,
@@ -1285,7 +1283,7 @@
       "position": "P",
       "affiliate": "Jersey Shore BlueClaws",
       "level": "A+",
-      "score": 48.5,
+      "score": 48.4,
       "previousRank": 55,
       "rank": 55,
       "change": 0,
@@ -1294,7 +1292,7 @@
         "performance": 11.5,
         "ageLevel": 5.3,
         "sentiment": 10,
-        "movement": 4.7,
+        "movement": 4.6,
         "risk": 5
       },
       "mediaMentions": 0,
@@ -1333,9 +1331,9 @@
       "affiliate": "Lehigh Valley IronPigs",
       "level": "AAA",
       "score": 48,
-      "previousRank": 60,
+      "previousRank": 57,
       "rank": 57,
-      "change": 3,
+      "change": 0,
       "components": {
         "scouting": 12,
         "performance": 9.4,
@@ -1351,38 +1349,15 @@
       ]
     },
     {
-      "playerId": 844295,
-      "player": "Jack Hopko",
-      "position": "OF",
-      "affiliate": "Clearwater Threshers",
-      "level": "A",
-      "score": 48,
-      "previousRank": 57,
-      "rank": 58,
-      "change": -1,
-      "components": {
-        "scouting": 12,
-        "performance": 11.5,
-        "ageLevel": 4.2,
-        "sentiment": 10,
-        "movement": 5.3,
-        "risk": 5
-      },
-      "mediaMentions": 0,
-      "reasons": [
-        "Promoted to Single-A"
-      ]
-    },
-    {
       "playerId": 686404,
       "player": "Wuilfredo Antunez",
       "position": "RF",
       "affiliate": "Lehigh Valley IronPigs",
       "level": "AAA",
       "score": 48,
-      "previousRank": 58,
-      "rank": 59,
-      "change": -1,
+      "previousRank": 59,
+      "rank": 58,
+      "change": 1,
       "components": {
         "scouting": 12,
         "performance": 7.5,
@@ -1404,9 +1379,9 @@
       "affiliate": "Reading Fightin Phils",
       "level": "AA",
       "score": 47.9,
-      "previousRank": 59,
-      "rank": 60,
-      "change": -1,
+      "previousRank": 60,
+      "rank": 59,
+      "change": 1,
       "components": {
         "scouting": 12,
         "performance": 10.5,
@@ -1418,6 +1393,29 @@
       "mediaMentions": 0,
       "reasons": [
         "Advanced to AA"
+      ]
+    },
+    {
+      "playerId": 844295,
+      "player": "Jack Hopko",
+      "position": "OF",
+      "affiliate": "Clearwater Threshers",
+      "level": "A",
+      "score": 47.9,
+      "previousRank": 58,
+      "rank": 60,
+      "change": -2,
+      "components": {
+        "scouting": 12,
+        "performance": 11.5,
+        "ageLevel": 4.2,
+        "sentiment": 10,
+        "movement": 5.2,
+        "risk": 5
+      },
+      "mediaMentions": 0,
+      "reasons": [
+        "Promoted to Single-A"
       ]
     },
     {
@@ -1491,7 +1489,7 @@
       "position": "P",
       "affiliate": "Reading Fightin Phils",
       "level": "AA",
-      "score": 47.8,
+      "score": 47.7,
       "previousRank": 64,
       "rank": 64,
       "change": 0,
@@ -1500,7 +1498,7 @@
         "performance": 8.2,
         "ageLevel": 6.4,
         "sentiment": 10,
-        "movement": 6.2,
+        "movement": 6.1,
         "risk": 5
       },
       "mediaMentions": 0,
@@ -1578,38 +1576,14 @@
       ]
     },
     {
-      "playerId": 700582,
-      "player": "Gabe Craig",
-      "position": "P",
-      "affiliate": "Jersey Shore BlueClaws",
-      "level": "A+",
-      "score": 47.2,
-      "previousRank": 68,
-      "rank": 68,
-      "change": 0,
-      "components": {
-        "scouting": 12,
-        "performance": 10.1,
-        "ageLevel": 5.3,
-        "sentiment": 10.1,
-        "movement": 4.7,
-        "risk": 5
-      },
-      "mediaMentions": 1,
-      "reasons": [
-        "1 recent media mention",
-        "Promoted to High-A"
-      ]
-    },
-    {
       "playerId": 807276,
       "player": "Dante Nori",
       "position": "OF",
       "affiliate": "Reading Fightin Phils",
       "level": "AA",
       "score": 47.1,
-      "previousRank": 70,
-      "rank": 69,
+      "previousRank": 69,
+      "rank": 68,
       "change": 1,
       "components": {
         "scouting": 12,
@@ -1626,15 +1600,39 @@
       ]
     },
     {
+      "playerId": 700582,
+      "player": "Gabe Craig",
+      "position": "P",
+      "affiliate": "Jersey Shore BlueClaws",
+      "level": "A+",
+      "score": 47.1,
+      "previousRank": 68,
+      "rank": 69,
+      "change": -1,
+      "components": {
+        "scouting": 12,
+        "performance": 10.1,
+        "ageLevel": 5.3,
+        "sentiment": 10.1,
+        "movement": 4.6,
+        "risk": 5
+      },
+      "mediaMentions": 1,
+      "reasons": [
+        "1 recent media mention",
+        "Promoted to High-A"
+      ]
+    },
+    {
       "playerId": 685319,
       "player": "Braydon Tucker",
       "position": "P",
       "affiliate": "Reading Fightin Phils",
       "level": "AA",
       "score": 47,
-      "previousRank": 69,
+      "previousRank": 70,
       "rank": 70,
-      "change": -1,
+      "change": 0,
       "components": {
         "scouting": 12,
         "performance": 9.6,
@@ -1687,9 +1685,8 @@
         "movement": 6.1,
         "risk": 5
       },
-      "mediaMentions": 1,
+      "mediaMentions": 0,
       "reasons": [
-        "1 recent media mention",
         "Promoted to AA",
         "Advanced to AA"
       ]
@@ -1745,9 +1742,9 @@
       "affiliate": "FCL Phillies",
       "level": "Rookie",
       "score": 46.2,
-      "previousRank": 76,
+      "previousRank": 75,
       "rank": 75,
-      "change": 1,
+      "change": 0,
       "components": {
         "scouting": 12,
         "performance": 12.5,
@@ -1766,9 +1763,9 @@
       "affiliate": "FCL Phillies",
       "level": "Rookie",
       "score": 46.2,
-      "previousRank": 77,
+      "previousRank": 76,
       "rank": 76,
-      "change": 1,
+      "change": 0,
       "components": {
         "scouting": 12,
         "performance": 12.5,
@@ -1787,9 +1784,9 @@
       "affiliate": "FCL Phillies",
       "level": "Rookie",
       "score": 46.2,
-      "previousRank": 78,
+      "previousRank": 77,
       "rank": 77,
-      "change": 1,
+      "change": 0,
       "components": {
         "scouting": 12,
         "performance": 12.5,
@@ -1808,9 +1805,9 @@
       "affiliate": "FCL Phillies",
       "level": "Rookie",
       "score": 46.2,
-      "previousRank": 79,
+      "previousRank": 78,
       "rank": 78,
-      "change": 1,
+      "change": 0,
       "components": {
         "scouting": 12,
         "performance": 12.5,
@@ -1829,9 +1826,9 @@
       "affiliate": "FCL Phillies",
       "level": "Rookie",
       "score": 46.2,
-      "previousRank": 80,
+      "previousRank": 79,
       "rank": 79,
-      "change": 1,
+      "change": 0,
       "components": {
         "scouting": 12,
         "performance": 12.5,
@@ -1850,9 +1847,9 @@
       "affiliate": "FCL Phillies",
       "level": "Rookie",
       "score": 46.2,
-      "previousRank": 81,
+      "previousRank": 80,
       "rank": 80,
-      "change": 1,
+      "change": 0,
       "components": {
         "scouting": 12,
         "performance": 12.5,
@@ -1871,9 +1868,9 @@
       "affiliate": "FCL Phillies",
       "level": "Rookie",
       "score": 46.2,
-      "previousRank": 82,
+      "previousRank": 81,
       "rank": 81,
-      "change": 1,
+      "change": 0,
       "components": {
         "scouting": 12,
         "performance": 12.5,
@@ -1892,9 +1889,9 @@
       "affiliate": "FCL Phillies",
       "level": "Rookie",
       "score": 46.2,
-      "previousRank": 83,
+      "previousRank": 82,
       "rank": 82,
-      "change": 1,
+      "change": 0,
       "components": {
         "scouting": 12,
         "performance": 12.5,
@@ -1913,9 +1910,9 @@
       "affiliate": "Clearwater Threshers",
       "level": "A",
       "score": 46.2,
-      "previousRank": 75,
+      "previousRank": 83,
       "rank": 83,
-      "change": -8,
+      "change": 0,
       "components": {
         "scouting": 12,
         "performance": 9.4,
@@ -1989,10 +1986,8 @@
         "movement": 4,
         "risk": 5
       },
-      "mediaMentions": 1,
-      "reasons": [
-        "1 recent media mention"
-      ]
+      "mediaMentions": 0,
+      "reasons": []
     },
     {
       "playerId": 823162,
@@ -2090,9 +2085,9 @@
       "affiliate": "Jersey Shore BlueClaws",
       "level": "A+",
       "score": 46,
-      "previousRank": 92,
+      "previousRank": 91,
       "rank": 91,
-      "change": 1,
+      "change": 0,
       "components": {
         "scouting": 12,
         "performance": 9.7,
@@ -2111,9 +2106,9 @@
       "affiliate": "Clearwater Threshers",
       "level": "A",
       "score": 46,
-      "previousRank": 93,
+      "previousRank": 92,
       "rank": 92,
-      "change": 1,
+      "change": 0,
       "components": {
         "scouting": 12,
         "performance": 9.6,
@@ -2134,9 +2129,9 @@
       "affiliate": "Jersey Shore BlueClaws",
       "level": "A+",
       "score": 45.9,
-      "previousRank": 91,
+      "previousRank": 93,
       "rank": 93,
-      "change": -2,
+      "change": 0,
       "components": {
         "scouting": 12,
         "performance": 8.5,
@@ -2221,30 +2216,6 @@
       ]
     },
     {
-      "playerId": 702911,
-      "player": "Tristan Garnett",
-      "position": "P",
-      "affiliate": "Lehigh Valley IronPigs",
-      "level": "AAA",
-      "score": 45.6,
-      "previousRank": 97,
-      "rank": 97,
-      "change": 0,
-      "components": {
-        "scouting": 12,
-        "performance": 5.5,
-        "ageLevel": 7.5,
-        "sentiment": 10,
-        "movement": 5.6,
-        "risk": 5
-      },
-      "mediaMentions": 0,
-      "reasons": [
-        "Promoted to AAA",
-        "Advanced to AAA"
-      ]
-    },
-    {
       "playerId": 813901,
       "player": "Titan Kennedy-Hayes",
       "position": "P",
@@ -2252,8 +2223,8 @@
       "level": "A+",
       "score": 45.5,
       "previousRank": 98,
-      "rank": 98,
-      "change": 0,
+      "rank": 97,
+      "change": 1,
       "components": {
         "scouting": 12,
         "performance": 9.2,
@@ -2266,27 +2237,26 @@
       "reasons": []
     },
     {
-      "playerId": 691330,
-      "player": "Moisés Chace",
+      "playerId": 702911,
+      "player": "Tristan Garnett",
       "position": "P",
       "affiliate": "Lehigh Valley IronPigs",
       "level": "AAA",
-      "score": 45.4,
-      "previousRank": 101,
-      "rank": 99,
-      "change": 2,
+      "score": 45.5,
+      "previousRank": 97,
+      "rank": 98,
+      "change": -1,
       "components": {
         "scouting": 12,
-        "performance": 6.4,
+        "performance": 5.5,
         "ageLevel": 7.5,
-        "sentiment": 10.5,
-        "movement": 4,
+        "sentiment": 10,
+        "movement": 5.5,
         "risk": 5
       },
-      "mediaMentions": 3,
+      "mediaMentions": 0,
       "reasons": [
-        "3 recent media mentions",
-        "Returned to AAA after promotion to MLB",
+        "Promoted to AAA",
         "Advanced to AAA"
       ]
     },
@@ -2297,9 +2267,9 @@
       "affiliate": "Clearwater Threshers",
       "level": "A",
       "score": 45.3,
-      "previousRank": 99,
-      "rank": 100,
-      "change": -1,
+      "previousRank": 100,
+      "rank": 99,
+      "change": 1,
       "components": {
         "scouting": 12,
         "performance": 10.1,
@@ -2314,15 +2284,40 @@
       ]
     },
     {
+      "playerId": 691330,
+      "player": "Moisés Chace",
+      "position": "P",
+      "affiliate": "Lehigh Valley IronPigs",
+      "level": "AAA",
+      "score": 45.3,
+      "previousRank": 99,
+      "rank": 100,
+      "change": -1,
+      "components": {
+        "scouting": 12,
+        "performance": 6.4,
+        "ageLevel": 7.5,
+        "sentiment": 10.4,
+        "movement": 4,
+        "risk": 5
+      },
+      "mediaMentions": 3,
+      "reasons": [
+        "3 recent media mentions",
+        "Returned to AAA after promotion to MLB",
+        "Advanced to AAA"
+      ]
+    },
+    {
       "playerId": 800605,
       "player": "Will Gasparino",
       "position": "OF",
       "affiliate": "Clearwater Threshers",
       "level": "A",
       "score": 45.3,
-      "previousRank": 100,
+      "previousRank": 101,
       "rank": 101,
-      "change": -1,
+      "change": 0,
       "components": {
         "scouting": 12,
         "performance": 8.9,
@@ -2364,7 +2359,7 @@
       "position": "P",
       "affiliate": "Clearwater Threshers",
       "level": "A",
-      "score": 45,
+      "score": 45.1,
       "previousRank": 103,
       "rank": 103,
       "change": 0,
@@ -2372,12 +2367,13 @@
         "scouting": 12,
         "performance": 9.6,
         "ageLevel": 4.2,
-        "sentiment": 10,
+        "sentiment": 10.1,
         "movement": 4.2,
         "risk": 5
       },
-      "mediaMentions": 0,
+      "mediaMentions": 1,
       "reasons": [
+        "1 recent media mention",
         "Promoted to Single-A"
       ]
     },
@@ -2420,9 +2416,8 @@
         "movement": 4.2,
         "risk": 5
       },
-      "mediaMentions": 1,
+      "mediaMentions": 0,
       "reasons": [
-        "1 recent media mention",
         "Promoted to Single-A"
       ]
     },
@@ -2524,9 +2519,9 @@
       "affiliate": "Clearwater Threshers",
       "level": "A",
       "score": 44.1,
-      "previousRank": 111,
+      "previousRank": 110,
       "rank": 110,
-      "change": 1,
+      "change": 0,
       "components": {
         "scouting": 12,
         "performance": 8.7,
@@ -2547,9 +2542,9 @@
       "affiliate": "Clearwater Threshers",
       "level": "A",
       "score": 44.1,
-      "previousRank": 110,
+      "previousRank": 111,
       "rank": 111,
-      "change": -1,
+      "change": 0,
       "components": {
         "scouting": 12,
         "performance": 7.2,
@@ -2581,10 +2576,8 @@
         "movement": 4,
         "risk": 5
       },
-      "mediaMentions": 1,
-      "reasons": [
-        "1 recent media mention"
-      ]
+      "mediaMentions": 0,
+      "reasons": []
     },
     {
       "playerId": 681080,
@@ -2604,8 +2597,9 @@
         "movement": 4,
         "risk": 5
       },
-      "mediaMentions": 0,
+      "mediaMentions": 1,
       "reasons": [
+        "1 recent media mention",
         "Returned to AA after promotion to AAA",
         "Advanced to AA"
       ]
@@ -2771,9 +2765,9 @@
       "affiliate": "Reading Fightin Phils",
       "level": "AA",
       "score": 43,
-      "previousRank": 122,
+      "previousRank": 121,
       "rank": 121,
-      "change": 1,
+      "change": 0,
       "components": {
         "scouting": 12,
         "performance": 5.4,
@@ -2795,9 +2789,9 @@
       "affiliate": "Clearwater Threshers",
       "level": "A",
       "score": 43,
-      "previousRank": 121,
+      "previousRank": 122,
       "rank": 122,
-      "change": -1,
+      "change": 0,
       "components": {
         "scouting": 12,
         "performance": 6.7,
@@ -3039,21 +3033,21 @@
       "reasons": []
     },
     {
-      "playerId": 800171,
-      "player": "Angel Mata",
-      "position": "C",
+      "playerId": 829089,
+      "player": "Romeli Espinosa",
+      "position": "IF",
       "affiliate": "Jersey Shore BlueClaws",
       "level": "A+",
       "score": 42.2,
-      "previousRank": 133,
+      "previousRank": 134,
       "rank": 133,
-      "change": 0,
+      "change": 1,
       "components": {
         "scouting": 12,
-        "performance": 4.6,
+        "performance": 4.5,
         "ageLevel": 5.3,
         "sentiment": 10,
-        "movement": 5.3,
+        "movement": 5.4,
         "risk": 5
       },
       "mediaMentions": 0,
@@ -3062,21 +3056,21 @@
       ]
     },
     {
-      "playerId": 829089,
-      "player": "Romeli Espinosa",
-      "position": "IF",
+      "playerId": 800171,
+      "player": "Angel Mata",
+      "position": "C",
       "affiliate": "Jersey Shore BlueClaws",
       "level": "A+",
-      "score": 42.2,
-      "previousRank": 134,
+      "score": 42.1,
+      "previousRank": 133,
       "rank": 134,
-      "change": 0,
+      "change": -1,
       "components": {
         "scouting": 12,
-        "performance": 4.5,
+        "performance": 4.6,
         "ageLevel": 5.3,
         "sentiment": 10,
-        "movement": 5.4,
+        "movement": 5.2,
         "risk": 5
       },
       "mediaMentions": 0,
@@ -3250,7 +3244,7 @@
       "position": "3B",
       "affiliate": "Clearwater Threshers",
       "level": "A",
-      "score": 41.2,
+      "score": 41.1,
       "previousRank": 142,
       "rank": 142,
       "change": 0,
@@ -3259,7 +3253,7 @@
         "performance": 4.7,
         "ageLevel": 4.2,
         "sentiment": 10,
-        "movement": 5.3,
+        "movement": 5.2,
         "risk": 5
       },
       "mediaMentions": 0,
@@ -3361,7 +3355,7 @@
       "position": "OF",
       "affiliate": "Clearwater Threshers",
       "level": "A",
-      "score": 40.5,
+      "score": 40.4,
       "previousRank": 147,
       "rank": 147,
       "change": 0,
@@ -3370,7 +3364,7 @@
         "performance": 4,
         "ageLevel": 4.2,
         "sentiment": 10,
-        "movement": 5.3,
+        "movement": 5.2,
         "risk": 5
       },
       "mediaMentions": 0,
@@ -3384,7 +3378,7 @@
       "position": "C",
       "affiliate": "Clearwater Threshers",
       "level": "A",
-      "score": 40.5,
+      "score": 40.4,
       "previousRank": 148,
       "rank": 148,
       "change": 0,
@@ -3393,7 +3387,7 @@
         "performance": 4,
         "ageLevel": 4.2,
         "sentiment": 10,
-        "movement": 5.3,
+        "movement": 5.2,
         "risk": 5
       },
       "mediaMentions": 0,
@@ -3484,9 +3478,8 @@
         "movement": 4,
         "risk": 5
       },
-      "mediaMentions": 1,
+      "mediaMentions": 0,
       "reasons": [
-        "1 recent media mention",
         "Returned to Rookie after promotion to A"
       ]
     },
@@ -3639,8 +3632,9 @@
         "movement": 4,
         "risk": 5
       },
-      "mediaMentions": 0,
+      "mediaMentions": 1,
       "reasons": [
+        "1 recent media mention",
         "Returned to Rookie after promotion to A"
       ]
     },
@@ -3662,10 +3656,8 @@
         "movement": 4,
         "risk": 5
       },
-      "mediaMentions": 1,
-      "reasons": [
-        "1 recent media mention"
-      ]
+      "mediaMentions": 0,
+      "reasons": []
     },
     {
       "playerId": 808167,
@@ -3706,10 +3698,8 @@
         "movement": 4,
         "risk": 5
       },
-      "mediaMentions": 1,
-      "reasons": [
-        "1 recent media mention"
-      ]
+      "mediaMentions": 0,
+      "reasons": []
     },
     {
       "playerId": 831570,
@@ -3817,9 +3807,8 @@
         "movement": 4,
         "risk": 5
       },
-      "mediaMentions": 1,
+      "mediaMentions": 0,
       "reasons": [
-        "1 recent media mention",
         "Returned to Rookie after promotion to A+"
       ]
     },
