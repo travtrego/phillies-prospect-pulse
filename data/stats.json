@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T18:44:27.733Z",
+  "updatedAt": "2026-12-07T23:51:05.745Z",
   "season": 2026,
   "rosterType": "active (MLB) + fullRoster (affiliates)",
   "records": [
@@ -402,7 +402,7 @@
       "affiliate": "Clearwater Threshers",
       "level": "A",
       "birthDate": "2002-12-07",
-      "currentAge": 23,
+      "currentAge": 24,
       "birthCity": "Atlanta",
       "birthStateProvince": "GA",
       "birthCountry": "USA",
@@ -6060,7 +6060,7 @@
       "weight": 170,
       "bats": "R",
       "throws": "R",
-      "jerseyNumber": "57",
+      "jerseyNumber": "58",
       "active": true,
       "mlbDebutDate": "2025-06-06",
       "draftYear": null,

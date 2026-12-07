@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-06T18:44:17.400Z",
+  "updatedAt": "2026-12-07T23:50:29.426Z",
   "articles": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNak1URF83ZVo3SC00YWFNNlVjS1huT3NOQkJ3QVhnd2l1N0ZhRUlwOWcyaGdvU2NPdnlHU1YtZkQtQjZUTnd3LUsyNWppRnNEVXhoUW9ZTllweG1OR1FoZzlMQVIwX1o1Vkw2WmRPTVBKdkRta0taMkVHYmlLS3UwNkRVRkZxdkNGYW9VZ0NzWXl5ZHlIclNsY0NKNl91emhITmww?oc=5",
+      "title": "Phillies’ Rule 5 Draft gamble officially pays off as MLB lockout begins - That Balls Outta Here",
+      "summary": "Phillies’ Rule 5 Draft gamble officially pays off as MLB lockout begins &nbsp;&nbsp; That Balls Outta Here",
+      "source": "That Balls Outta Here",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNak1URF83ZVo3SC00YWFNNlVjS1huT3NOQkJ3QVhnd2l1N0ZhRUlwOWcyaGdvU2NPdnlHU1YtZkQtQjZUTnd3LUsyNWppRnNEVXhoUW9ZTllweG1OR1FoZzlMQVIwX1o1Vkw2WmRPTVBKdkRta0taMkVHYmlLS3UwNkRVRkZxdkNGYW9VZ0NzWXl5ZHlIclNsY0NKNl91emhITmww?oc=5",
+      "publishedAt": "2026-12-07T17:25:15.000Z",
+      "tags": [
+        "general"
+      ],
+      "injury": null,
+      "matchedQuery": "Phillies prospects"
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMZVgzVmpIMFZuMlpaaXh3RVJWaEt1T1dxOW8zcDRkTU02N2VmaUYyN2tUZV9DYUZuVnJWRjBDcmYxb2VLeFlfUmtia2QzOGdIR2pIaHRTd0Rxdw?oc=5",
       "title": "Cubs Sign Former Phillies Pitcher Michael Kelly to Minor League Deal - cwibc.co.id",
@@ -13,19 +26,6 @@
       ],
       "injury": null,
       "matchedQuery": "Phillies minor leagues"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM0gxalNZanVLYS1LN21VZkU2UDJMOGxid0kyMzlqUUFIUVVJblNMa09KTnh4VFF1UmF5bTFtMEtoY1A0NFUxZFR6elM0cTNpVDBIVUZtUjJfRDVWR2ZVbEFNeERFVVVzelM1d3ExWUxOVXBNc1czS1dmMS1NTGJKbERJakxJVjJaUGxad29RM0RTVWVJM1J4UGxNU3lzQUlJd2RFVkxjN2ZoZW1PRTh1bFNsSVJZdFRJX0xySk5mV2J4bmxBVlFr?oc=5",
-      "title": "The under-the-radar plan to make Bryan Rincon ready for the big leagues even faster - That Balls Outta Here",
-      "summary": "The under-the-radar plan to make Bryan Rincon ready for the big leagues even faster &nbsp;&nbsp; That Balls Outta Here",
-      "source": "That Balls Outta Here",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM0gxalNZanVLYS1LN21VZkU2UDJMOGxid0kyMzlqUUFIUVVJblNMa09KTnh4VFF1UmF5bTFtMEtoY1A0NFUxZFR6elM0cTNpVDBIVUZtUjJfRDVWR2ZVbEFNeERFVVVzelM1d3ExWUxOVXBNc1czS1dmMS1NTGJKbERJakxJVjJaUGxad29RM0RTVWVJM1J4UGxNU3lzQUlJd2RFVkxjN2ZoZW1PRTh1bFNsSVJZdFRJX0xySk5mV2J4bmxBVlFr?oc=5",
-      "publishedAt": "2026-12-05T23:00:00.000Z",
-      "tags": [
-        "general"
-      ],
-      "injury": null,
-      "matchedQuery": "Phillies prospects"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQREdXVFd0SjZOWFpmV0k0MHVQdXMwMVZtX0xZNHZzRF9mbEtBei1fUldxSFg0dG1WNEs1eVBHWTNxcHlqd21KdXhxclBpSGU5UlVmWjFrNENjUFdkWndhai12SjMyaFV0ME9QZEJCY0dab2tkTWNEUzNxS2FOTTZPZEljVjlXbFFMMUtmZUhsTE5nZi1HZjFQOG5lU1E0ZGlQRmJ0REQ3aFlzcVZjSndvT2Q5NDlEbWx3MDZBQWJSdm5jN3hEbHBianlDWGpnTTNLcWV6ZE9SanU2TFo1UDNWdm8xdXM1bzN2SXZHbmYtRUJRU3FjenFVQmt3NHFURW53YWVlUzdDTXZhM29KcDFCTg?oc=5",
@@ -119,12 +119,12 @@
       "matchedQuery": "Jersey Shore BlueClaws Phillies"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTEZvRGJmZlYwZFlTdGFtM29hRTV5eWlqNFA3TjhtZDdxWlpVNHVvbk9la1NMYzVvSEJuUkY0RkJRUl9JSGxpRC1UQlcwckdTa0lLcmh6VkRxM2dBZ1k2TS1PZ05SNjdRRExhUGtqVkNYU3VBS3psdXAwc0JfOWFUTEdNcXdTM0NNUmh3?oc=5",
-      "title": "This Prospect Will Be Key for Phillies Following MLB Lockout - Yahoo",
-      "summary": "This Prospect Will Be Key for Phillies Following MLB Lockout &nbsp;&nbsp; Yahoo",
-      "source": "Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTEZvRGJmZlYwZFlTdGFtM29hRTV5eWlqNFA3TjhtZDdxWlpVNHVvbk9la1NMYzVvSEJuUkY0RkJRUl9JSGxpRC1UQlcwckdTa0lLcmh6VkRxM2dBZ1k2TS1PZ05SNjdRRExhUGtqVkNYU3VBS3psdXAwc0JfOWFUTEdNcXdTM0NNUmh3?oc=5",
-      "publishedAt": "2026-12-03T12:00:08.000Z",
+      "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUFA3TGxCTWJiMTREV2IyQ291WEFER2R1Mk13SlVQUWFWR2gxWVdQM3gwQUhCbmRSaG5YYlFfc1ktb1gydFA0UTB6dk9Ea1I4RFR1VU1iVE9SU2dBNV9VWHc4a3JFdlM2eGhoRkEzUldIX0t1ejBXVjk0SGU4UFVtc1FKelN0Zl83eWQ4WmVrcEJmbzRwNzRoZ0xvZWoxUQ?oc=5",
+      "title": "This Prospect Will Be Key for Phillies Following MLB Lockout - Sports Illustrated",
+      "summary": "This Prospect Will Be Key for Phillies Following MLB Lockout &nbsp;&nbsp; Sports Illustrated",
+      "source": "Sports Illustrated",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUFA3TGxCTWJiMTREV2IyQ291WEFER2R1Mk13SlVQUWFWR2gxWVdQM3gwQUhCbmRSaG5YYlFfc1ktb1gydFA0UTB6dk9Ea1I4RFR1VU1iVE9SU2dBNV9VWHc4a3JFdlM2eGhoRkEzUldIX0t1ejBXVjk0SGU4UFVtc1FKelN0Zl83eWQ4WmVrcEJmbzRwNzRoZ0xvZWoxUQ?oc=5",
+      "publishedAt": "2026-12-03T12:00:03.000Z",
       "tags": [
         "general"
       ],
@@ -210,32 +210,6 @@
       "matchedQuery": "Phillies prospects"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdmI0ZnFURFo0ZldSWDU4RkVxV2I1YktQVHZTTjZxZld4ci12b3lSbkx0eE1fZFNxM1JEd2U3WnVzNDhHUzVNZWI0bzRyUVdPTFRKZVdmbmV3TGNpVUhIOU9OTUJHUFkzMFlGNF9JcGg4X3ZmbTdMZG12ZUNwR1Jka1UtMmM3aEs1T2tucTdPbE84NEJKWWFtYkVrWS1tZzB5UVM2ZHZRTTlwdG0tdVFj?oc=5",
-      "title": "Phillies add Gleyber Torres on another one-year deal - Phillies Nation",
-      "summary": "Phillies add Gleyber Torres on another one-year deal &nbsp;&nbsp; Phillies Nation",
-      "source": "Phillies Nation",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdmI0ZnFURFo0ZldSWDU4RkVxV2I1YktQVHZTTjZxZld4ci12b3lSbkx0eE1fZFNxM1JEd2U3WnVzNDhHUzVNZWI0bzRyUVdPTFRKZVdmbmV3TGNpVUhIOU9OTUJHUFkzMFlGNF9JcGg4X3ZmbTdMZG12ZUNwR1Jka1UtMmM3aEs1T2tucTdPbE84NEJKWWFtYkVrWS1tZzB5UVM2ZHZRTTlwdG0tdVFj?oc=5",
-      "publishedAt": "2026-11-30T23:22:50.000Z",
-      "tags": [
-        "general"
-      ],
-      "injury": null,
-      "matchedQuery": "Phillies prospects"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNjYtQjFuOEo4MmxnX2Z5SC12RVV3WC05a0Eya3NtZGE0S3RrdE9CYV9ZdzhiQzdjS1J2d3VWMVIwOXdGTUEwMVJ0UVQ1cm5CdzZEV2E1NUY1LU9hR1kxNmF1YnhLYWRGNjAxTktYM2tGNmN4R0hyMktWam42TUNCaDFkV29PVlJSYjlIc1FrN3l0Z0cyR3F5N3FJT19mZGFxSHpYdVRYcHE5Q2oxcFRLMXZ5QQ?oc=5",
-      "title": "Phillies to sign Daulton Varsho, son of former interim manager, report says - Phillies Nation",
-      "summary": "Phillies to sign Daulton Varsho, son of former interim manager, report says &nbsp;&nbsp; Phillies Nation",
-      "source": "Phillies Nation",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNjYtQjFuOEo4MmxnX2Z5SC12RVV3WC05a0Eya3NtZGE0S3RrdE9CYV9ZdzhiQzdjS1J2d3VWMVIwOXdGTUEwMVJ0UVQ1cm5CdzZEV2E1NUY1LU9hR1kxNmF1YnhLYWRGNjAxTktYM2tGNmN4R0hyMktWam42TUNCaDFkV29PVlJSYjlIc1FrN3l0Z0cyR3F5N3FJT19mZGFxSHpYdVRYcHE5Q2oxcFRLMXZ5QQ?oc=5",
-      "publishedAt": "2026-11-30T22:00:56.000Z",
-      "tags": [
-        "general"
-      ],
-      "injury": null,
-      "matchedQuery": "Phillies prospects"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQSE5xN3Bxb1p5NmVNR1JySC1xQktlRDhfcVVodm5HazhmeUFNRFlMLVZGV3J3a3R0VVJGWjNNMS1sbTRPUU1pYlhQNWtHNVhBNDVIVURpM2VKMlpCLU80X3VDM1RZbkQtUmZjMHA5UVh4cExIVTh2T1l5TE5Ed3I3akV6bU9ueTdiaW9SRVk5azhWTWEtZ2VsNml4TW9aUmpmX1dPNEVYcEtJNlgtdGFmZHZyMVprclltVjlwejI2N0NwY09OaEJ3UmZieEMwNmZlaTBJM3lQSkpwSndEQ29fNGdSb0ltdjViVURKdjV5MTF4RFE?oc=5",
       "title": "Phillies reportedly sign Daulton Varsho, son of former Reading Fightin Phils manager - WFMZ.com",
       "summary": "Phillies reportedly sign Daulton Varsho, son of former Reading Fightin Phils manager &nbsp;&nbsp; WFMZ.com",
@@ -247,6 +221,19 @@
       ],
       "injury": null,
       "matchedQuery": "Reading Fightin Phils Phillies"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RYUZBcDhPOGZoM0xLUHZub1d1ZzdDcVRHaHVwN0lPWWJoQUhEdUQzMFRUVUtZM0NJbHNGb2lnQlZDS3Z2aWoteWdJY1hacjk4Ymc?oc=5",
+      "title": "Florida Complex League | Minor League Baseball - MLB.com",
+      "summary": "Florida Complex League | Minor League Baseball &nbsp;&nbsp; MLB.com",
+      "source": "MLB.com",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RYUZBcDhPOGZoM0xLUHZub1d1ZzdDcVRHaHVwN0lPWWJoQUhEdUQzMFRUVUtZM0NJbHNGb2lnQlZDS3Z2aWoteWdJY1hacjk4Ymc?oc=5",
+      "publishedAt": "2026-11-30T20:02:00.000Z",
+      "tags": [
+        "general"
+      ],
+      "injury": null,
+      "matchedQuery": "FCL Phillies"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjYk5iQkM5NnBlWEhDS1NOUWZSejNhVUF6ek9ERmFUdEJLOUwwcHpyRS1hRnFRN3IyQUhlZ2w5YURsbmU2eVZuNVZTNkRiaEpxNkVtUkt6dkVwQXV6empTc2lBazdjc3NSQzZpTUwtLUM?oc=5",
@@ -262,19 +249,6 @@
       "matchedQuery": "Clearwater Threshers Phillies"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPa1pad1lWQ0VrM0pybVlMTHJQb1lOa3doLVFfWi1lWF9tZXcySXdhUzVJN0ZSU091ekdidFA2Vi1SZnNVWWExYTJ6SXB4MEY4MGY5bnlTdGdZcHc0Q1hSN1BvYjEtbTNEZmR6X0lWS3ZJdFBtMmF0NF8zVFdCODhxSVh5VEp4NVVoei10MENFWHBjMTJJRlZ4TndROUlCWUd1M2VZZkZlVGJpMC03cEVhQ1R1RjJ6YkJRMnFDVtIBxAFBVV95cUxQUER1X0R5QlpOQm1yV0QydE1WeG9qLWp6VG5XNXh5dUw4WGZJZFpWQUdoTXluTXhUaFRhM2JiR2NUSzNQRDhtTnE5bzlJRHJnRDJVdmVzOWFjSlZjU2czQ3ZhaU9yOGVkZU5KV0tyREVUNVRxY1p3M1NPN2dwMVFFbU5fdW5HbTZzNlE0b1Nyb3NxeVR1Y3NxS2wtUVR3RWZqZ20yU3JzZHhOWFhSY19KR1d0TUdTUkpwYXVQdGdybXNKenFo?oc=5",
-      "title": "Costly Phillies deadline gamble on Luis Arraez ends after 46 games: Report - NBC Sports Philadelphia",
-      "summary": "Costly Phillies deadline gamble on Luis Arraez ends after 46 games: Report &nbsp;&nbsp; NBC Sports Philadelphia",
-      "source": "NBC Sports Philadelphia",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPa1pad1lWQ0VrM0pybVlMTHJQb1lOa3doLVFfWi1lWF9tZXcySXdhUzVJN0ZSU091ekdidFA2Vi1SZnNVWWExYTJ6SXB4MEY4MGY5bnlTdGdZcHc0Q1hSN1BvYjEtbTNEZmR6X0lWS3ZJdFBtMmF0NF8zVFdCODhxSVh5VEp4NVVoei10MENFWHBjMTJJRlZ4TndROUlCWUd1M2VZZkZlVGJpMC03cEVhQ1R1RjJ6YkJRMnFDVtIBxAFBVV95cUxQUER1X0R5QlpOQm1yV0QydE1WeG9qLWp6VG5XNXh5dUw4WGZJZFpWQUdoTXluTXhUaFRhM2JiR2NUSzNQRDhtTnE5bzlJRHJnRDJVdmVzOWFjSlZjU2czQ3ZhaU9yOGVkZU5KV0tyREVUNVRxY1p3M1NPN2dwMVFFbU5fdW5HbTZzNlE0b1Nyb3NxeVR1Y3NxS2wtUVR3RWZqZ20yU3JzZHhOWFhSY19KR1d0TUdTUkpwYXVQdGdybXNKenFo?oc=5",
-      "publishedAt": "2026-11-30T03:01:37.000Z",
-      "tags": [
-        "general"
-      ],
-      "injury": null,
-      "matchedQuery": "Phillies prospects"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdWZkRF9YaWpQUFhkMGxKazdEOFkwbkY2cW5TUzNTT1JlLU1RSTNSX0dkUnJka0tBMXAzLUZKZ2FPeVU2MjE3QjZfWnJISl9WSnB0Nm5aa21mTU9oMUY2amppYzFFd015YVVNM3ZCOGowd1pYbTRkc0hPRkx1YUNyaEtRMkI0dXMyWTYxR0VETGlULWVUb3VNVHIyWmVNQzRmLWwwVDFqRkd6Q3RYcENhWWoyRDVOWW84enBxMjlSRmhZMm1Yd0JrLXdpaU95ajQ?oc=5",
       "title": "Phillies top prospect signs with Venezuelan Winter League team following injury-plagued season - That Balls Outta Here",
       "summary": "Phillies top prospect signs with Venezuelan Winter League team following injury-plagued season &nbsp;&nbsp; That Balls Outta Here",
@@ -288,12 +262,12 @@
       "matchedQuery": "Phillies prospect injury"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNzYyS3NvQWtpT2JaZTFOSF9RMG9FQXNXZ3hwQmdCMmVwTS13dnNOUHhrSGNRdzBTQllfd1BpZ0IxTXB6Mm1hYkR4MUE3TmdCNk9vWm1lNUs0QWxFekF5WHlmWjFKSGhVeTh0QkdTMFpjX2VUT3NRZnc4ZGRSbmdnaHlFTmRBcEY2cFFCMXd1Q08yblZBRmtMZFZIbVFZVWQxZFhNN1dqNUdmeTFhSkNr?oc=5",
-      "title": "Luis Arraez reportedly agrees to multi-year deal with Yankees - Phillies Nation",
-      "summary": "Luis Arraez reportedly agrees to multi-year deal with Yankees &nbsp;&nbsp; Phillies Nation",
-      "source": "Phillies Nation",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNzYyS3NvQWtpT2JaZTFOSF9RMG9FQXNXZ3hwQmdCMmVwTS13dnNOUHhrSGNRdzBTQllfd1BpZ0IxTXB6Mm1hYkR4MUE3TmdCNk9vWm1lNUs0QWxFekF5WHlmWjFKSGhVeTh0QkdTMFpjX2VUT3NRZnc4ZGRSbmdnaHlFTmRBcEY2cFFCMXd1Q08yblZBRmtMZFZIbVFZVWQxZFhNN1dqNUdmeTFhSkNr?oc=5",
-      "publishedAt": "2026-11-29T22:55:51.000Z",
+      "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPa1pad1lWQ0VrM0pybVlMTHJQb1lOa3doLVFfWi1lWF9tZXcySXdhUzVJN0ZSU091ekdidFA2Vi1SZnNVWWExYTJ6SXB4MEY4MGY5bnlTdGdZcHc0Q1hSN1BvYjEtbTNEZmR6X0lWS3ZJdFBtMmF0NF8zVFdCODhxSVh5VEp4NVVoei10MENFWHBjMTJJRlZ4TndROUlCWUd1M2VZZkZlVGJpMC03cEVhQ1R1RjJ6YkJRMnFDVtIBxAFBVV95cUxQUER1X0R5QlpOQm1yV0QydE1WeG9qLWp6VG5XNXh5dUw4WGZJZFpWQUdoTXluTXhUaFRhM2JiR2NUSzNQRDhtTnE5bzlJRHJnRDJVdmVzOWFjSlZjU2czQ3ZhaU9yOGVkZU5KV0tyREVUNVRxY1p3M1NPN2dwMVFFbU5fdW5HbTZzNlE0b1Nyb3NxeVR1Y3NxS2wtUVR3RWZqZ20yU3JzZHhOWFhSY19KR1d0TUdTUkpwYXVQdGdybXNKenFo?oc=5",
+      "title": "Costly Phillies deadline gamble on Luis Arraez ends after 46 games: Report - NBC Sports Philadelphia",
+      "summary": "Costly Phillies deadline gamble on Luis Arraez ends after 46 games: Report &nbsp;&nbsp; NBC Sports Philadelphia",
+      "source": "NBC Sports Philadelphia",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPa1pad1lWQ0VrM0pybVlMTHJQb1lOa3doLVFfWi1lWF9tZXcySXdhUzVJN0ZSU091ekdidFA2Vi1SZnNVWWExYTJ6SXB4MEY4MGY5bnlTdGdZcHc0Q1hSN1BvYjEtbTNEZmR6X0lWS3ZJdFBtMmF0NF8zVFdCODhxSVh5VEp4NVVoei10MENFWHBjMTJJRlZ4TndROUlCWUd1M2VZZkZlVGJpMC03cEVhQ1R1RjJ6YkJRMnFDVtIBxAFBVV95cUxQUER1X0R5QlpOQm1yV0QydE1WeG9qLWp6VG5XNXh5dUw4WGZJZFpWQUdoTXluTXhUaFRhM2JiR2NUSzNQRDhtTnE5bzlJRHJnRDJVdmVzOWFjSlZjU2czQ3ZhaU9yOGVkZU5KV0tyREVUNVRxY1p3M1NPN2dwMVFFbU5fdW5HbTZzNlE0b1Nyb3NxeVR1Y3NxS2wtUVR3RWZqZ20yU3JzZHhOWFhSY19KR1d0TUdTUkpwYXVQdGdybXNKenFo?oc=5",
+      "publishedAt": "2026-11-29T08:00:00.000Z",
       "tags": [
         "general"
       ],
@@ -314,19 +288,6 @@
       "matchedQuery": "Phillies minor leagues"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZzA1ZFUzTmVQSUxFNko2Q2d0SjAxOG5VaUlNSVN0WFVsMzh5ZVMzSmt4RjFwWGJnMHNMVk5DaUppTUF6dU5UNnJGYzAtTzZFaDlXSUl2ek9aUWNwTVpDQUNHeVQ3UVBEakVvSkVYUHhmQThwNVVPWDRLTTFlb05EOC1tanJqenpLamdPYk5nWXVoZmtwMHhOQk9uLXJrZ0VnMEFJYnZFT1lFc0VudEE?oc=5",
-      "title": "Phillies News: Alec Bohm, the Rotation, Prospects - The Good Phight",
-      "summary": "Phillies News: Alec Bohm, the Rotation, Prospects &nbsp;&nbsp; The Good Phight",
-      "source": "The Good Phight",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZzA1ZFUzTmVQSUxFNko2Q2d0SjAxOG5VaUlNSVN0WFVsMzh5ZVMzSmt4RjFwWGJnMHNMVk5DaUppTUF6dU5UNnJGYzAtTzZFaDlXSUl2ek9aUWNwTVpDQUNHeVQ3UVBEakVvSkVYUHhmQThwNVVPWDRLTTFlb05EOC1tanJqenpLamdPYk5nWXVoZmtwMHhOQk9uLXJrZ0VnMEFJYnZFT1lFc0VudEE?oc=5",
-      "publishedAt": "2026-11-27T08:00:00.000Z",
-      "tags": [
-        "general"
-      ],
-      "injury": null,
-      "matchedQuery": "Phillies prospects"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWE50OWN6N05xcXdST0tpamVaeFI3NVBOYWtTei1sS0FaMlh2ei1YalkwVk5hc2F6bkxCVklueHVNenBKZmVFNnRxS0VBc3dPX3ZxVHdhOEp6NmpkOXBKcWxzaWd3ZVh0b003Y2FTZnNyVmtTWXQ5MVh0WHpleXl5RFlQQTFoY2dIRzI4Y3hR?oc=5",
       "title": "Phillies News: Alec Bohm, the Rotation, Prospects - Yahoo Sports",
       "summary": "Phillies News: Alec Bohm, the Rotation, Prospects &nbsp;&nbsp; Yahoo Sports",
@@ -340,17 +301,17 @@
       "matchedQuery": "Phillies prospects"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd3lSZDdrajdhU05HYnNSYlBlNmJaSDFzeFh1N0xDWGdJTk51MjFOZzdoYmlpUmpaLXYxTGRmS2NyWVJCRnJHX1hqak1oRXdiSXptVlVwVmFFMnFyakxRNDl4WjRJZVR6aFdxclp3UUNkcVp1M3EwcFB2b2dYcHBEV2xueU9PRXl4ZE85TDhGLW1PTkxPWVFtMWFDMVRkMjlqcjg00gGoAUFVX3lxTE5KSXA0X1hMTi05WkJVb0tGWGRORlRTRGhQUHpIamJGNmp1aGpFR1lKX211aEhJQ2d2MTUwQjNoTFRuQmtfcXpvVHB5M1NyVGlCUXloLWNPQ0JyekdDSXk5NUJWbk9yb1N2LXplRE9FeEhpdVBxQlBNSWl4Y2hlM1RIbE5kRXpMR1UtUE83Sk5JbkVvTlhYZm1XZFlxUHY5cnNMY25tLWxkVQ?oc=5",
-      "title": "Andrew Hoffmann signs minor league deal with Phillies - FantasyPros",
-      "summary": "Andrew Hoffmann signs minor league deal with Phillies &nbsp;&nbsp; FantasyPros",
-      "source": "FantasyPros",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd3lSZDdrajdhU05HYnNSYlBlNmJaSDFzeFh1N0xDWGdJTk51MjFOZzdoYmlpUmpaLXYxTGRmS2NyWVJCRnJHX1hqak1oRXdiSXptVlVwVmFFMnFyakxRNDl4WjRJZVR6aFdxclp3UUNkcVp1M3EwcFB2b2dYcHBEV2xueU9PRXl4ZE85TDhGLW1PTkxPWVFtMWFDMVRkMjlqcjg00gGoAUFVX3lxTE5KSXA0X1hMTi05WkJVb0tGWGRORlRTRGhQUHpIamJGNmp1aGpFR1lKX211aEhJQ2d2MTUwQjNoTFRuQmtfcXpvVHB5M1NyVGlCUXloLWNPQ0JyekdDSXk5NUJWbk9yb1N2LXplRE9FeEhpdVBxQlBNSWl4Y2hlM1RIbE5kRXpMR1UtUE83Sk5JbkVvTlhYZm1XZFlxUHY5cnNMY25tLWxkVQ?oc=5",
-      "publishedAt": "2026-11-27T06:39:46.000Z",
+      "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZzA1ZFUzTmVQSUxFNko2Q2d0SjAxOG5VaUlNSVN0WFVsMzh5ZVMzSmt4RjFwWGJnMHNMVk5DaUppTUF6dU5UNnJGYzAtTzZFaDlXSUl2ek9aUWNwTVpDQUNHeVQ3UVBEakVvSkVYUHhmQThwNVVPWDRLTTFlb05EOC1tanJqenpLamdPYk5nWXVoZmtwMHhOQk9uLXJrZ0VnMEFJYnZFT1lFc0VudEE?oc=5",
+      "title": "Phillies News: Alec Bohm, the Rotation, Prospects - The Good Phight",
+      "summary": "Phillies News: Alec Bohm, the Rotation, Prospects &nbsp;&nbsp; The Good Phight",
+      "source": "The Good Phight",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZzA1ZFUzTmVQSUxFNko2Q2d0SjAxOG5VaUlNSVN0WFVsMzh5ZVMzSmt4RjFwWGJnMHNMVk5DaUppTUF6dU5UNnJGYzAtTzZFaDlXSUl2ek9aUWNwTVpDQUNHeVQ3UVBEakVvSkVYUHhmQThwNVVPWDRLTTFlb05EOC1tanJqenpLamdPYk5nWXVoZmtwMHhOQk9uLXJrZ0VnMEFJYnZFT1lFc0VudEE?oc=5",
+      "publishedAt": "2026-11-27T08:00:00.000Z",
       "tags": [
         "general"
       ],
       "injury": null,
-      "matchedQuery": "Phillies minor leagues"
+      "matchedQuery": "Phillies prospects"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUmIyOEV1bkk4Skd6TWtEMjdack1RNnFnSFhma2NpblIzSU1EZ2ROYlkxdWwwQy1EY3VfMi1sSERtTDFHSU0xaE9JbDVoR3A3Qi01YTVQcU03RDZxX1AxLXRndlZBOENadGs0QjJhTEliMmJHYVlkVlFmakJKc1Yxc3lrV3NnaTk4YWIycHdQVG5PV3JZQlBiQjdfbDA1OHd3SWc?oc=5",
@@ -366,17 +327,17 @@
       "matchedQuery": "Phillies prospects"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RYUZBcDhPOGZoM0xLUHZub1d1ZzdDcVRHaHVwN0lPWWJoQUhEdUQzMFRUVUtZM0NJbHNGb2lnQlZDS3Z2aWoteWdJY1hacjk4Ymc?oc=5",
-      "title": "Florida Complex League | Minor League Baseball - MLB.com",
-      "summary": "Florida Complex League | Minor League Baseball &nbsp;&nbsp; MLB.com",
-      "source": "MLB.com",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RYUZBcDhPOGZoM0xLUHZub1d1ZzdDcVRHaHVwN0lPWWJoQUhEdUQzMFRUVUtZM0NJbHNGb2lnQlZDS3Z2aWoteWdJY1hacjk4Ymc?oc=5",
-      "publishedAt": "2026-11-24T08:00:00.000Z",
+      "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYXhtWWFpRk1mRjExa2RMc2hCSTR1bWppNUNSLVNPclQ3WEM3NkJsbXk3YXVFdndLNDBSMzYwM19fMDNSMEVKWGFkMkRVWWdrVlZDb0FqR2w3WXYxcnlsN0NER3RpZUtPTXRWVjlLSVQ1QlRGa0NmVXRtQmNJWFJZalVVWFBCWHZaOXg3TFNnV2xpYWgtVDdrUTdkQzI?oc=5",
+      "title": "Phillies Top Prospect Could Play Super-Utility Role in 2027 - Sports Illustrated",
+      "summary": "Phillies Top Prospect Could Play Super-Utility Role in 2027 &nbsp;&nbsp; Sports Illustrated",
+      "source": "Sports Illustrated",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYXhtWWFpRk1mRjExa2RMc2hCSTR1bWppNUNSLVNPclQ3WEM3NkJsbXk3YXVFdndLNDBSMzYwM19fMDNSMEVKWGFkMkRVWWdrVlZDb0FqR2w3WXYxcnlsN0NER3RpZUtPTXRWVjlLSVQ1QlRGa0NmVXRtQmNJWFJZalVVWFBCWHZaOXg3TFNnV2xpYWgtVDdrUTdkQzI?oc=5",
+      "publishedAt": "2026-11-21T08:00:00.000Z",
       "tags": [
         "general"
       ],
       "injury": null,
-      "matchedQuery": "FCL Phillies"
+      "matchedQuery": "Phillies prospects"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONkNSU1o1SlJNQUVvd3oyY0dqZlNaOHA0bmQzYkFET1p5S1pEMUlYNWFfdEFFLXRQemhuZGVYd0d1NXpPakttdlMxNm9mMkowTmt0YlFpUUVDOEVpckFrY0F3dEZkNi1qZTVXLVRBbUcwdmpXQzFGSHc1QmRHNERYR1RFR1cxak53YlQ2a0I2ZXNTUTV2ZXZvOVhWd2d4eUdnQU9FNlZjLUtLLUY3ZUc1bQ?oc=5",
@@ -405,6 +366,19 @@
       "matchedQuery": "Phillies prospects"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWUw0QklzTmV5aUk4enJiS0JWUnlhMEJaTFlMbnRYZl9tU3FVLXIwekhkenJQYWh5NEdHU3AtdGlibUVYVVY0V0xISnprcENBY28zQUNkclV1QzlMZUVuamliQlZxem5oWWxEdm40SnFQWUthMDNPa0E5bEVlSE41RU9taGpOOVpiOTZNeTEyUGEwQnp3UFpkUVV0WmdHUlpwZThiRDJ5V2EzNG9qdDEtNVI2TQ?oc=5",
+      "title": "2027 Prospects: Philadelphia Phillies Fantasy Breakdown - Baseball Prospectus",
+      "summary": "2027 Prospects: Philadelphia Phillies Fantasy Breakdown &nbsp;&nbsp; Baseball Prospectus",
+      "source": "Baseball Prospectus",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWUw0QklzTmV5aUk4enJiS0JWUnlhMEJaTFlMbnRYZl9tU3FVLXIwekhkenJQYWh5NEdHU3AtdGlibUVYVVY0V0xISnprcENBY28zQUNkclV1QzlMZUVuamliQlZxem5oWWxEdm40SnFQWUthMDNPa0E5bEVlSE41RU9taGpOOVpiOTZNeTEyUGEwQnp3UFpkUVV0WmdHUlpwZThiRDJ5V2EzNG9qdDEtNVI2TQ?oc=5",
+      "publishedAt": "2026-11-20T08:00:00.000Z",
+      "tags": [
+        "general"
+      ],
+      "injury": null,
+      "matchedQuery": "Phillies prospects"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYnFXdU5CUXB3QnVYenhPcF9wRHp6bjB0MVFiQjVDVTNjMFpMNUVqVFllb1BWU3ZGeU0xclJocUtMNDNMSG5GajMzU0gzeG1jU3BURWt1N0xjTUpiZlhtM244NFA0dmh0dFM2SGV5cG90LXE4R3VjQXpRQ21DVXAtbS1sd3FVUzNrZU5DazQ4Vmh3eEZMLWVpbUd5eDQ5ay1XMTU2eU5EZHQzajRVOXc?oc=5",
       "title": "Fightin Phils Unveil Stacked Opening Weekend Promotions for 2027 Season - MLB.com",
       "summary": "Fightin Phils Unveil Stacked Opening Weekend Promotions for 2027 Season &nbsp;&nbsp; MLB.com",
@@ -418,11 +392,11 @@
       "matchedQuery": "Reading Fightin Phils Phillies"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ0FCckh5aXJsOWlmSzRvd3ZqV2JtbTRxMTFGYzM5d0hsUG9RN1NoYlE1VG5SejJxa3RSMDdiNFBtUVJ6Vmh2YXRyS015TlZ4XzlzU0xkem9ySGZxeW8xYWJIYXNJSlhEZ0M2SC1UX24wdUl6a25qaFdVaDhGUkFvaVZ0MmVtQmxHNGszeklxLTZXOGI4VGdDUFRwend5dEJTRldWRmFManZYM256WFVOM2VGelRBOXZzSVVYVmpWMA?oc=5",
-      "title": "A bigger ballpark for the Phillies? Clearwater to consider expansion plans - Spectrum News NY1",
-      "summary": "A bigger ballpark for the Phillies? Clearwater to consider expansion plans &nbsp;&nbsp; Spectrum News NY1",
-      "source": "Spectrum News NY1",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ0FCckh5aXJsOWlmSzRvd3ZqV2JtbTRxMTFGYzM5d0hsUG9RN1NoYlE1VG5SejJxa3RSMDdiNFBtUVJ6Vmh2YXRyS015TlZ4XzlzU0xkem9ySGZxeW8xYWJIYXNJSlhEZ0M2SC1UX24wdUl6a25qaFdVaDhGUkFvaVZ0MmVtQmxHNGszeklxLTZXOGI4VGdDUFRwend5dEJTRldWRmFManZYM256WFVOM2VGelRBOXZzSVVYVmpWMA?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOblA1NmFKM0c3MDZYQS1RWTRDNGk4ZG92NkJLcjAwb2ZVY0tJTkJPbzZvWWl1bG1lQ1cyQ3J0YmI2b0NPUGF4enlsMTFUTUItR0c0SDlkNmdRN2hSQ3U4SXgyT00tUE16UHlsYWdNM2QyN1BNdEw5c19BeWxNY05HU19VNW5FRG8zcUptNFc4MXZxMWdwUzA5VXN1VW81SHZvZ0pJOE1zVkhIbE05WXNwMXRVcTZ1T2pqekFV?oc=5",
+      "title": "A bigger ballpark for the Phillies? Clearwater to consider expansion plans - Bay News 9",
+      "summary": "A bigger ballpark for the Phillies? Clearwater to consider expansion plans &nbsp;&nbsp; Bay News 9",
+      "source": "Bay News 9",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOblA1NmFKM0c3MDZYQS1RWTRDNGk4ZG92NkJLcjAwb2ZVY0tJTkJPbzZvWWl1bG1lQ1cyQ3J0YmI2b0NPUGF4enlsMTFUTUItR0c0SDlkNmdRN2hSQ3U4SXgyT00tUE16UHlsYWdNM2QyN1BNdEw5c19BeWxNY05HU19VNW5FRG8zcUptNFc4MXZxMWdwUzA5VXN1VW81SHZvZ0pJOE1zVkhIbE05WXNwMXRVcTZ1T2pqekFV?oc=5",
       "publishedAt": "2026-11-19T08:00:00.000Z",
       "tags": [
         "general"
@@ -470,6 +444,19 @@
       "matchedQuery": "Lehigh Valley IronPigs Phillies"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdTZON1J4R0c3TXFPMnp4eEtxYmxyQ3hpYmxfUlFMeUxJWlBVY0RYYnV5RUVJazAwVV9vX1lQaFJwdHhzUS0wZldkMjZhNU1WZ0FoOU9NZ1RhQmtTc1JkZkxWV1JLQnAzS3BscXdoZDcwc0NqOVNZbXJDRkMtNURVb3ROWmxxNWNxSTFiODl3UDhJdFI2X1IzYjM4UzhvTFoxZ1d1Zg?oc=5",
+      "title": "Pair of Fall Stars Highlight Fall League for Former Threshers - MLB.com",
+      "summary": "Pair of Fall Stars Highlight Fall League for Former Threshers &nbsp;&nbsp; MLB.com",
+      "source": "MLB.com",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdTZON1J4R0c3TXFPMnp4eEtxYmxyQ3hpYmxfUlFMeUxJWlBVY0RYYnV5RUVJazAwVV9vX1lQaFJwdHhzUS0wZldkMjZhNU1WZ0FoOU9NZ1RhQmtTc1JkZkxWV1JLQnAzS3BscXdoZDcwc0NqOVNZbXJDRkMtNURVb3ROWmxxNWNxSTFiODl3UDhJdFI2X1IzYjM4UzhvTFoxZ1d1Zg?oc=5",
+      "publishedAt": "2026-11-17T08:00:00.000Z",
+      "tags": [
+        "general"
+      ],
+      "injury": null,
+      "matchedQuery": "Clearwater Threshers Phillies"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR1lGQ0o2VURuTWN1NGVhdm5UdU0xUlB3d3RYZXAzNTlTZFJ6TFpjWGRrX0xkQ0pDTU5KOXI5eG5abWI0LXVHVTl0Y2RrZFhIUkZVTWFpQURfa0N6RkFFaG8yR2lSUW1rNl9JdkwtZWZpeW1fMUY3eEUzd0FrSEtWQmI1U3NYT3JKejlN?oc=5",
       "title": "Phillies’ Top Prospect Aidan Miller Absent From Championship Game Amid Injury Concerns - Yahoo Sports",
       "summary": "Phillies’ Top Prospect Aidan Miller Absent From Championship Game Amid Injury Concerns &nbsp;&nbsp; Yahoo Sports",
@@ -507,19 +494,6 @@
       ],
       "injury": null,
       "matchedQuery": "Phillies prospects"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdEc2MUZfUzA5akRKaF9IODY2QUF1ZnQ2bm9ic1VQMVNTaUlHRUZUQW90X3ZCWnNkemRxdGRJZG5YdlJtdXJpWHM5R21XbjNhdEF2bTlib3FDNVdpYmZZRjE0UEE4Y0psRUFVaXdULWNscEIxN2xYbjNtQmxqT2pWdnlseWgyUQ?oc=5",
-      "title": "Phillies Add Much-Needed Depth Signing Former Athletics Pitcher - Yahoo Sports",
-      "summary": "Phillies Add Much-Needed Depth Signing Former Athletics Pitcher &nbsp;&nbsp; Yahoo Sports",
-      "source": "Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdEc2MUZfUzA5akRKaF9IODY2QUF1ZnQ2bm9ic1VQMVNTaUlHRUZUQW90X3ZCWnNkemRxdGRJZG5YdlJtdXJpWHM5R21XbjNhdEF2bTlib3FDNVdpYmZZRjE0UEE4Y0psRUFVaXdULWNscEIxN2xYbjNtQmxqT2pWdnlseWgyUQ?oc=5",
-      "publishedAt": "2026-11-14T08:00:00.000Z",
-      "tags": [
-        "general"
-      ],
-      "injury": null,
-      "matchedQuery": "Phillies minor leagues"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSE5CeFNtSnJTWjJ5cXZFNVpXejZyUWpoQ2g0c0Nyd3dWRUowY2ZRV3VrRHZNODRud1U5SWk2Mjl5Ui1kSnAtNExPQ0E2Mm9NMmFZYlB4WmdQMHRRazVTeWd0UUd0QXpkZkFVV1VkY2tyUG81MXVzWTc4X1h1Nnp6QWQ4Q2tOTklONFI0?oc=5",
@@ -587,6 +561,32 @@
       "matchedQuery": "Phillies prospects"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOGwyS1FMQ2kzT2FRRkpWbmVJcFVvMmFUbUNiMVFCV0ZyQnJLN0lZTkxXam9YNE5EN1I2V1c4M05rc0Z6WEdhTnJpWXg0N21MeTliLVpqZndqVTRwNkdjcjYyNWo2MXhXRnBQNUphVklsRGFSRlBkRDVhY0NBRUVSTHhvZlpnTGh5eVozd1Vlb2laWGM?oc=5",
+      "title": "Phillies Top 10 Prospects For 2027 - Beehiiv",
+      "summary": "Phillies Top 10 Prospects For 2027 &nbsp;&nbsp; Beehiiv",
+      "source": "Beehiiv",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOGwyS1FMQ2kzT2FRRkpWbmVJcFVvMmFUbUNiMVFCV0ZyQnJLN0lZTkxXam9YNE5EN1I2V1c4M05rc0Z6WEdhTnJpWXg0N21MeTliLVpqZndqVTRwNkdjcjYyNWo2MXhXRnBQNUphVklsRGFSRlBkRDVhY0NBRUVSTHhvZlpnTGh5eVozd1Vlb2laWGM?oc=5",
+      "publishedAt": "2026-11-06T08:00:00.000Z",
+      "tags": [
+        "general"
+      ],
+      "injury": null,
+      "matchedQuery": "Phillies prospects"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMXRXNGc1cFhZMGNxQzlIWDBha2kxYzRTaUFrblkwaktaQXlrQVNsZVYzWkVtTE5lTExmbFRRTTJISWFpcWp3Q09IUUJvaUFaVWlIamtwR3pVcHgyS2hpcWZmcm1HdzNUSnRJNzNQcndYQ0RvZU51TUx3cXYtMXdHdkFJcUhGZVVyaWdNc2trSTBKUGl2?oc=5",
+      "title": "Phillies Have 21 Minor League Players Hit Free Agency - Sports Illustrated",
+      "summary": "Phillies Have 21 Minor League Players Hit Free Agency &nbsp;&nbsp; Sports Illustrated",
+      "source": "Sports Illustrated",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMXRXNGc1cFhZMGNxQzlIWDBha2kxYzRTaUFrblkwaktaQXlrQVNsZVYzWkVtTE5lTExmbFRRTTJISWFpcWp3Q09IUUJvaUFaVWlIamtwR3pVcHgyS2hpcWZmcm1HdzNUSnRJNzNQcndYQ0RvZU51TUx3cXYtMXdHdkFJcUhGZVVyaWdNc2trSTBKUGl2?oc=5",
+      "publishedAt": "2026-11-04T08:00:00.000Z",
+      "tags": [
+        "general"
+      ],
+      "injury": null,
+      "matchedQuery": "Phillies minor leagues"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRmRabm5BYi1SdmVhSlhpM3RGQlBFMHdxZUZZamh1Qlo1Yy1SX05BeVhXVjN0VmZRcDRuRmxIalAxUHVCWjdMdlVpZENTbGhjUm1CUkhoRURVMi1sTlYxdG5YaGltT1g5VVdJTGN3bzhlMVo3TEpTT0tWeE5BRmJtOXIyZ0dub0pLTEdweHpIYnc?oc=5",
       "title": "Phillies sending Felix Reyes to winter ball is good news for ailing prospect - That Balls Outta Here",
       "summary": "Phillies sending Felix Reyes to winter ball is good news for ailing prospect &nbsp;&nbsp; That Balls Outta Here",
@@ -606,19 +606,6 @@
       "source": "MLB.com",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GX0RDMUctRFZNNDg1eHgxbC1JQjBTR2VSSFBjcy1VWFJJa1Q2aG5mZ0d4YlhGVjczVGFxeGFkVExLMUxleU1xZmZjM2FrUW5pZ0JQM1VlMVVzV0tPYnNYWVBQcmlYY2NRNHpJaWs0QVNvWHdRQ2ZIOEVyU2xVZw?oc=5",
       "publishedAt": "2026-10-22T18:44:47.000Z",
-      "tags": [
-        "general"
-      ],
-      "injury": null,
-      "matchedQuery": "Jersey Shore BlueClaws Phillies"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQLTBoNVdBdUxUMy1ZV2ZKQUJfOExHRjRaaTZhQmEwbUszMjFYdnFEVVFYc1NyYzRNVXh5LU9JaFo5MHBVcU43RnFHbjJpZW0za3k3eERRbFdrREE5bkxEMUlLcEQ5c05JWXBWQzZZcnNwdERxMUhmOUZUMVBoSl9LTkR4ZDZHWENIWDlTMTNzaDNnUQ?oc=5",
-      "title": "Banana Ball Returns to ShoreTown Ballpark in 2027 - MLB.com",
-      "summary": "Banana Ball Returns to ShoreTown Ballpark in 2027 &nbsp;&nbsp; MLB.com",
-      "source": "MLB.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQLTBoNVdBdUxUMy1ZV2ZKQUJfOExHRjRaaTZhQmEwbUszMjFYdnFEVVFYc1NyYzRNVXh5LU9JaFo5MHBVcU43RnFHbjJpZW0za3k3eERRbFdrREE5bkxEMUlLcEQ5c05JWXBWQzZZcnNwdERxMUhmOUZUMVBoSl9LTkR4ZDZHWENIWDlTMTNzaDNnUQ?oc=5",
-      "publishedAt": "2026-10-16T00:51:55.000Z",
       "tags": [
         "general"
       ],
@@ -834,6 +821,19 @@
       "matchedQuery": "Reading Fightin Phils Phillies"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU21pMUJoM2R4N21LQzQ4eERINmtiUjhaZFNEdkllTUlBYy10SVd0dHJPMXMxTmtQek9hSEVjNFRUTVdYX1I4V3k5N0hJeHl5cjd1MmN4Y2pBS1V1QXR2MmcwOVZvXzBKMDFMYk9aMW5OaVBuU3hrR3FBOFRUT0FLVVB3WnhpallaSUE5SFN6ZXo4UQ?oc=5",
+      "title": "Two Phillies Breakout Prospects Receive Major 2026 Honors - Yahoo Sports",
+      "summary": "Two Phillies Breakout Prospects Receive Major 2026 Honors &nbsp;&nbsp; Yahoo Sports",
+      "source": "Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU21pMUJoM2R4N21LQzQ4eERINmtiUjhaZFNEdkllTUlBYy10SVd0dHJPMXMxTmtQek9hSEVjNFRUTVdYX1I4V3k5N0hJeHl5cjd1MmN4Y2pBS1V1QXR2MmcwOVZvXzBKMDFMYk9aMW5OaVBuU3hrR3FBOFRUT0FLVVB3WnhpallaSUE5SFN6ZXo4UQ?oc=5",
+      "publishedAt": "2026-09-21T07:00:00.000Z",
+      "tags": [
+        "general"
+      ],
+      "injury": null,
+      "matchedQuery": "Phillies prospects"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPM1dQRHdnREpTZnFQdk5uZUt3RmRQdXhTUmJjU3BPMUVwSTBYdmtuWjhtSDRvZFIxQ1JhV0RBRkhhelF0VF94d1N0Y3FyOE5CWG1rN2xzazJNdDJweUhIUzhCTDNIeUlDcmJrbnlXcmliRXhoYzM3b3JYZk5IMzJ4QUZ2TElfZWZaS05vbVd3d2xnbzBHbG1sS1Z0cGxUSW9TeF9qaWxicWphYkhJUDJYbm1VeV9zc1hpWG56clZzVlAyQzJkdHdRN0p0R2hvd1Q5NjFvMldnWEtCLUlRZk8wZVk1WXBIUkxnT29GZXFIeHFPTzFySUdEYlVaSG5Gd0Y3UV92X3VjUGtnMGZHaFVUNnpMNkVCY0h0ZlE?oc=5",
       "title": "Phillies name breakout shortstop prospect, current rookie reliever Paul Owens Award winners as minor-league players of year – Phillies Nation - Phillies Nation",
       "summary": "Phillies name breakout shortstop prospect, current rookie reliever Paul Owens Award winners as minor-league players of year – Phillies Nation &nbsp;&nbsp; Phillies Nation",
@@ -845,6 +845,19 @@
       ],
       "injury": null,
       "matchedQuery": "Phillies minor leagues"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYzhpZlNDZ3FVVEdXX1NvMDg3WTRtS3U3WXdhU0xmWTNTeWVTRWlucmtVNzRUT2xDY2liSFJ0a0R2ck1iVG5POTlyMVBpMjB1T3FoSFVVdzF6QmJTZWdPRGtEdmZXRmo5UjZrd1BkQWRxa1llajFURGtZRHVrczFrNm1FUlBYZ3lCVFE2aG5SVWZ5bE1MNDltQkJDN2JNS2hjVkF6RTB3?oc=5",
+      "title": "Former BlueClaws Manager Greg Brodzinski Wins Vukovich Award - MLB.com",
+      "summary": "Former BlueClaws Manager Greg Brodzinski Wins Vukovich Award &nbsp;&nbsp; MLB.com",
+      "source": "MLB.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYzhpZlNDZ3FVVEdXX1NvMDg3WTRtS3U3WXdhU0xmWTNTeWVTRWlucmtVNzRUT2xDY2liSFJ0a0R2ck1iVG5POTlyMVBpMjB1T3FoSFVVdzF6QmJTZWdPRGtEdmZXRmo5UjZrd1BkQWRxa1llajFURGtZRHVrczFrNm1FUlBYZ3lCVFE2aG5SVWZ5bE1MNDltQkJDN2JNS2hjVkF6RTB3?oc=5",
+      "publishedAt": "2026-09-21T07:00:00.000Z",
+      "tags": [
+        "general"
+      ],
+      "injury": null,
+      "matchedQuery": "Jersey Shore BlueClaws Phillies"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeGJGZFhJREN3M0hxUFNWem56Y1IwWEVDMU8yR0JURUd6ZDlNakVmeEJ1bk5TVkRUbGVuVmtwdHUzMGNrUWxTdkMyMHZaaW1VT0pPcHkwcHpxbUJZNWV3Y1NFQ1FlWDE4MU5jVmVxRjBTYXU4SUR4R2QtMDBLMkdVYks2TG1BSXpiOW5KbVlRVlpPaW9QTDZnQw?oc=5",
@@ -899,6 +912,19 @@
       "matchedQuery": "Reading Fightin Phils Phillies"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVDhtclpQcDZCOWVNbnZTSjFzSVNuLTRlOFV5VEg3cHF4SlNMaVpzRFNMSzdHWmVLSG1WM0FCcGpkZ0F3aGR6N3JxNWpfOC1xZE5iM0tuakVyWGZBZnpPWTlJX1d5aWtCMm5KWWRJS3BrMl9aTmYxZEdCNUQ0a1VPUWszNEpaWkZzNGQ4?oc=5",
+      "title": "Former Claws Set for Arizona Fall League - MLB.com",
+      "summary": "Former Claws Set for Arizona Fall League &nbsp;&nbsp; MLB.com",
+      "source": "MLB.com",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVDhtclpQcDZCOWVNbnZTSjFzSVNuLTRlOFV5VEg3cHF4SlNMaVpzRFNMSzdHWmVLSG1WM0FCcGpkZ0F3aGR6N3JxNWpfOC1xZE5iM0tuakVyWGZBZnpPWTlJX1d5aWtCMm5KWWRJS3BrMl9aTmYxZEdCNUQ0a1VPUWszNEpaWkZzNGQ4?oc=5",
+      "publishedAt": "2026-09-15T07:00:00.000Z",
+      "tags": [
+        "general"
+      ],
+      "injury": null,
+      "matchedQuery": "Jersey Shore BlueClaws Phillies"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOTFaeVhjTkR4N1c4UUdDY19PVWdnM3JocTlIRUQ5OENOX2lfYmdtSGowX2ZmWXg3ZTYyYjlucTByODlHRGFsS0I3VlMybTQ1MnhvblVtdjBmLXJKeVh5cGNHU3BDV0J0MmU4NDVlOHcwRGNlN3JEeHhtQTNBODZBdE5mbVl1dnROeFlxN056dENMVlFvWEVV?oc=5",
       "title": "Five Threshers Named Florida State League All-Stars - MLB.com",
       "summary": "Five Threshers Named Florida State League All-Stars &nbsp;&nbsp; MLB.com",
@@ -936,6 +962,19 @@
       ],
       "injury": null,
       "matchedQuery": "Lehigh Valley IronPigs Phillies"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbmRqTWNfWmF0dElLSENPM1pHN0xFc3g4UFN0Wk9KXzZmUG0yNTJ1Uk51b1I3Z0t0bmRsT183ak8yb2MweWdlNHJlLTJWV216Y01XUUdIS2lTRk95dzV0Qnh1MmhONVRhckl1Tkc5NFBTTVRqOUVabERLRmoxbEdLWkgzbUNnamoxYWZpSXFSNmFUX1YzT05mMFlDUThZaE5ZUXZwamVuU0Qxdw?oc=5",
+      "title": "Reading Fightin Phils returning to playoffs for first time since 2019 - Reading Eagle",
+      "summary": "Reading Fightin Phils returning to playoffs for first time since 2019 &nbsp;&nbsp; Reading Eagle",
+      "source": "Reading Eagle",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbmRqTWNfWmF0dElLSENPM1pHN0xFc3g4UFN0Wk9KXzZmUG0yNTJ1Uk51b1I3Z0t0bmRsT183ak8yb2MweWdlNHJlLTJWV216Y01XUUdIS2lTRk95dzV0Qnh1MmhONVRhckl1Tkc5NFBTTVRqOUVabERLRmoxbEdLWkgzbUNnamoxYWZpSXFSNmFUX1YzT05mMFlDUThZaE5ZUXZwamVuU0Qxdw?oc=5",
+      "publishedAt": "2026-09-11T07:00:00.000Z",
+      "tags": [
+        "general"
+      ],
+      "injury": null,
+      "matchedQuery": "Reading Fightin Phils Phillies"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMUJ2U0NrNUx0NlJrQXljWkM4a1JhaUtoYXBkNGZiQTNhbi1Wb01TSjEzTzFyTkM5TlFkc3BhSExhakN5NzllZng2MHpWeWxycDVnd3BJYUEwaks4QnNRQ2QxeFdjZVdoODVCbFBsdFpYU29iRUdHUXlxUzRzcTBtTko0NVJmMkktYmpOTzd5MmVOa1JqQlHSAaIBQVVfeXFMUEh4YUJYbWM2YTBRMHhJWi10V2VtV28taWl6OTROTG0wakpuUjhhNG1vWFRmQlpIQ2NGSklqWVBuTE1KR3N2eUs2RkR6SDdQUXNKSjNnbnBvLVRvOXZtcnJJVWVSMjVGNU5OeG5SRGpuOGszRDFhTGVTajlXRDZ0WDFPb3pTR0tHY2RGeEZzSDgxMENHV0ZqWDhEOXY3MzJEeDZB?oc=5",
@@ -1037,19 +1076,6 @@
       "publishedAt": "2026-09-08T07:00:00.000Z",
       "tags": [
         "general"
-      ],
-      "injury": null,
-      "matchedQuery": "Phillies prospect rehab assignment"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMWQ5OTdWaTZWZU9qVDViN1pOVGYwc1dVSm1FQ0xTb1MxeVBudW9rYjRHWGRxejBuZGVZTm9pVV9uRDYwVFp3YjR1amZidjZ5cUVqbFNJUkEzNndLakY0RXBUajNQLTkzSTR1cDdDM3AwMUI0Y0F5MEd2blRveERqWm8tSkpqYkhPNW5MM3ZMdzcwRXFGT3EyNUJXako2cnR5VlNnRmZZNA?oc=5",
-      "title": "Phillies prospect Aidan Miller moves up to double A in his return from injury - Inquirer.com",
-      "summary": "Phillies prospect Aidan Miller moves up to double A in his return from injury &nbsp;&nbsp; Inquirer.com",
-      "source": "Inquirer.com",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMWQ5OTdWaTZWZU9qVDViN1pOVGYwc1dVSm1FQ0xTb1MxeVBudW9rYjRHWGRxejBuZGVZTm9pVV9uRDYwVFp3YjR1amZidjZ5cUVqbFNJUkEzNndLakY0RXBUajNQLTkzSTR1cDdDM3AwMUI0Y0F5MEd2blRveERqWm8tSkpqYkhPNW5MM3ZMdzcwRXFGT3EyNUJXako2cnR5VlNnRmZZNA?oc=5",
-      "publishedAt": "2026-09-08T07:00:00.000Z",
-      "tags": [
-        "injury"
       ],
       "injury": null,
       "matchedQuery": "Phillies prospect rehab assignment"
@@ -1158,19 +1184,6 @@
       ],
       "injury": null,
       "matchedQuery": "Phillies prospect injury"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5zbDNRTVp3ZHd0MjV4Wmw1M2RiRUNvcGRQRXE4d2RfMHVXSjJibGxsQTVxRWN5bTZiU24xbkYwWjlpZlV0QXhvN01pQjVqT3UzNDdjc2syZ2dWTjFhdFB2LTY1RHZxV0RlRzB3Rk96Q3JOc1ZaRnNyWQ?oc=5",
-      "title": "Threshers Playoff Primer - MLB.com",
-      "summary": "Threshers Playoff Primer &nbsp;&nbsp; MLB.com",
-      "source": "MLB.com",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5zbDNRTVp3ZHd0MjV4Wmw1M2RiRUNvcGRQRXE4d2RfMHVXSjJibGxsQTVxRWN5bTZiU24xbkYwWjlpZlV0QXhvN01pQjVqT3UzNDdjc2syZ2dWTjFhdFB2LTY1RHZxV0RlRzB3Rk96Q3JOc1ZaRnNyWQ?oc=5",
-      "publishedAt": "2026-09-03T18:18:43.000Z",
-      "tags": [
-        "general"
-      ],
-      "injury": null,
-      "matchedQuery": "Clearwater Threshers Phillies"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1NNGJKTGZ6UU1JSDc4M3Mzem5BUTRQWl9mQ1BoWkxhcWpRWHBZR0VwUE42REhXVV9CVXVsV2o2S3NtX2ttUElGZ2Q5dTYxb0NrNTYxWWticFNuSXA3cFR6eWREeHJXVmxOT1hfSTQ5TzVkWFkwOU9HWWhWRDRtUQ?oc=5",
@@ -1316,19 +1329,6 @@
       "matchedQuery": "Phillies minor league injured list"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0tY2pXUVNza3JkemxNRVROOVo5eWpCN3VjWGVmclA1eG9mbW1BV25jODY4TFFRU2gwOUlGeGd2MU5sdXYxcWQyYnJyd0dZSDE5V3Y1bEhmTUQxRHdIVjN2elk2cVNNbkxxWVplY2JtaUhxMllkQlZ3ZVJR?oc=5",
-      "title": "Rafael Marchán's two-hit game | 08/23/2026 | IronPigs - MLB.com",
-      "summary": "Rafael Marchán's two-hit game | 08/23/2026 | IronPigs &nbsp;&nbsp; MLB.com",
-      "source": "MLB.com",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0tY2pXUVNza3JkemxNRVROOVo5eWpCN3VjWGVmclA1eG9mbW1BV25jODY4TFFRU2gwOUlGeGd2MU5sdXYxcWQyYnJyd0dZSDE5V3Y1bEhmTUQxRHdIVjN2elk2cVNNbkxxWVplY2JtaUhxMllkQlZ3ZVJR?oc=5",
-      "publishedAt": "2026-08-23T07:00:00.000Z",
-      "tags": [
-        "general"
-      ],
-      "injury": null,
-      "matchedQuery": "Lehigh Valley IronPigs Phillies"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wUnNmMmFwTlowQUNhSkwySEQ2WmNWdGVHQWV2WHNOeVVURWxRX3c0MjMzZHp6SWxTb2ZTR2N1Z0IzVnZMT0Q1b2ZMX2hJOFBzTDhJTW1ac29QSUdiazFLV1hGcENHVGFONlJkZ292MzM2WmlfU1E?oc=5",
       "title": "Thursday's BlueClaws Game Postponed, Double-Header on Friday - MLB.com",
       "summary": "Thursday's BlueClaws Game Postponed, Double-Header on Friday &nbsp;&nbsp; MLB.com",
@@ -1352,7 +1352,7 @@
         "general"
       ],
       "injury": null,
-      "matchedQuery": "Phillies prospects"
+      "matchedQuery": "Jersey Shore BlueClaws Phillies"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wYTVobDFZc2d1cHpGMHV4SmZRUTVRaHY3Y0I4cTc1NHdkWVlRWC1uLVpiajRxMU9UdFRtb2dwUkpuOUJPd0hSaVVTM2lLNjhmUFBrcFQzMHRwWW00dVNQb2gxTXlBY0tFZmFTVjU4Q1hmenh6QVl5TUtQTDAyNjA?oc=5",
@@ -1381,6 +1381,19 @@
       "matchedQuery": "Lehigh Valley IronPigs Phillies"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMEw2X29xWHNXT0twU0p2ZXNPQUh2Y3BONlVXX0kyelNKYUszczZ2OVRpZ1lxVXRFczl6MnppQVF1UDdBWmFwYjk2NC1tSUpEV3lmVjRNREotSWZjRlFRcEhwc19KU3JqWmRUTjB3WGhlQTJlcElzODdKam5vb3pVN2RRbjRWNDJyWktR?oc=5",
+      "title": "Roman Anthony rehab, Justin Gonzales debut with Red Sox Double-A Portland Sea Dogs - MLB.com",
+      "summary": "Roman Anthony rehab, Justin Gonzales debut with Red Sox Double-A Portland Sea Dogs &nbsp;&nbsp; MLB.com",
+      "source": "MLB.com",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMEw2X29xWHNXT0twU0p2ZXNPQUh2Y3BONlVXX0kyelNKYUszczZ2OVRpZ1lxVXRFczl6MnppQVF1UDdBWmFwYjk2NC1tSUpEV3lmVjRNREotSWZjRlFRcEhwc19KU3JqWmRUTjB3WGhlQTJlcElzODdKam5vb3pVN2RRbjRWNDJyWktR?oc=5",
+      "publishedAt": "2026-08-18T07:00:00.000Z",
+      "tags": [
+        "general"
+      ],
+      "injury": null,
+      "matchedQuery": "Phillies prospect rehab assignment"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNa21nTFZ0ZkJJQ21idVp3RkVmZUY3eXVyU09ReFZZS1NiaWVvUmZtWncxUlg5QzVaeVNJUVdIb1ZaNGxURHNuMmRIQkdaczB0SExoanlFY2NBaGo5SGlfaFB2YWZLTVc2YktXclRCVGVzRHgtd0pCT0ZEQl9aMzNERDk3NnVnN0RIVi1tUw?oc=5",
       "title": "Phillies' Top Prospect Slammed With Rough Update - Yahoo Sports",
       "summary": "Phillies' Top Prospect Slammed With Rough Update &nbsp;&nbsp; Yahoo Sports",
@@ -1405,19 +1418,6 @@
       ],
       "injury": null,
       "matchedQuery": "Clearwater Threshers Phillies"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOURJXzFjNmNpVFFCT1NiekF6enA1NWRTN3pWandXcHp2X3lQOC1fTWFOUFkxamhXWXhlR2E1NGduVjdYbzE1aGlxY1lmNWpoV1JyVk9ORFZzYThLSS1YY3ZGR3VLQkRJUmRjWVRPQndaWWplQ21sUEh5Z1B0Y0FNaDhlYlNSb003ZjBlcHVnTi1TSzZRM2c?oc=5",
-      "title": "Phillies Prospect Watch: Dante Nori Makes Rehab Start, Leaves Early - Philadelphia Sports Now",
-      "summary": "Phillies Prospect Watch: Dante Nori Makes Rehab Start, Leaves Early &nbsp;&nbsp; Philadelphia Sports Now",
-      "source": "Philadelphia Sports Now",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOURJXzFjNmNpVFFCT1NiekF6enA1NWRTN3pWandXcHp2X3lQOC1fTWFOUFkxamhXWXhlR2E1NGduVjdYbzE1aGlxY1lmNWpoV1JyVk9ORFZzYThLSS1YY3ZGR3VLQkRJUmRjWVRPQndaWWplQ21sUEh5Z1B0Y0FNaDhlYlNSb003ZjBlcHVnTi1TSzZRM2c?oc=5",
-      "publishedAt": "2026-08-16T07:00:00.000Z",
-      "tags": [
-        "general"
-      ],
-      "injury": null,
-      "matchedQuery": "Phillies prospect rehab assignment"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tZXJLS041anFBTEw5Zk5kVmh4N0oyRExYZmZDU0RSYzV3eFRFSXRoMWNRbFl1MTNuZDFwLWloaGxFSHZIM3hTbWV4NWR4a21QZlZuTi1CU242V3Z1cnVrWHFZZTVHZWdvUFA1dzdEUTBJZw?oc=5",
@@ -1577,19 +1577,6 @@
       "matchedQuery": "Phillies minor league injured list"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSTdBUnNrVEFrLVFnTFd5a01KaTBGYU0tSGZMMUdiZ1pveGRSdkpiV2ZKUk13NlJFQzBkV1NONWlEdWZqOFc1NXZJbjRWdUVyVm0zTFdYdFItYkJqN1dIeXY2QlFaQzlWUGYxX2xyemxTU05pYXVlbjUwOVROdzVQbFgzSEJON1JjTUtfTlNudjlYUDBvWWFqdVRMTV9OcFJlT1J5YWtxTFp5TUt1eTBHRTR3dG4wU3h6NDFlRERoVG5YekhiZ0HSAc4BQVVfeXFMTlUyUWtzOVIzaVJXd0stSElWejNiTC0tbHVMMEZOMldwdlo4emo1cGNQU1kxT0dnNUp5by13WXQ2OVhnZTBpQzVFMnQxTmJvbDFPRm9IMmd3c1d0WFhJbEtONVVOQVpGSUxYMXF4TTRHeEpVRW9abThUS0xZWDdBeGRzVmtqVncwMjJrR3VMTFoxdGtZLUlwWWNaTE53WGpJd3c3Q19GN2UyU0tmNmtBa0RqYmpKMVR1R1NqSWZCeHRnUU56a2JIOXB0NTFuWFE?oc=5",
-      "title": "Phillies notes: Hill, Painter updates, defensive alignment, prospect watch - NBC Sports Philadelphia",
-      "summary": "Phillies notes: Hill, Painter updates, defensive alignment, prospect watch &nbsp;&nbsp; NBC Sports Philadelphia",
-      "source": "NBC Sports Philadelphia",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSTdBUnNrVEFrLVFnTFd5a01KaTBGYU0tSGZMMUdiZ1pveGRSdkpiV2ZKUk13NlJFQzBkV1NONWlEdWZqOFc1NXZJbjRWdUVyVm0zTFdYdFItYkJqN1dIeXY2QlFaQzlWUGYxX2xyemxTU05pYXVlbjUwOVROdzVQbFgzSEJON1JjTUtfTlNudjlYUDBvWWFqdVRMTV9OcFJlT1J5YWtxTFp5TUt1eTBHRTR3dG4wU3h6NDFlRERoVG5YekhiZ0HSAc4BQVVfeXFMTlUyUWtzOVIzaVJXd0stSElWejNiTC0tbHVMMEZOMldwdlo4emo1cGNQU1kxT0dnNUp5by13WXQ2OVhnZTBpQzVFMnQxTmJvbDFPRm9IMmd3c1d0WFhJbEtONVVOQVpGSUxYMXF4TTRHeEpVRW9abThUS0xZWDdBeGRzVmtqVncwMjJrR3VMTFoxdGtZLUlwWWNaTE53WGpJd3c3Q19GN2UyU0tmNmtBa0RqYmpKMVR1R1NqSWZCeHRnUU56a2JIOXB0NTFuWFE?oc=5",
-      "publishedAt": "2026-08-06T07:00:00.000Z",
-      "tags": [
-        "general"
-      ],
-      "injury": null,
-      "matchedQuery": "Phillies prospect injury"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQckRnTGVFS2RKU281UnppOFB4dFRSR2pWMHZRYXpRa3JKMUM3ZEtWbWNRWElWaXZGdGR3eFNLVkIzOUItNWNsWDI2alVpOGZKUVRCbGRsZmF0eDhadTNJcDBuV2NYd1JhU28tQ0xOM0dqVzQ2OTlRNDllUFZhaVg4Y1pfbDVza0J1QzhLMUJQdmdrNFFuck42NA?oc=5",
       "title": "Bogenpohl’s First Blast Puts Threshers Ahead for Good - MLB.com",
       "summary": "Bogenpohl’s First Blast Puts Threshers Ahead for Good &nbsp;&nbsp; MLB.com",
@@ -1681,6 +1668,32 @@
       "matchedQuery": "Jersey Shore BlueClaws Phillies"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aVEZIMlJ4cVFFdEpQUEgwMU41WGV0S2o4YzkyS1F2Z0Nkb2tqOHMwbHZ1bTd3cWlNZEtNd0h5SkQwY3dtTnphSXp4Z2x1aXo3WG10d3c0azdNaFFYanc?oc=5",
+      "title": "Tyler Spangler Stats, Age, Position, Height, Weight, Fantasy & News | MiLB.com - MLB.com",
+      "summary": "Tyler Spangler Stats, Age, Position, Height, Weight, Fantasy & News | MiLB.com &nbsp;&nbsp; MLB.com",
+      "source": "MLB.com",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aVEZIMlJ4cVFFdEpQUEgwMU41WGV0S2o4YzkyS1F2Z0Nkb2tqOHMwbHZ1bTd3cWlNZEtNd0h5SkQwY3dtTnphSXp4Z2x1aXo3WG10d3c0azdNaFFYanc?oc=5",
+      "publishedAt": "2026-07-25T01:32:23.000Z",
+      "tags": [
+        "general"
+      ],
+      "injury": null,
+      "matchedQuery": "Phillies minor leagues"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5MUVAzcm85MFdDeDloa3lwcDBXY3gyOEFUR0ZYUEJHSXBUS2ZJOHBBRDd1NGxac0pVajdZclZJMExkYXJOX0NfWTRsWVNMYmNINktOWDhUNXc1ZS1UMFVEUWY0QQ?oc=5",
+      "title": "Cyclones and BlueClaws Series Opener Postponed on Tuesday - MLB.com",
+      "summary": "Cyclones and BlueClaws Series Opener Postponed on Tuesday &nbsp;&nbsp; MLB.com",
+      "source": "MLB.com",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5MUVAzcm85MFdDeDloa3lwcDBXY3gyOEFUR0ZYUEJHSXBUS2ZJOHBBRDd1NGxac0pVajdZclZJMExkYXJOX0NfWTRsWVNMYmNINktOWDhUNXc1ZS1UMFVEUWY0QQ?oc=5",
+      "publishedAt": "2026-07-24T07:00:00.000Z",
+      "tags": [
+        "general"
+      ],
+      "injury": null,
+      "matchedQuery": "Jersey Shore BlueClaws Phillies"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOai1uS1V4eFN5bWFCRlBrRUNlWG1LM0NnNkpzcmFiU3BXTG9ua1dsR0ktU0VITWJBZnZyUjkxSVBxeTIwUnNnY0xFaExsck03Sk9WNHRVc3NBbHRVM0ZvTlJYYURIYno2VkIyWWlfajRFSW9kQlVyeW8zNnB1dGlXRjBkU0M3bmtfU0hCdVhVRDZYWFVXYkZzYTdmQzZLQ1JHQ0syT2JJVHpNWGNMYU5JaTU1d2xpT2M?oc=5",
       "title": "Blue Jays Minor League Musings: Arjun Nimmala’s power stroke and FCL Jays looking to repeat as champions - Blue Jays Nation",
       "summary": "Blue Jays Minor League Musings: Arjun Nimmala’s power stroke and FCL Jays looking to repeat as champions &nbsp;&nbsp; Blue Jays Nation",
@@ -1705,6 +1718,19 @@
       ],
       "injury": null,
       "matchedQuery": "Lehigh Valley IronPigs Phillies"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOFpmbWhra0lLX0pxQ19SY2tFMzJNOGlKNWdqYXZ1U3dVVkhUNVlSX2JnbE05V0lWcG8wSEluVkg2aVBqcUtTaGhiS0lsZjBra0N3UEd0NFRtRkRTZ2Z1TTlZQWNUNElhUXZremJtSEVEMTlJUzZrZzNNZm9hUHFsekVCUQ?oc=5",
+      "title": "Tuesday's BlueClaws Game Postponed - MLB.com",
+      "summary": "Tuesday's BlueClaws Game Postponed &nbsp;&nbsp; MLB.com",
+      "source": "MLB.com",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOFpmbWhra0lLX0pxQ19SY2tFMzJNOGlKNWdqYXZ1U3dVVkhUNVlSX2JnbE05V0lWcG8wSEluVkg2aVBqcUtTaGhiS0lsZjBra0N3UEd0NFRtRkRTZ2Z1TTlZQWNUNElhUXZremJtSEVEMTlJUzZrZzNNZm9hUHFsekVCUQ?oc=5",
+      "publishedAt": "2026-07-21T07:00:00.000Z",
+      "tags": [
+        "general"
+      ],
+      "injury": null,
+      "matchedQuery": "Jersey Shore BlueClaws Phillies"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc282UC14dksxRlNQbFBxejNLbHRzSG5naEQ3RnNJcjVva3hzd2l1YXRQSmV0RThoWW1EUXVleXpobmNQUDBXTVNGU2lKUmx6WXREZG9hc0NpbWVQNkFGLWMwSGplQ2NPQXUyWE5QN2ZPNXI2a0l6RUhSSng0dGhldC1UeGZSR1NlVkh2VmE3b2JnRlhGdHNlTG9sbG14MncwT25KOVR2MFV3UEU?oc=5",
@@ -1772,19 +1798,6 @@
       "matchedQuery": "Lehigh Valley IronPigs Phillies"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNNWpiTWxSQUdfT3BxOEhTcDJfcHZ0NDc0Wkh1SHgwS05pNDJWdEdlaU9URUlnNkhZdUwxdXloS1dBLVZNWjRHaGlYVHZ3Y3h1UzZLY3BVYnJ2SEMzUHNPNlhaV2ljVjZvcy1SaTNDUFIwcTNPUVFDV3cwdlBVZw?oc=5",
-      "title": "Update on Saturday's Game (July 4th) | BlueClaws - MLB.com",
-      "summary": "Update on Saturday's Game (July 4th) | BlueClaws &nbsp;&nbsp; MLB.com",
-      "source": "MLB.com",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNNWpiTWxSQUdfT3BxOEhTcDJfcHZ0NDc0Wkh1SHgwS05pNDJWdEdlaU9URUlnNkhZdUwxdXloS1dBLVZNWjRHaGlYVHZ3Y3h1UzZLY3BVYnJ2SEMzUHNPNlhaV2ljVjZvcy1SaTNDUFIwcTNPUVFDV3cwdlBVZw?oc=5",
-      "publishedAt": "2026-07-04T17:01:37.000Z",
-      "tags": [
-        "general"
-      ],
-      "injury": null,
-      "matchedQuery": "Jersey Shore BlueClaws Phillies"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcUhYcjROdUVETTZGT01ZSWpZT3UxMzRTQk5mMlhkMTFzTHFzQkhFS0pLS1U5c1ZMVUNmSXJMQnBlTGhsNU5aMF9ySy1ic0FVUFZBelBlbXhTRmlPdFVSdmtJZTd5ZllpWW9icmQ1QWsyb3dOWVE4cGZSLWtJWjZjTlhndWlJRnV3cGxaQVNQVQ?oc=5",
       "title": "Phillies right-hander Andrew Painter fans six | 07/05/2026 | IronPigs - MLB.com",
       "summary": "Phillies right-hander Andrew Painter fans six | 07/05/2026 | IronPigs &nbsp;&nbsp; MLB.com",
@@ -1809,6 +1822,19 @@
       ],
       "injury": null,
       "matchedQuery": "Phillies minor league injured list"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZE96SURWM2hEWDFGcFBfbmRoeUlxVDF1Rm9pZk9XajloTW9pcjh3LWJKQ0wxSHcxMHMyVFZocFJBVUhTOU9VXzVTRlpPSmVTbmhPa1E1aklTdTJ1cmwxN1FVTFlDanB2cGI5VElaZWZWb1JtN2Z6NlhjeHNQSmZXRVNPQV9jOWgtMEo5ZkdwbElaOHdia3Rv?oc=5",
+      "title": "Marty Gair Earns Phillies Pitcher of the Month for June - MLB.com",
+      "summary": "Marty Gair Earns Phillies Pitcher of the Month for June &nbsp;&nbsp; MLB.com",
+      "source": "MLB.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZE96SURWM2hEWDFGcFBfbmRoeUlxVDF1Rm9pZk9XajloTW9pcjh3LWJKQ0wxSHcxMHMyVFZocFJBVUhTOU9VXzVTRlpPSmVTbmhPa1E1aklTdTJ1cmwxN1FVTFlDanB2cGI5VElaZWZWb1JtN2Z6NlhjeHNQSmZXRVNPQV9jOWgtMEo5ZkdwbElaOHdia3Rv?oc=5",
+      "publishedAt": "2026-07-03T20:49:59.000Z",
+      "tags": [
+        "general"
+      ],
+      "injury": null,
+      "matchedQuery": "Clearwater Threshers Phillies"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTmRKQWFEaUdLMWg3aC0yWTVQSUpvajd4OHZWRkFTUC1WUjd4cnZTN2FJUUxlR1VUZVZtQkZlcHhGTlpSVWhDbXBYdTF0eDNFa0hGNTZtanJ0RjRjRjh0UnEyOGNFbzdIS3g0Z3VkLXV6QmtHSkl4UzVhY3JSQTNJN2Z2c0p5STB6cVR3NWNuTVgzSkZjNFlPTzNEZDE?oc=5",
@@ -1876,19 +1902,6 @@
       "matchedQuery": "Phillies minor leagues"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbFZUNXNnMS03SFluMFE1eGZLaGNnZGpGLWlSQ0pBUHNDUVFsamlFSTlTQUZxVEVpRGNCR0dfVGpwYzdnMzhOQlFveDF3c0tzbUF4N0RTdnpnS2dFRmdaMnVaeG1aZzI3NkZQb0RFd2JSd0VCNHVFT215bzBWcDhCb1lCODIzaEhTa3lFUGlEejFkaHoxaXhtTFk5OU5kZnkxQ1FURW9Pb3BSajlEMUlIdzFpN3Y5dG5rRDVxdzRQTQ?oc=5",
-      "title": "Lehigh Valley IronPigs: With 20th anniversary and stadium naming contract ending, what’s in a name? - The Morning Call",
-      "summary": "Lehigh Valley IronPigs: With 20th anniversary and stadium naming contract ending, what’s in a name? &nbsp;&nbsp; The Morning Call",
-      "source": "The Morning Call",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbFZUNXNnMS03SFluMFE1eGZLaGNnZGpGLWlSQ0pBUHNDUVFsamlFSTlTQUZxVEVpRGNCR0dfVGpwYzdnMzhOQlFveDF3c0tzbUF4N0RTdnpnS2dFRmdaMnVaeG1aZzI3NkZQb0RFd2JSd0VCNHVFT215bzBWcDhCb1lCODIzaEhTa3lFUGlEejFkaHoxaXhtTFk5OU5kZnkxQ1FURW9Pb3BSajlEMUlIdzFpN3Y5dG5rRDVxdzRQTQ?oc=5",
-      "publishedAt": "2026-06-28T07:00:00.000Z",
-      "tags": [
-        "general"
-      ],
-      "injury": null,
-      "matchedQuery": "Lehigh Valley IronPigs Phillies"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUTdCQUlVU3hwNG9oX2NlcmdpbXlyMDBRU05QNjNyc1ViTUhaMFAxUDZMRkQtUnZNcUFtLXpjUXdRQUxmYm94SXFISkRJUUQ5Y3lNR3l5bWVsUlgyZ01lc1k1QVpHSjlSUUctQWtNd3JySFM5NnZiNk1jM05lVy1OSk92U2pqamgwWFpRRWU0Wl95cU9aNWV0NU9MTjg5S2RfU3M4?oc=5",
       "title": "Andrew Painter minimizes damage in his 2026 debut for IronPigs after being demoted from the Phillies - The Morning Call",
       "summary": "Andrew Painter minimizes damage in his 2026 debut for IronPigs after being demoted from the Phillies &nbsp;&nbsp; The Morning Call",
@@ -1902,17 +1915,30 @@
       "matchedQuery": "Lehigh Valley IronPigs Phillies"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeEV3c0Y4WUdrU3RtdDEyM1pvZjVNWnJhMVp4ZFBXNlB2dFZuVXFCaWM5T2JUZzFTMWRIaGtNUUZPWXpsWnROQXBJdUQ5NTdPT1MzaGNTbDFZRjNJU3l2QmY5dnVkbTFkSjctTW5tWkNHUWJiNWIxSFdRLTVQcGwtdmprWWxiaXdwNk5faWM1WQ?oc=5",
-      "title": "Phillies Sign Former Oklahoma Sooners Catcher to Add Much-Needed Depth - Yahoo Sports",
-      "summary": "Phillies Sign Former Oklahoma Sooners Catcher to Add Much-Needed Depth &nbsp;&nbsp; Yahoo Sports",
-      "source": "Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeEV3c0Y4WUdrU3RtdDEyM1pvZjVNWnJhMVp4ZFBXNlB2dFZuVXFCaWM5T2JUZzFTMWRIaGtNUUZPWXpsWnROQXBJdUQ5NTdPT1MzaGNTbDFZRjNJU3l2QmY5dnVkbTFkSjctTW5tWkNHUWJiNWIxSFdRLTVQcGwtdmprWWxiaXdwNk5faWM1WQ?oc=5",
-      "publishedAt": "2026-06-26T07:00:00.000Z",
+      "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbFZUNXNnMS03SFluMFE1eGZLaGNnZGpGLWlSQ0pBUHNDUVFsamlFSTlTQUZxVEVpRGNCR0dfVGpwYzdnMzhOQlFveDF3c0tzbUF4N0RTdnpnS2dFRmdaMnVaeG1aZzI3NkZQb0RFd2JSd0VCNHVFT215bzBWcDhCb1lCODIzaEhTa3lFUGlEejFkaHoxaXhtTFk5OU5kZnkxQ1FURW9Pb3BSajlEMUlIdzFpN3Y5dG5rRDVxdzRQTQ?oc=5",
+      "title": "Lehigh Valley IronPigs: With 20th anniversary and stadium naming contract ending, what’s in a name? - The Morning Call",
+      "summary": "Lehigh Valley IronPigs: With 20th anniversary and stadium naming contract ending, what’s in a name? &nbsp;&nbsp; The Morning Call",
+      "source": "The Morning Call",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbFZUNXNnMS03SFluMFE1eGZLaGNnZGpGLWlSQ0pBUHNDUVFsamlFSTlTQUZxVEVpRGNCR0dfVGpwYzdnMzhOQlFveDF3c0tzbUF4N0RTdnpnS2dFRmdaMnVaeG1aZzI3NkZQb0RFd2JSd0VCNHVFT215bzBWcDhCb1lCODIzaEhTa3lFUGlEejFkaHoxaXhtTFk5OU5kZnkxQ1FURW9Pb3BSajlEMUlIdzFpN3Y5dG5rRDVxdzRQTQ?oc=5",
+      "publishedAt": "2026-06-28T07:00:00.000Z",
       "tags": [
         "general"
       ],
       "injury": null,
-      "matchedQuery": "FCL Phillies"
+      "matchedQuery": "Lehigh Valley IronPigs Phillies"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWllkN19kNE5lWW5TQVljNkdEX2U5bGRuV3B1OFhPQTBZM0xPbXY3VDYtanJSbzM5RW5jWGU2UTZubGU4YkM1djlKOFg0ekRZZnZ0XzRNTlh0eWJtUXlCcFNFekZiY2liMHdPeU9tWWVTbUFqeUJGd1ZnRmlQeUM0LWJfenNleTgwQTNZcGhCVXEyN3R1MWlzb1JLeGFxaUY4Yl9TVzRB?oc=5",
+      "title": "Phillies Sign Veteran Outfielder to Minor League Deal With Opt Out - Sports Illustrated",
+      "summary": "Phillies Sign Veteran Outfielder to Minor League Deal With Opt Out &nbsp;&nbsp; Sports Illustrated",
+      "source": "Sports Illustrated",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWllkN19kNE5lWW5TQVljNkdEX2U5bGRuV3B1OFhPQTBZM0xPbXY3VDYtanJSbzM5RW5jWGU2UTZubGU4YkM1djlKOFg0ekRZZnZ0XzRNTlh0eWJtUXlCcFNFekZiY2liMHdPeU9tWWVTbUFqeUJGd1ZnRmlQeUM0LWJfenNleTgwQTNZcGhCVXEyN3R1MWlzb1JLeGFxaUY4Yl9TVzRB?oc=5",
+      "publishedAt": "2026-06-27T07:00:00.000Z",
+      "tags": [
+        "general"
+      ],
+      "injury": null,
+      "matchedQuery": "Phillies minor leagues"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONHFiQkNrc29qdXZXdmk2MUxGSm9TZmFqZ0ZVdEJWSVZPamJ0d0hIanlPYjFOVEVidTZ5S291cjB6WXdIeFdhOXhOcGhLRld2SS0yMENvSE9JclpVUkloTGJZOVdSYVNHVWU5TFZnMU1EaTBJOC1jdjNTdUJuLU1DN2dsLVh2YkpzekQyQzNHSDl1RzZqZ0E5UWtBNDJ1OXBDX2JPWnpmXzBiRDc3MVpoWFp0d3J3NUh5LWxpLTJyb01FUjlxZjJVS01lR2VRQ2xCRHk0OU5MYm8?oc=5",
@@ -1993,19 +2019,6 @@
       "matchedQuery": "Phillies prospect rehab assignment"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQel9POWs3MXNrVzFLN29IMU4tS21DX2RrdldYLU5nQU1Vb2s3MER0c1dMMXFkUzdET0pnbE1GNjFDSllodnZ0dFBkZHVLaV9sdElvMFVySWx6di0xbm1FdmdTcTQ1UGtKOGktNUM1WkdWMjMwNUduVTZhcU5UZHVqOQ?oc=5",
-      "title": "Liberty Ignited Itinerary Announced - MLB.com",
-      "summary": "Liberty Ignited Itinerary Announced &nbsp;&nbsp; MLB.com",
-      "source": "MLB.com",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQel9POWs3MXNrVzFLN29IMU4tS21DX2RrdldYLU5nQU1Vb2s3MER0c1dMMXFkUzdET0pnbE1GNjFDSllodnZ0dFBkZHVLaV9sdElvMFVySWx6di0xbm1FdmdTcTQ1UGtKOGktNUM1WkdWMjMwNUduVTZhcU5UZHVqOQ?oc=5",
-      "publishedAt": "2026-06-08T14:55:09.000Z",
-      "tags": [
-        "general"
-      ],
-      "injury": null,
-      "matchedQuery": "Lehigh Valley IronPigs Phillies"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbENwY25rN1lJamVLUnFYOVJOckZacFBwM3pIQWJEY3lOY0MtRHhnVFdjVFJCVFloWUVMX2NVcVJqQk5PUW82Q0paLUFUaEd0RENTTXVGeVFYWDRqdVVsVXFpNlA0R2NkdHNtMmpGbHdFODJ1NkRVN3g0eG83MDBJYktlRG51TGpPcnhZ0gGXAUFVX3lxTE1uT2hTejkzZk5YdWh5ZTQwT2dTN0lmWW9BMmdJZUtUN2hLR185Ul91US1EVTJsR1RjSVdUR0puQThMQlR4bTFfRVdaV2ttUDdCYXpQX0gwc01HVExZdFp3NEtHV01majdVSVlnN3N0QmtCLXBPSXE2ZE1wRTRXbFRJZUw4TGkzbTNodk55UVZseUtOZlhlX1k?oc=5",
       "title": "What's the Phillies' plan for Painter amid struggles? - MLB.com",
       "summary": "What's the Phillies' plan for Painter amid struggles? &nbsp;&nbsp; MLB.com",
@@ -2032,19 +2045,6 @@
       "matchedQuery": "Reading Fightin Phils Phillies"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMnEyNzMxZXRST25vS0tuNHNyUFdPVHhJUzVrVW12bG9LaGxLRXhfb2kwMzRILUppcnRIbGpwUHllV3BSN1YtaGNVYVB2OEhWc29Uem0yYTdnWjROY3pyMHdCR2FaSkVPYzk3RkFYSDVrdmI1SkF0dU5iSlItVl8tUkR5UU04ZWZYNTZqWGhYam1CbWNZcEdVVWV0RUE?oc=5",
-      "title": "Phillies Announce Minor League Players of the Month for May - Sports Illustrated",
-      "summary": "Phillies Announce Minor League Players of the Month for May &nbsp;&nbsp; Sports Illustrated",
-      "source": "Sports Illustrated",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMnEyNzMxZXRST25vS0tuNHNyUFdPVHhJUzVrVW12bG9LaGxLRXhfb2kwMzRILUppcnRIbGpwUHllV3BSN1YtaGNVYVB2OEhWc29Uem0yYTdnWjROY3pyMHdCR2FaSkVPYzk3RkFYSDVrdmI1SkF0dU5iSlItVl8tUkR5UU04ZWZYNTZqWGhYam1CbWNZcEdVVWV0RUE?oc=5",
-      "publishedAt": "2026-06-05T07:00:00.000Z",
-      "tags": [
-        "general"
-      ],
-      "injury": null,
-      "matchedQuery": "Phillies minor leagues"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdC1vRkQ1bGMteVpKajllTm5ORmNwQUx5N1JKS1NIS2dJQW1hd1ktRWNrX0cwQWtkV3NlbjVEak8zN0t4RmUyRmJZTFFZQm5CcXJnY09FdmEtV1NxUHNPSV9POXBINlhlanhST1B6RVVmOWlublBnclRnV1VsZV8zLW5pa1JfRW5nZlFJb2EzVnRtbnNGOVkyX1NLS0sxVlZiMEE?oc=5",
       "title": "Alex McFarlane Named Phillies Minor League Co-Pitcher of the Month for May - MLB.com",
       "summary": "Alex McFarlane Named Phillies Minor League Co-Pitcher of the Month for May &nbsp;&nbsp; MLB.com",
@@ -2056,6 +2056,32 @@
       ],
       "injury": null,
       "matchedQuery": "Phillies minor leagues"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTWRlcjZQOFdPUWFTTEUyWkd4YXg3M1cyMjhZMHhnNHJuTEdERXMwTWFIT3pYWUc2TWVBNjdtTTdoR1dYY2hQaUpNVXRrbHpiSEJDdXRUcTBSLWwxVVFaemxEeGhETkVHOTdqMHNIcVJoSjBXT0E5ZFREa1RBWFFJcUVpSGpLS3JwYzVGcNIBoAFBVV95cUxQSXZQbzdBVkJia3hEZENTWW5nTzFQdThjMFZVeFhTTm95dnBzTzhTTnBSejNJdWpUa05DbG5hUlpWUWxwdlN2NjFvcUJDUGoxcjYyTVUtemx6QnVGZFU1Zng4VWU2ZkhiZ0FOeE9VTXNURUoxbG5iN2hRclN2Y2VuQ1ppSmtpeGNhWlgyNkhNQzhEbUxTU180Q0dtc1ZfNGJi?oc=5",
+      "title": "Jasper’s McMillon released by Lehigh Valley IronPigs - KTRE",
+      "summary": "Jasper’s McMillon released by Lehigh Valley IronPigs &nbsp;&nbsp; KTRE",
+      "source": "KTRE",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTWRlcjZQOFdPUWFTTEUyWkd4YXg3M1cyMjhZMHhnNHJuTEdERXMwTWFIT3pYWUc2TWVBNjdtTTdoR1dYY2hQaUpNVXRrbHpiSEJDdXRUcTBSLWwxVVFaemxEeGhETkVHOTdqMHNIcVJoSjBXT0E5ZFREa1RBWFFJcUVpSGpLS3JwYzVGcNIBoAFBVV95cUxQSXZQbzdBVkJia3hEZENTWW5nTzFQdThjMFZVeFhTTm95dnBzTzhTTnBSejNJdWpUa05DbG5hUlpWUWxwdlN2NjFvcUJDUGoxcjYyTVUtemx6QnVGZFU1Zng4VWU2ZkhiZ0FOeE9VTXNURUoxbG5iN2hRclN2Y2VuQ1ppSmtpeGNhWlgyNkhNQzhEbUxTU180Q0dtc1ZfNGJi?oc=5",
+      "publishedAt": "2026-06-03T07:00:00.000Z",
+      "tags": [
+        "transaction"
+      ],
+      "injury": null,
+      "matchedQuery": "Lehigh Valley IronPigs Phillies"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcGFqLUtGOG1zNzRKM3pxOGxKNHpNTDNLUGFWbVlyd1l5Z29sZm50Q0ZTNmhoU1hBT1l6YTZzSG90QWhZYzRFZDNtdDFTNjNGa2hVSmVFcjZQUEl5SWU3UzhMVmV2WGVHN2tZRC16Tk1rUDQxNXphM0FzNm1CVjRCaUxONnkzYkpBVHNz?oc=5",
+      "title": "Top Phillies prospect Aidan Miller sidelined for two more months in injury crusher - Yahoo Sports",
+      "summary": "Top Phillies prospect Aidan Miller sidelined for two more months in injury crusher &nbsp;&nbsp; Yahoo Sports",
+      "source": "Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcGFqLUtGOG1zNzRKM3pxOGxKNHpNTDNLUGFWbVlyd1l5Z29sZm50Q0ZTNmhoU1hBT1l6YTZzSG90QWhZYzRFZDNtdDFTNjNGa2hVSmVFcjZQUEl5SWU3UzhMVmV2WGVHN2tZRC16Tk1rUDQxNXphM0FzNm1CVjRCaUxONnkzYkpBVHNz?oc=5",
+      "publishedAt": "2026-06-03T07:00:00.000Z",
+      "tags": [
+        "injury"
+      ],
+      "injury": null,
+      "matchedQuery": "Phillies prospect injury"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMjRjeG1hb292WDREbDZNU0ZsaGwyRWg5MlRfeVVXbWIwV21qR2kxbksyZnJrWVB3d2dNd2FCbGhWY2xJMkI0T2p0OHl1Wk5scUQ2a2pwdUEzQWpZQTU0NkVHYS10XzZaSXl1aGNtR3R4TldHWDliRUFkdGxwSi15UGt3b0EtUGQ1OUV6Slp1c2pFWW1kc09oRXplUktubGxsMmRCOVpsMzYwWFE5RnF6TA?oc=5",
@@ -2097,19 +2123,6 @@
       "matchedQuery": "Lehigh Valley IronPigs Phillies"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSTJhTHcybjRYYTE5bEx6aG9VQW9TZXFqdlJVZ3B0RDVFNnRYWXJnSDROenl1NjVqay04VTNWRmJvMXFsVnJXUVlXWGozVVFpd1paTDMzUkFOQ1FwaVpFdllwQkdDbTBsVG05ZHFXTGRtRnFad1RmZW8wa1hUMXlFeWtDU3hPeHIt?oc=5",
-      "title": "Phillies Prospect Watch: Matt Ferrara Ends May Strong - Philadelphia Sports Now",
-      "summary": "Phillies Prospect Watch: Matt Ferrara Ends May Strong &nbsp;&nbsp; Philadelphia Sports Now",
-      "source": "Philadelphia Sports Now",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSTJhTHcybjRYYTE5bEx6aG9VQW9TZXFqdlJVZ3B0RDVFNnRYWXJnSDROenl1NjVqay04VTNWRmJvMXFsVnJXUVlXWGozVVFpd1paTDMzUkFOQ1FwaVpFdllwQkdDbTBsVG05ZHFXTGRtRnFad1RmZW8wa1hUMXlFeWtDU3hPeHIt?oc=5",
-      "publishedAt": "2026-06-01T07:00:00.000Z",
-      "tags": [
-        "general"
-      ],
-      "injury": null,
-      "matchedQuery": "Phillies prospect rehab assignment"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBQVHZXQUljYU1pWmV3Rm50ZXQ0SWV4MFltbmRmMmc0R1llSjZid282WUIxR3c4cDJ1OGtwc3BMcl93M1k0c2NhVVZuSld1WEwyUVBpTHozR0RPTDB1cTc4OGs1THNXemhzSHBtc0o3eFBhNk0?oc=5",
       "title": "Brian Keller - Pitcher, Lehigh Valley IronPigs | Triple-A Affiliate - Philadelphia Phillies - ballysports.com",
       "summary": "Brian Keller - Pitcher, Lehigh Valley IronPigs | Triple-A Affiliate - Philadelphia Phillies &nbsp;&nbsp; ballysports.com",
@@ -2147,6 +2160,19 @@
       ],
       "injury": null,
       "matchedQuery": "Phillies prospect rehab assignment"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWDRRVlpLdTk5YXJzbXY2SnprMWowcnF4T29NdlNEX0JGWjI4cHZWamQ0OFl2VHhDMHZlT0lmaWhPRVQxZGJZS2YxWXlCbWtTeEl0NnRScHhTdkttVUhTdzZWVVRJaGtWMTNXa2FmSkpxOXZsYXpleVhaZkpOdzVjUkhadXVXYnBtS2pUNWpGWlpOY0gyRm5KbWlUbjZEZU1DWWlyS1BRaUZHYUdVbGtjd1ludW9ZNUl2aEpBaV84bHBaQQ?oc=5",
+      "title": "Which Phillies players are on the injured list? - Phillies Nation",
+      "summary": "Which Phillies players are on the injured list? &nbsp;&nbsp; Phillies Nation",
+      "source": "Phillies Nation",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWDRRVlpLdTk5YXJzbXY2SnprMWowcnF4T29NdlNEX0JGWjI4cHZWamQ0OFl2VHhDMHZlT0lmaWhPRVQxZGJZS2YxWXlCbWtTeEl0NnRScHhTdkttVUhTdzZWVVRJaGtWMTNXa2FmSkpxOXZsYXpleVhaZkpOdzVjUkhadXVXYnBtS2pUNWpGWlpOY0gyRm5KbWlUbjZEZU1DWWlyS1BRaUZHYUdVbGtjd1ludW9ZNUl2aEpBaV84bHBaQQ?oc=5",
+      "publishedAt": "2026-05-30T07:00:00.000Z",
+      "tags": [
+        "injury"
+      ],
+      "injury": null,
+      "matchedQuery": "Phillies minor league injured list"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYkNkZUhqdFJ6ckJzSGdGR2ROay0yR3hwOE03UkRfQzNDRzhDWTNkQmtfSjg5Tk1FcDJrYmo1MndpUzZUUG9yUWoyUDJWTDhMd292aC1JSTdJaTUtN1FtdFp6c2pIZ25UX2FKdFBDVGs4ZkRDcXdlVVBmR2JrSmhBWVg1VXNQcEpZYlE?oc=5",
@@ -2317,19 +2343,6 @@
       ],
       "injury": null,
       "matchedQuery": "Reading Fightin Phils Phillies"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5heGhnY2hPVk56Rm1jM1M2ZzV3NVlUV3ZXMmw5SDhQWFFJdUxWU09uSk1oRDl1dnBDQ3c1dGV4aDJISXVMNjNwY2JMa2lLM25VNzhHbVg3RUhjTmlOVEE?oc=5",
-      "title": "My Picks For Best Ballpark Food From The Jersey Shore BlueClaws - 92.7 WOBM",
-      "summary": "My Picks For Best Ballpark Food From The Jersey Shore BlueClaws &nbsp;&nbsp; 92.7 WOBM",
-      "source": "92.7 WOBM",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5heGhnY2hPVk56Rm1jM1M2ZzV3NVlUV3ZXMmw5SDhQWFFJdUxWU09uSk1oRDl1dnBDQ3c1dGV4aDJISXVMNjNwY2JMa2lLM25VNzhHbVg3RUhjTmlOVEE?oc=5",
-      "publishedAt": "2026-05-01T07:00:00.000Z",
-      "tags": [
-        "general"
-      ],
-      "injury": null,
-      "matchedQuery": "Jersey Shore BlueClaws Phillies"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVThpQVJmLTB0ZUxIMW9KOUFDa3NJc21BX3BPWExndjA0YU50bzZLUTVydklDMXVCVTg1QzNVVW5pbGlNb1plYV9PRWdqdHVpQ1A0RTlLbUpyek5kRGxPYzVhQ2ZRcXJWNTBpMmtTd3YyU0d0b0lvTHc5TzVrMnB5cFpVWW56QVRROXc?oc=5",
@@ -2527,19 +2540,6 @@
       "matchedQuery": "Phillies prospect rehab assignment"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lQ01FSUlOcU5wUVY1QnVab3VSSld5N05sWk5kcFFOdXhUUDlULUdOaVlEamJST19VbGJDaFJEWXBZNkR5bW1oNzNvYU5iMmtoOGh6RU9neTJERW1IR3JWV2hRUTRRd3FMSFRrMDdjSGg0eXBfYVVIOFY0M0NjVFk?oc=5",
-      "title": "Here's where Phillies' Top 30 prospects are projected to begin 2026 season - MLB.com",
-      "summary": "Here's where Phillies' Top 30 prospects are projected to begin 2026 season &nbsp;&nbsp; MLB.com",
-      "source": "MLB.com",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lQ01FSUlOcU5wUVY1QnVab3VSSld5N05sWk5kcFFOdXhUUDlULUdOaVlEamJST19VbGJDaFJEWXBZNkR5bW1oNzNvYU5iMmtoOGh6RU9neTJERW1IR3JWV2hRUTRRd3FMSFRrMDdjSGg0eXBfYVVIOFY0M0NjVFk?oc=5",
-      "publishedAt": "2026-04-01T07:00:00.000Z",
-      "tags": [
-        "general"
-      ],
-      "injury": null,
-      "matchedQuery": "Phillies prospect rehab assignment"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNTNNdHJhZk1FdGJKOVYycDNWUFUxR3l5N1FNMkw1WTk1ZE5NSjBnTUtYT0p3ZWx4d1lhQzZXc0NBMlFGZTRpZU5rbU1FcHlyOWZ2YWlTMkVsUWZMU2ZmdXhWMHo2YXVqQlpiVTBvRm90RHRpWlhYTDVpcmNrWk8ybkZBcw?oc=5",
       "title": "Clearwater Threshers Release 2026 Break Camp Roster - MLB.com",
       "summary": "Clearwater Threshers Release 2026 Break Camp Roster &nbsp;&nbsp; MLB.com",
@@ -2579,6 +2579,19 @@
       "matchedQuery": "Phillies prospect rehab assignment"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRDdJRk0xbWdSb25NZXF4dnJqb2RFNUpHQXZJMG5LOHoyRXgyOFJDVjFYWlZodHpkWTdLN19WOHZ5bXh0ckJDaTJqTDdnZjlRYWlnSEltYXd6YTlWUURENEpSaUNwVmN3TUdYZzg2TEZvaVZMTkxxUDlTZUF3MnZQbHltRTBucUJUMUZzd3REdGlmbkFCRFdkSmQxSTVXU1pLVW9JOVpGLWYyc2x3cmVCMEs5OWVTOGZXaTJWMHlwVFp2N2c3cFdhOQ?oc=5",
+      "title": "Zack Wheeler makes first start for Lehigh Valley, talks ‘Rehab Ribs Night’ promo - Phillies Nation",
+      "summary": "Zack Wheeler makes first start for Lehigh Valley, talks ‘Rehab Ribs Night’ promo &nbsp;&nbsp; Phillies Nation",
+      "source": "Phillies Nation",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRDdJRk0xbWdSb25NZXF4dnJqb2RFNUpHQXZJMG5LOHoyRXgyOFJDVjFYWlZodHpkWTdLN19WOHZ5bXh0ckJDaTJqTDdnZjlRYWlnSEltYXd6YTlWUURENEpSaUNwVmN3TUdYZzg2TEZvaVZMTkxxUDlTZUF3MnZQbHltRTBucUJUMUZzd3REdGlmbkFCRFdkSmQxSTVXU1pLVW9JOVpGLWYyc2x3cmVCMEs5OWVTOGZXaTJWMHlwVFp2N2c3cFdhOQ?oc=5",
+      "publishedAt": "2026-03-28T07:00:00.000Z",
+      "tags": [
+        "general"
+      ],
+      "injury": null,
+      "matchedQuery": "Phillies prospect rehab assignment"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcjJBcHZ0ZmxMZVpZQ2lGbk9hTmM2YndNa3B6TzJQOU8zV2dOUzhvaXktY2IxNWtQc1ZaR3BpVTV3ZTBiVkluTlREbzRIcVQ5R1BLWE9nQ3FWT09oVzZTWE51cHA4bkg1SXc5cHl4VmNzbzhLWkdNMUo5VTVCSjVrdURZTG1oLUVJaHp5MUZnTDU?oc=5",
       "title": "Lehigh Valley IronPigs hosting \"Rehab Ribs Night\" for Zack Wheeler's rehab start - CBS News",
       "summary": "Lehigh Valley IronPigs hosting \"Rehab Ribs Night\" for Zack Wheeler's rehab start &nbsp;&nbsp; CBS News",
@@ -2590,19 +2603,6 @@
       ],
       "injury": null,
       "matchedQuery": "Lehigh Valley IronPigs Phillies"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeEdPLW9SZXAzVVNhSEJxcU9mREJac1lhandxWWV3NWdVTGZPLTNMRWxXd1huSmNDT0loRVBQTUZQcnRwQ2o3bFAxbWdNNnNHOThPd2ljSW11dzFiZ3hLRFFfTkx5bEdEeGZEMTRNenZRWW81WjRENUdlVTh4UTN5b1VwZENWTmkyYjB4MzBnaW9lRkR0bXlLUFRXTTZBb2ZTQV9OUlQ4N0h3N2ZwR0VOLXpPTnFhcEZGTzVvRTZ6Mm9lbXpWTy1MUWFTenY?oc=5",
-      "title": "Jersey Shore BlueClaws celebrate the Garden State with Tomatoes alternate identity - SportsLogos.Net News",
-      "summary": "Jersey Shore BlueClaws celebrate the Garden State with Tomatoes alternate identity &nbsp;&nbsp; SportsLogos.Net News",
-      "source": "SportsLogos.Net News",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeEdPLW9SZXAzVVNhSEJxcU9mREJac1lhandxWWV3NWdVTGZPLTNMRWxXd1huSmNDT0loRVBQTUZQcnRwQ2o3bFAxbWdNNnNHOThPd2ljSW11dzFiZ3hLRFFfTkx5bEdEeGZEMTRNenZRWW81WjRENUdlVTh4UTN5b1VwZENWTmkyYjB4MzBnaW9lRkR0bXlLUFRXTTZBb2ZTQV9OUlQ4N0h3N2ZwR0VOLXpPTnFhcEZGTzVvRTZ6Mm9lbXpWTy1MUWFTenY?oc=5",
-      "publishedAt": "2026-03-23T07:00:00.000Z",
-      "tags": [
-        "general"
-      ],
-      "injury": null,
-      "matchedQuery": "Jersey Shore BlueClaws Phillies"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNX0xKUnNxbnpEeEJyV0ZOQ0RmZkVlS0M5MWJEV2ZBcm9Td0FfajJhZmhCcDJtVHluams0WVhOdFBTOTdXUU1EVm04ajlWb0I5N3J6aEpuQmRoLWtSMmx2U3ZjMnMtaGl3dlJZVHM1ZU5Ib0NuaDY3MC1iT0NXVXRnYWJxWUtzR21jb3Uyel9iQ1V5WFBNTHFUYnZzTDRSMVFfOGRlUEdUY1N5cXc0SzRGSHcwb3JYV1B4dkY4SUJONzJ2NW9KZlBkTUQ2dTE?oc=5",
@@ -2709,6 +2709,19 @@
       "matchedQuery": "Jersey Shore BlueClaws Phillies"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVWNiSUNLWlV0T3ZYR0Q5WENPMGpwcDhPbVZQY2s3bmtRRU9CLXhwS0RtNjZNdElvemFqVHFYbmZLOXc2VkV1UmU2NE5aQ2E4YUc3TGNWcWdGX19jX1E4REVQNHdONFVUbG5HenRGM2N1VDh0NFFnLUVfNFZtU2U1ZG5LOFFEQV8xNnpmT05vNXNnTWxRVENmNjlraFN0OWJWTGtLaDRPb0hOWUpDc3hubjZLNlZnZw?oc=5",
+      "title": "Phillies' latest signing of former Marlins pitcher isn't rotation insurance they need - That Balls Outta Here",
+      "summary": "Phillies' latest signing of former Marlins pitcher isn't rotation insurance they need &nbsp;&nbsp; That Balls Outta Here",
+      "source": "That Balls Outta Here",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVWNiSUNLWlV0T3ZYR0Q5WENPMGpwcDhPbVZQY2s3bmtRRU9CLXhwS0RtNjZNdElvemFqVHFYbmZLOXc2VkV1UmU2NE5aQ2E4YUc3TGNWcWdGX19jX1E4REVQNHdONFVUbG5HenRGM2N1VDh0NFFnLUVfNFZtU2U1ZG5LOFFEQV8xNnpmT05vNXNnTWxRVENmNjlraFN0OWJWTGtLaDRPb0hOWUpDc3hubjZLNlZnZw?oc=5",
+      "publishedAt": "2026-02-19T08:00:00.000Z",
+      "tags": [
+        "general"
+      ],
+      "injury": null,
+      "matchedQuery": "Phillies minor league injured list"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13X214VW1tYlhWM2toUWYxVXYxTXh3Yi1aaHBQNjBMWDV3U19pdHpvR1o1a2tVMlo0bkJQZjViWkxSQlFjNzFtUFRjcHd1dFlFWVcxMlp2aTRYam5xWHA1NA?oc=5",
       "title": "Jersey Shore Pork Rollers | BlueClaws - MLB.com",
       "summary": "Jersey Shore Pork Rollers | BlueClaws &nbsp;&nbsp; MLB.com",
@@ -2787,6 +2800,19 @@
       "matchedQuery": "Jersey Shore BlueClaws Phillies"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WY2F0Z2xLQUlkSmdaNU5BOTZoN0JhYzlvOWxnLVFBMDRqblVSVWNyZXF5cjdJMGZyUzgwNjJaVGYzMUpEcy1mOVlYZWU3LUlQbER4cGJSMDJrYmcyTXBFVDNYMjZDd2taay05eFhHTUNkQXgxUVRuVGlSVWc?oc=5",
+      "title": "Phillies Announce 2026 IronPigs Coaching Staff - MLB.com",
+      "summary": "Phillies Announce 2026 IronPigs Coaching Staff &nbsp;&nbsp; MLB.com",
+      "source": "MLB.com",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WY2F0Z2xLQUlkSmdaNU5BOTZoN0JhYzlvOWxnLVFBMDRqblVSVWNyZXF5cjdJMGZyUzgwNjJaVGYzMUpEcy1mOVlYZWU3LUlQbER4cGJSMDJrYmcyTXBFVDNYMjZDd2taay05eFhHTUNkQXgxUVRuVGlSVWc?oc=5",
+      "publishedAt": "2026-02-06T08:00:00.000Z",
+      "tags": [
+        "general"
+      ],
+      "injury": null,
+      "matchedQuery": "Lehigh Valley IronPigs Phillies"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS250akhmbnVWWDlwMGluTHJSLVZXMTYwV1ZjR2F6MTNUeHg3MzJwQ1hpbjV5TEF0R01zZ2V6UlJ4Z2xON05FWlAyRXAxZFRsckMzd2tEUVBCUGV5MVphRElMUVd1eVRhME9WOVE2RXp1QXBmUUZXc3lCNm9lUG05VFRodURDQnJYTGZnQmMyaw?oc=5",
       "title": "Mycal Jones Named BlueClaws Manager, Coaching Staff Announced - MLB.com",
       "summary": "Mycal Jones Named BlueClaws Manager, Coaching Staff Announced &nbsp;&nbsp; MLB.com",
@@ -2798,32 +2824,6 @@
       ],
       "injury": null,
       "matchedQuery": "Jersey Shore BlueClaws Phillies"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hVjRkSlRkRHd5bUJNZ0g3TkNsZjlaQ2w2eVZWdUlRY0FyOEpvTWFid2NUZjMxMmZyS2JPN24wLVZHVjVjMlMtajFlNERLTW1OQ3IyMWctMkNwbkQ2R09FRTJwdmZDODBLX2x3c2lyWk5HZE5mVWxpZVBIYnA5RVk?oc=5",
-      "title": "Threshers Announce 2026 Summer Promotions - MLB.com",
-      "summary": "Threshers Announce 2026 Summer Promotions &nbsp;&nbsp; MLB.com",
-      "source": "MLB.com",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hVjRkSlRkRHd5bUJNZ0g3TkNsZjlaQ2w2eVZWdUlRY0FyOEpvTWFid2NUZjMxMmZyS2JPN24wLVZHVjVjMlMtajFlNERLTW1OQ3IyMWctMkNwbkQ2R09FRTJwdmZDODBLX2x3c2lyWk5HZE5mVWxpZVBIYnA5RVk?oc=5",
-      "publishedAt": "2026-01-30T21:18:13.000Z",
-      "tags": [
-        "promotion"
-      ],
-      "injury": null,
-      "matchedQuery": "Clearwater Threshers Phillies"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT1hqTHhBTlNoWWFPMFlqc2prSXhCczY4VVlqMFJaSkpSNGFZWGRqMGg2TjZQaVN1WC1LMmNPMkg2VElXcEY3MzM1clNYdktNTGlDTThBN0tvVFJMTElHM3ExemEtQXRYcGk1VXhROEZRazY1aTUyQ1BrLVRtS0oxUnVrTXE4VXFLRDZkbW9La3ltLUh4cTByUUFESHlKREtMaVlEWTJDelVrRXhKSjRCS1VmdjBqQUVxZnkxRGI0OEtWOGs?oc=5",
-      "title": "Red Sox Lose 30-Year-Old Backstop To Phillies In Free Agency - Sports Illustrated",
-      "summary": "Red Sox Lose 30-Year-Old Backstop To Phillies In Free Agency &nbsp;&nbsp; Sports Illustrated",
-      "source": "Sports Illustrated",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT1hqTHhBTlNoWWFPMFlqc2prSXhCczY4VVlqMFJaSkpSNGFZWGRqMGg2TjZQaVN1WC1LMmNPMkg2VElXcEY3MzM1clNYdktNTGlDTThBN0tvVFJMTElHM3ExemEtQXRYcGk1VXhROEZRazY1aTUyQ1BrLVRtS0oxUnVrTXE4VXFLRDZkbW9La3ltLUh4cTByUUFESHlKREtMaVlEWTJDelVrRXhKSjRCS1VmdjBqQUVxZnkxRGI0OEtWOGs?oc=5",
-      "publishedAt": "2025-12-27T08:00:00.000Z",
-      "tags": [
-        "general"
-      ],
-      "injury": null,
-      "matchedQuery": "Phillies minor league injured list"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBaSnJXUnJKZTFVRVZRb3Q2RU9ha3JtUF9Bdnc1LTVkM0h5WllmdVFJVnY1MG1VbkVNSXAyRHVlSFRIbk9ZRkVVaXQ1WUlDTjFZcTYxaGN4aWdHWGZVSDFFUTNfbnlSTlF6WWxKNUdfdXpoOXFzUjFueVhDMA?oc=5",
@@ -2891,12 +2891,12 @@
       "matchedQuery": "FCL Phillies"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBiS21IR0RFRm50X0pQY1Zvcy1EYnQyTmMzNFpqNWRsTjl5SlB3NzN1dVNxazlMYVM4c3Q5bTFkLUFCZm42TjRWXy1oNHdOTmVKUVJGdzNDRWtqcGtvOGREbzZRVzhCQzNLcXBDTUhHWlQxZGc?oc=5",
-      "title": "Francisco Loreto Stats & Scouting Report - Baseball America",
-      "summary": "Francisco Loreto Stats & Scouting Report &nbsp;&nbsp; Baseball America",
+      "id": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9rdHRKT2ZFcU1MV1E4SHY0R083UUpOdVFuTkptUUdOUUN1MTR1ek1BbTRDeVhmMlZTMUItTUJTWndiN25ZYTBmQ00zSWZFQk1odnJDaVh1LUkxVVhIX0FfeS04a211NVlpNXVvcmFhNkJFdm9v?oc=5",
+      "title": "Nathanael Cijntje Stats & Scouting Report - Baseball America",
+      "summary": "Nathanael Cijntje Stats & Scouting Report &nbsp;&nbsp; Baseball America",
       "source": "Baseball America",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBiS21IR0RFRm50X0pQY1Zvcy1EYnQyTmMzNFpqNWRsTjl5SlB3NzN1dVNxazlMYVM4c3Q5bTFkLUFCZm42TjRWXy1oNHdOTmVKUVJGdzNDRWtqcGtvOGREbzZRVzhCQzNLcXBDTUhHWlQxZGc?oc=5",
-      "publishedAt": "2024-06-27T11:14:31.000Z",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9rdHRKT2ZFcU1MV1E4SHY0R083UUpOdVFuTkptUUdOUUN1MTR1ek1BbTRDeVhmMlZTMUItTUJTWndiN25ZYTBmQ00zSWZFQk1odnJDaVh1LUkxVVhIX0FfeS04a211NVlpNXVvcmFhNkJFdm9v?oc=5",
+      "publishedAt": "2024-06-27T11:07:47.000Z",
       "tags": [
         "general"
       ],
@@ -2909,7 +2909,7 @@
       "summary": "FCL Phillies throw first no-hitter of Complex League | Threshers &nbsp;&nbsp; MLB.com",
       "source": "MLB.com",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZlptRm1PZ3lybjVxQVNVdWpxWW9SRUdjTlMxVllUYWsyYy1ZODhyOFdtYlk0VWsyMFZTS3ZCTGw0TTRjTlhUdG1WSGJrZTl4N1VITkJObXpoNHlhWXVyT09ybFFvdmR0aXlqZEhrTkx3Qm5kWktjQVI1R1Qtb2JoRXM0ZmNkdkY1VWVNdmNKdWxIclE?oc=5",
-      "publishedAt": "2024-05-11T19:15:10.000Z",
+      "publishedAt": "2024-05-12T07:00:00.000Z",
       "tags": [
         "general"
       ],
@@ -2943,6 +2943,19 @@
       "matchedQuery": "FCL Phillies"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wcDE1bDdZTEZOcXNhSThqTDBuUFBUT0ViUEZDQXhWMUxiYWduemJNNkVObXYyaFdvR0NxS0o3blBlUmgwS1h6YnRKZ2szd2tPRGRTUnNpMnoyaXpJSjhoYl9qSGhqUEF4b1ZOYktlMTg?oc=5",
+      "title": "Manolfi Jimenez Stats & Scouting Report - Baseball America",
+      "summary": "Manolfi Jimenez Stats & Scouting Report &nbsp;&nbsp; Baseball America",
+      "source": "Baseball America",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wcDE1bDdZTEZOcXNhSThqTDBuUFBUT0ViUEZDQXhWMUxiYWduemJNNkVObXYyaFdvR0NxS0o3blBlUmgwS1h6YnRKZ2szd2tPRGRTUnNpMnoyaXpJSjhoYl9qSGhqUEF4b1ZOYktlMTg?oc=5",
+      "publishedAt": "2023-07-12T20:00:48.000Z",
+      "tags": [
+        "general"
+      ],
+      "injury": null,
+      "matchedQuery": "FCL Phillies"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1veTA2SDlqdmFmcHZsYnFxUzlkTmxJbGlKTFdkX2w4SmVyVC1FRFhZemdtaEdXSGhjekdsYUVhMHBJSG5DSGxpUmZ3Sk1iMUdCQzhvTU5rSThrOF80OFFmeEpKOFBGRXhPd1lXOHM4R0M?oc=5",
       "title": "Nathan Humphreys Stats & Scouting Report - Baseball America",
       "summary": "Nathan Humphreys Stats & Scouting Report &nbsp;&nbsp; Baseball America",
@@ -2962,6 +2975,19 @@
       "source": "Baseball America",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE15ZDhCdW5pT2wtcnNaM2lWQWVFbzFZemsxN3RuNlRBclBJOGxXU0xNamZyVW9Zb1lxdi1WdkMtSl9CaUwzS2xPMnNIeTQyQ2RIc0ZvdFRvYTBYMEpSTWtNaEE0a1QyY1YwQ21FQUdMdw?oc=5",
       "publishedAt": "2023-07-06T22:32:59.000Z",
+      "tags": [
+        "general"
+      ],
+      "injury": null,
+      "matchedQuery": "FCL Phillies"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45Qkl3LUZmTzlyTmlub2tzSURpWnZVVjhhSjRpTlAzOGdRLWdjNkQ2QWt1YTYtMURNNFlEU202NTZaM2haOWlFSk9TX0NWYlhPSnVtTDFXa3lZRjBXSDN0YVFxb0diWTdEelVmQw?oc=5",
+      "title": "Dalton Guthrie Stats & Scouting Report - Baseball America",
+      "summary": "Dalton Guthrie Stats & Scouting Report &nbsp;&nbsp; Baseball America",
+      "source": "Baseball America",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45Qkl3LUZmTzlyTmlub2tzSURpWnZVVjhhSjRpTlAzOGdRLWdjNkQ2QWt1YTYtMURNNFlEU202NTZaM2haOWlFSk9TX0NWYlhPSnVtTDFXa3lZRjBXSDN0YVFxb0diWTdEelVmQw?oc=5",
+      "publishedAt": "2023-07-05T01:07:18.000Z",
       "tags": [
         "general"
       ],
@@ -3001,19 +3027,6 @@
       "source": "That Balls Outta Here",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYzZFNlpwdVhRZEI5Q3BwMDBwREJhNGJFbFJtLUZ5MTlIMk1LTU1EQnZBVnN4OGRBTUtOeVpCQ253ejhNMGxXRzJwYWh6dEpFcGhhRkFiZ2NVZnlILXVfMmU5SFRPRWVWQ2tCckw5a3Q0b1BoZ2Z2T19QbkxSOFl3dmw0YlR2Zw?oc=5",
       "publishedAt": "2022-08-14T07:00:00.000Z",
-      "tags": [
-        "general"
-      ],
-      "injury": null,
-      "matchedQuery": "FCL Phillies"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12aEdRbTF1eEVISTRvb3BCOXB1bXhBX19rRy1jVmlLWms3TVB2YkZUbDZMQlpUWGpXYmZJSUdLNEx3eWFpaFVjMm5Dc2RTVGJOOW9DT1B0M3pTU2c?oc=5",
-      "title": "Roster - MLB.com",
-      "summary": "Roster &nbsp;&nbsp; MLB.com",
-      "source": "MLB.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12aEdRbTF1eEVISTRvb3BCOXB1bXhBX19rRy1jVmlLWms3TVB2YkZUbDZMQlpUWGpXYmZJSUdLNEx3eWFpaFVjMm5Dc2RTVGJOOW9DT1B0M3pTU2c?oc=5",
-      "publishedAt": "2021-07-22T17:24:48.000Z",
       "tags": [
         "general"
       ],
