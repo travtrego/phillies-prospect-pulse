@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T07:41:52.842Z",
+  "updatedAt": "2026-12-16T04:45:38.882Z",
   "methodology": {
     "scouting": 30,
     "performance": 25,
@@ -202,6 +202,32 @@
       ]
     },
     {
+      "playerId": 805795,
+      "player": "Aidan Miller",
+      "position": "SS",
+      "affiliate": "Reading Fightin Phils",
+      "level": "AA",
+      "score": 54.2,
+      "previousRank": 11,
+      "rank": 9,
+      "change": 2,
+      "components": {
+        "scouting": 12,
+        "performance": 16.9,
+        "ageLevel": 6.4,
+        "sentiment": 9.9,
+        "movement": 4,
+        "risk": 5
+      },
+      "mediaMentions": 25,
+      "reasons": [
+        "25 recent media mentions",
+        "Strong positive prospect coverage",
+        "Material negative recent coverage",
+        "Advanced to AA"
+      ]
+    },
+    {
       "playerId": 805790,
       "player": "Cody Bowker",
       "position": "P",
@@ -209,8 +235,8 @@
       "level": "AA",
       "score": 54.2,
       "previousRank": 9,
-      "rank": 9,
-      "change": 0,
+      "rank": 10,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 15.6,
@@ -233,8 +259,8 @@
       "level": "AAA",
       "score": 53.9,
       "previousRank": 10,
-      "rank": 10,
-      "change": 0,
+      "rank": 11,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 15.2,
@@ -247,32 +273,6 @@
       "reasons": [
         "Promoted to AAA",
         "Advanced to AAA"
-      ]
-    },
-    {
-      "playerId": 805795,
-      "player": "Aidan Miller",
-      "position": "SS",
-      "affiliate": "Reading Fightin Phils",
-      "level": "AA",
-      "score": 53.8,
-      "previousRank": 11,
-      "rank": 11,
-      "change": 0,
-      "components": {
-        "scouting": 12,
-        "performance": 16.9,
-        "ageLevel": 6.4,
-        "sentiment": 9.5,
-        "movement": 4,
-        "risk": 5
-      },
-      "mediaMentions": 22,
-      "reasons": [
-        "22 recent media mentions",
-        "Strong positive prospect coverage",
-        "Material negative recent coverage",
-        "Advanced to AA"
       ]
     },
     {
@@ -376,9 +376,9 @@
       "affiliate": "Reading Fightin Phils",
       "level": "AA",
       "score": 53.2,
-      "previousRank": 17,
+      "previousRank": 16,
       "rank": 16,
-      "change": 1,
+      "change": 0,
       "components": {
         "scouting": 12,
         "performance": 15.4,
@@ -387,9 +387,9 @@
         "movement": 4.4,
         "risk": 5
       },
-      "mediaMentions": 2,
+      "mediaMentions": 3,
       "reasons": [
-        "2 recent media mentions",
+        "3 recent media mentions",
         "Promoted to AA",
         "Advanced to AA"
       ]
@@ -401,9 +401,9 @@
       "affiliate": "Lehigh Valley IronPigs",
       "level": "AAA",
       "score": 53.2,
-      "previousRank": 16,
+      "previousRank": 17,
       "rank": 17,
-      "change": -1,
+      "change": 0,
       "components": {
         "scouting": 12,
         "performance": 13,
@@ -535,6 +535,29 @@
       ]
     },
     {
+      "playerId": 682260,
+      "player": "Brian Metoyer",
+      "position": "P",
+      "affiliate": "Lehigh Valley IronPigs",
+      "level": "AAA",
+      "score": 52.5,
+      "previousRank": null,
+      "rank": 23,
+      "change": 0,
+      "components": {
+        "scouting": 12,
+        "performance": 14,
+        "ageLevel": 7.5,
+        "sentiment": 10,
+        "movement": 4,
+        "risk": 5
+      },
+      "mediaMentions": 0,
+      "reasons": [
+        "Advanced to AAA"
+      ]
+    },
+    {
       "playerId": 681003,
       "player": "Andrew Walling",
       "position": "P",
@@ -542,8 +565,8 @@
       "level": "AAA",
       "score": 52.2,
       "previousRank": 23,
-      "rank": 23,
-      "change": 0,
+      "rank": 24,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 13.7,
@@ -564,9 +587,9 @@
       "affiliate": "Reading Fightin Phils",
       "level": "AA",
       "score": 52.2,
-      "previousRank": 25,
-      "rank": 24,
-      "change": 1,
+      "previousRank": 24,
+      "rank": 25,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 14.5,
@@ -589,8 +612,8 @@
       "affiliate": "Lehigh Valley IronPigs",
       "level": "AAA",
       "score": 52,
-      "previousRank": 24,
-      "rank": 25,
+      "previousRank": 25,
+      "rank": 26,
       "change": -1,
       "components": {
         "scouting": 12,
@@ -613,8 +636,8 @@
       "level": "A+",
       "score": 51.2,
       "previousRank": 26,
-      "rank": 26,
-      "change": 0,
+      "rank": 27,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 13.9,
@@ -637,8 +660,8 @@
       "level": "A+",
       "score": 51.1,
       "previousRank": 27,
-      "rank": 27,
-      "change": 0,
+      "rank": 28,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 14.6,
@@ -660,8 +683,8 @@
       "level": "A+",
       "score": 51.1,
       "previousRank": 28,
-      "rank": 28,
-      "change": 0,
+      "rank": 29,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 14.6,
@@ -683,8 +706,8 @@
       "level": "A",
       "score": 50.9,
       "previousRank": 29,
-      "rank": 29,
-      "change": 0,
+      "rank": 30,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 15.7,
@@ -706,8 +729,8 @@
       "level": "AAA",
       "score": 50.9,
       "previousRank": 30,
-      "rank": 30,
-      "change": 0,
+      "rank": 31,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 12.4,
@@ -729,8 +752,8 @@
       "level": "AA",
       "score": 50.8,
       "previousRank": 31,
-      "rank": 31,
-      "change": 0,
+      "rank": 32,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 12.5,
@@ -753,8 +776,8 @@
       "level": "A+",
       "score": 50.7,
       "previousRank": 32,
-      "rank": 32,
-      "change": 0,
+      "rank": 33,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 13.4,
@@ -776,8 +799,8 @@
       "level": "A+",
       "score": 50.6,
       "previousRank": 33,
-      "rank": 33,
-      "change": 0,
+      "rank": 34,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 14,
@@ -799,8 +822,8 @@
       "level": "AA",
       "score": 50.5,
       "previousRank": 34,
-      "rank": 34,
-      "change": 0,
+      "rank": 35,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 13.1,
@@ -822,8 +845,8 @@
       "level": "A",
       "score": 50.4,
       "previousRank": 35,
-      "rank": 35,
-      "change": 0,
+      "rank": 36,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 15,
@@ -835,30 +858,6 @@
       "mediaMentions": 0,
       "reasons": [
         "Promoted to Single-A"
-      ]
-    },
-    {
-      "playerId": 702130,
-      "player": "Danny Watson",
-      "position": "P",
-      "affiliate": "Lehigh Valley IronPigs",
-      "level": "AAA",
-      "score": 50.4,
-      "previousRank": 36,
-      "rank": 36,
-      "change": 0,
-      "components": {
-        "scouting": 12,
-        "performance": 11.8,
-        "ageLevel": 7.5,
-        "sentiment": 10.1,
-        "movement": 4,
-        "risk": 5
-      },
-      "mediaMentions": 1,
-      "reasons": [
-        "1 recent media mention",
-        "Advanced to AAA"
       ]
     },
     {
@@ -885,6 +884,29 @@
       ]
     },
     {
+      "playerId": 702130,
+      "player": "Danny Watson",
+      "position": "P",
+      "affiliate": "Lehigh Valley IronPigs",
+      "level": "AAA",
+      "score": 50.3,
+      "previousRank": 36,
+      "rank": 38,
+      "change": -2,
+      "components": {
+        "scouting": 12,
+        "performance": 11.8,
+        "ageLevel": 7.5,
+        "sentiment": 10,
+        "movement": 4,
+        "risk": 5
+      },
+      "mediaMentions": 0,
+      "reasons": [
+        "Advanced to AAA"
+      ]
+    },
+    {
       "playerId": 666155,
       "player": "Chuck King",
       "position": "P",
@@ -892,8 +914,8 @@
       "level": "AAA",
       "score": 49.8,
       "previousRank": 38,
-      "rank": 38,
-      "change": 0,
+      "rank": 39,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 11,
@@ -916,8 +938,8 @@
       "level": "AA",
       "score": 49.5,
       "previousRank": 39,
-      "rank": 39,
-      "change": 0,
+      "rank": 40,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 12.1,
@@ -939,8 +961,8 @@
       "level": "A+",
       "score": 49.4,
       "previousRank": 40,
-      "rank": 40,
-      "change": 0,
+      "rank": 41,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 13.1,
@@ -955,39 +977,15 @@
       ]
     },
     {
-      "playerId": 694551,
-      "player": "Aaron Combs",
-      "position": "P",
-      "affiliate": "Reading Fightin Phils",
-      "level": "AA",
-      "score": 49.3,
-      "previousRank": 42,
-      "rank": 41,
-      "change": 1,
-      "components": {
-        "scouting": 12,
-        "performance": 11.6,
-        "ageLevel": 6.4,
-        "sentiment": 10,
-        "movement": 4.3,
-        "risk": 5
-      },
-      "mediaMentions": 0,
-      "reasons": [
-        "Promoted to AA",
-        "Advanced to AA"
-      ]
-    },
-    {
       "playerId": 825751,
       "player": "Gerardo Lopez",
       "position": "P",
       "affiliate": "Jersey Shore BlueClaws",
       "level": "A+",
       "score": 49.3,
-      "previousRank": 41,
+      "previousRank": 42,
       "rank": 42,
-      "change": -1,
+      "change": 0,
       "components": {
         "scouting": 12,
         "performance": 11.7,
@@ -1025,26 +1023,27 @@
       ]
     },
     {
-      "playerId": 828408,
-      "player": "Evan Bouldin",
-      "position": "3B",
-      "affiliate": "Clearwater Threshers",
-      "level": "A",
+      "playerId": 694551,
+      "player": "Aaron Combs",
+      "position": "P",
+      "affiliate": "Reading Fightin Phils",
+      "level": "AA",
       "score": 49.2,
-      "previousRank": 44,
+      "previousRank": 41,
       "rank": 44,
-      "change": 0,
+      "change": -3,
       "components": {
         "scouting": 12,
-        "performance": 12.5,
-        "ageLevel": 4.2,
+        "performance": 11.6,
+        "ageLevel": 6.4,
         "sentiment": 10,
-        "movement": 5.5,
+        "movement": 4.2,
         "risk": 5
       },
       "mediaMentions": 0,
       "reasons": [
-        "Promoted to Single-A"
+        "Promoted to AA",
+        "Advanced to AA"
       ]
     },
     {
@@ -1071,21 +1070,21 @@
       ]
     },
     {
-      "playerId": 806166,
-      "player": "Tyler Minnick",
-      "position": "C",
+      "playerId": 828408,
+      "player": "Evan Bouldin",
+      "position": "3B",
       "affiliate": "Clearwater Threshers",
       "level": "A",
-      "score": 49.2,
-      "previousRank": 46,
+      "score": 49.1,
+      "previousRank": 44,
       "rank": 46,
-      "change": 0,
+      "change": -2,
       "components": {
         "scouting": 12,
         "performance": 12.5,
         "ageLevel": 4.2,
         "sentiment": 10,
-        "movement": 5.5,
+        "movement": 5.4,
         "risk": 5
       },
       "mediaMentions": 0,
@@ -1118,15 +1117,15 @@
       ]
     },
     {
-      "playerId": 808762,
-      "player": "Kobe Minchey",
-      "position": "P",
+      "playerId": 806166,
+      "player": "Tyler Minnick",
+      "position": "C",
       "affiliate": "Clearwater Threshers",
       "level": "A",
       "score": 49.1,
-      "previousRank": 48,
+      "previousRank": 46,
       "rank": 48,
-      "change": 0,
+      "change": -2,
       "components": {
         "scouting": 12,
         "performance": 12.5,
@@ -1164,6 +1163,29 @@
       ]
     },
     {
+      "playerId": 808762,
+      "player": "Kobe Minchey",
+      "position": "P",
+      "affiliate": "Clearwater Threshers",
+      "level": "A",
+      "score": 49,
+      "previousRank": 48,
+      "rank": 50,
+      "change": -2,
+      "components": {
+        "scouting": 12,
+        "performance": 12.5,
+        "ageLevel": 4.2,
+        "sentiment": 10,
+        "movement": 5.3,
+        "risk": 5
+      },
+      "mediaMentions": 0,
+      "reasons": [
+        "Promoted to Single-A"
+      ]
+    },
+    {
       "playerId": 827410,
       "player": "Anderson Araujo",
       "position": "C",
@@ -1171,8 +1193,8 @@
       "level": "Rookie",
       "score": 48.8,
       "previousRank": 50,
-      "rank": 50,
-      "change": 0,
+      "rank": 51,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 15.1,
@@ -1192,8 +1214,8 @@
       "level": "AA",
       "score": 48.8,
       "previousRank": 51,
-      "rank": 51,
-      "change": 0,
+      "rank": 52,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 11.4,
@@ -1216,8 +1238,8 @@
       "level": "A",
       "score": 48.7,
       "previousRank": 52,
-      "rank": 52,
-      "change": 0,
+      "rank": 53,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 12.5,
@@ -1239,8 +1261,8 @@
       "level": "AA",
       "score": 48.6,
       "previousRank": 53,
-      "rank": 53,
-      "change": 0,
+      "rank": 54,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 10.3,
@@ -1263,8 +1285,8 @@
       "level": "A+",
       "score": 48.5,
       "previousRank": 54,
-      "rank": 54,
-      "change": 0,
+      "rank": 55,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 12,
@@ -1286,8 +1308,8 @@
       "level": "A",
       "score": 48.5,
       "previousRank": 55,
-      "rank": 55,
-      "change": 0,
+      "rank": 56,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 12.2,
@@ -1309,8 +1331,8 @@
       "level": "A+",
       "score": 48.3,
       "previousRank": 56,
-      "rank": 56,
-      "change": 0,
+      "rank": 57,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 11.5,
@@ -1332,8 +1354,8 @@
       "level": "AA",
       "score": 48.2,
       "previousRank": 57,
-      "rank": 57,
-      "change": 0,
+      "rank": 58,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 10.6,
@@ -1356,8 +1378,8 @@
       "level": "AA",
       "score": 47.9,
       "previousRank": 58,
-      "rank": 58,
-      "change": 0,
+      "rank": 59,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 10.5,
@@ -1379,8 +1401,8 @@
       "level": "AAA",
       "score": 47.9,
       "previousRank": 59,
-      "rank": 59,
-      "change": 0,
+      "rank": 60,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 9.4,
@@ -1402,8 +1424,8 @@
       "level": "A",
       "score": 47.9,
       "previousRank": 60,
-      "rank": 60,
-      "change": 0,
+      "rank": 61,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 12.5,
@@ -1425,8 +1447,8 @@
       "level": "A",
       "score": 47.9,
       "previousRank": 61,
-      "rank": 61,
-      "change": 0,
+      "rank": 62,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 12.7,
@@ -1446,8 +1468,8 @@
       "level": "A+",
       "score": 47.8,
       "previousRank": 62,
-      "rank": 62,
-      "change": 0,
+      "rank": 63,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 11.5,
@@ -1467,8 +1489,8 @@
       "level": "A",
       "score": 47.7,
       "previousRank": 63,
-      "rank": 63,
-      "change": 0,
+      "rank": 64,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 11.5,
@@ -1490,8 +1512,8 @@
       "level": "AAA",
       "score": 47.6,
       "previousRank": 64,
-      "rank": 64,
-      "change": 0,
+      "rank": 65,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 7.5,
@@ -1514,8 +1536,8 @@
       "level": "Rookie",
       "score": 47.5,
       "previousRank": 65,
-      "rank": 65,
-      "change": 0,
+      "rank": 66,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 13.8,
@@ -1535,8 +1557,8 @@
       "level": "AA",
       "score": 47.3,
       "previousRank": 66,
-      "rank": 66,
-      "change": 0,
+      "rank": 67,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 8.2,
@@ -1558,9 +1580,9 @@
       "affiliate": "Lehigh Valley IronPigs",
       "level": "AAA",
       "score": 47.2,
-      "previousRank": 68,
-      "rank": 67,
-      "change": 1,
+      "previousRank": 67,
+      "rank": 68,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 8.7,
@@ -1581,8 +1603,8 @@
       "affiliate": "Reading Fightin Phils",
       "level": "AA",
       "score": 47.2,
-      "previousRank": 67,
-      "rank": 68,
+      "previousRank": 68,
+      "rank": 69,
       "change": -1,
       "components": {
         "scouting": 12,
@@ -1606,8 +1628,8 @@
       "level": "AA",
       "score": 47,
       "previousRank": 69,
-      "rank": 69,
-      "change": 0,
+      "rank": 70,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 9.6,
@@ -1629,8 +1651,8 @@
       "level": "AA",
       "score": 47,
       "previousRank": 70,
-      "rank": 70,
-      "change": 0,
+      "rank": 71,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 9.6,
@@ -1639,10 +1661,34 @@
         "movement": 4,
         "risk": 5
       },
+      "mediaMentions": 3,
+      "reasons": [
+        "3 recent media mentions",
+        "Advanced to AA"
+      ]
+    },
+    {
+      "playerId": 700582,
+      "player": "Gabe Craig",
+      "position": "P",
+      "affiliate": "Jersey Shore BlueClaws",
+      "level": "A+",
+      "score": 47,
+      "previousRank": 72,
+      "rank": 72,
+      "change": 0,
+      "components": {
+        "scouting": 12,
+        "performance": 10.1,
+        "ageLevel": 5.3,
+        "sentiment": 10.1,
+        "movement": 4.5,
+        "risk": 5
+      },
       "mediaMentions": 1,
       "reasons": [
         "1 recent media mention",
-        "Advanced to AA"
+        "Promoted to High-A"
       ]
     },
     {
@@ -1653,8 +1699,8 @@
       "level": "Rookie",
       "score": 47,
       "previousRank": 71,
-      "rank": 71,
-      "change": 0,
+      "rank": 73,
+      "change": -2,
       "components": {
         "scouting": 12,
         "performance": 13.3,
@@ -1667,29 +1713,6 @@
       "reasons": []
     },
     {
-      "playerId": 700582,
-      "player": "Gabe Craig",
-      "position": "P",
-      "affiliate": "Jersey Shore BlueClaws",
-      "level": "A+",
-      "score": 46.9,
-      "previousRank": 72,
-      "rank": 72,
-      "change": 0,
-      "components": {
-        "scouting": 12,
-        "performance": 10.1,
-        "ageLevel": 5.3,
-        "sentiment": 10,
-        "movement": 4.5,
-        "risk": 5
-      },
-      "mediaMentions": 0,
-      "reasons": [
-        "Promoted to High-A"
-      ]
-    },
-    {
       "playerId": 800607,
       "player": "Kehden Hettiger",
       "position": "C",
@@ -1697,8 +1720,8 @@
       "level": "AA",
       "score": 46.4,
       "previousRank": 73,
-      "rank": 73,
-      "change": 0,
+      "rank": 74,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 9,
@@ -1720,8 +1743,8 @@
       "level": "A",
       "score": 46.4,
       "previousRank": 74,
-      "rank": 74,
-      "change": 0,
+      "rank": 75,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 11.2,
@@ -1741,8 +1764,8 @@
       "level": "Rookie",
       "score": 46.2,
       "previousRank": 75,
-      "rank": 75,
-      "change": 0,
+      "rank": 76,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 12.5,
@@ -1762,8 +1785,8 @@
       "level": "Rookie",
       "score": 46.2,
       "previousRank": 76,
-      "rank": 76,
-      "change": 0,
+      "rank": 77,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 12.5,
@@ -1783,8 +1806,8 @@
       "level": "Rookie",
       "score": 46.2,
       "previousRank": 77,
-      "rank": 77,
-      "change": 0,
+      "rank": 78,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 12.5,
@@ -1804,8 +1827,8 @@
       "level": "Rookie",
       "score": 46.2,
       "previousRank": 78,
-      "rank": 78,
-      "change": 0,
+      "rank": 79,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 12.5,
@@ -1825,8 +1848,8 @@
       "level": "Rookie",
       "score": 46.2,
       "previousRank": 79,
-      "rank": 79,
-      "change": 0,
+      "rank": 80,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 12.5,
@@ -1846,8 +1869,8 @@
       "level": "Rookie",
       "score": 46.2,
       "previousRank": 80,
-      "rank": 80,
-      "change": 0,
+      "rank": 81,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 12.5,
@@ -1867,8 +1890,8 @@
       "level": "Rookie",
       "score": 46.2,
       "previousRank": 81,
-      "rank": 81,
-      "change": 0,
+      "rank": 82,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 12.5,
@@ -1888,8 +1911,8 @@
       "level": "Rookie",
       "score": 46.2,
       "previousRank": 82,
-      "rank": 82,
-      "change": 0,
+      "rank": 83,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 12.5,
@@ -1909,8 +1932,8 @@
       "level": "Rookie",
       "score": 46.2,
       "previousRank": 83,
-      "rank": 83,
-      "change": 0,
+      "rank": 84,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 12.5,
@@ -1930,8 +1953,8 @@
       "level": "Rookie",
       "score": 46.2,
       "previousRank": 84,
-      "rank": 84,
-      "change": 0,
+      "rank": 85,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 12.5,
@@ -1951,8 +1974,8 @@
       "level": "Rookie",
       "score": 46.2,
       "previousRank": 85,
-      "rank": 85,
-      "change": 0,
+      "rank": 86,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 12.5,
@@ -1974,8 +1997,8 @@
       "level": "Rookie",
       "score": 46.2,
       "previousRank": 86,
-      "rank": 86,
-      "change": 0,
+      "rank": 87,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 12.5,
@@ -1984,8 +2007,10 @@
         "movement": 4,
         "risk": 5
       },
-      "mediaMentions": 0,
-      "reasons": []
+      "mediaMentions": 1,
+      "reasons": [
+        "1 recent media mention"
+      ]
     },
     {
       "playerId": 804863,
@@ -1995,8 +2020,8 @@
       "level": "Rookie",
       "score": 46.2,
       "previousRank": 87,
-      "rank": 87,
-      "change": 0,
+      "rank": 88,
+      "change": -1,
       "components": {
         "scouting": 12,
         "performance": 12.5,
@@ -2009,6 +2034,29 @@
       "reasons": []
     },
     {
+      "playerId": 692404,
+      "player": "Darlin Saladin",
+      "position": "P",
+      "affiliate": "Reading Fightin Phils",
+      "level": "AA",
+      "score": 46.1,
+      "previousRank": null,
+      "rank": 89,
+      "change": 0,
+      "components": {
+        "scouting": 12,
+        "performance": 8.7,
+        "ageLevel": 6.4,
+        "sentiment": 10,
+        "movement": 4,
+        "risk": 5
+      },
+      "mediaMentions": 0,
+      "reasons": [
+        "Advanced to AA"
+      ]
+    },
+    {
       "playerId": 825100,
       "player": "Kevin Warunek",
       "position": "P",
@@ -2016,8 +2064,8 @@
       "level": "AA",
       "score": 46.1,
       "previousRank": 88,
-      "rank": 88,
-      "change": 0,
+      "rank": 90,
+      "change": -2,
       "components": {
         "scouting": 12,
         "performance": 7,
@@ -2041,8 +2089,8 @@
       "level": "A+",
       "score": 46,
       "previousRank": 89,
-      "rank": 89,
-      "change": 0,
+      "rank": 91,
+      "change": -2,
       "components": {
         "scouting": 12,
         "performance": 9.7,
@@ -2062,8 +2110,8 @@
       "level": "AAA",
       "score": 46,
       "previousRank": 90,
-      "rank": 90,
-      "change": 0,
+      "rank": 92,
+      "change": -2,
       "components": {
         "scouting": 12,
         "performance": 7,
@@ -2086,8 +2134,8 @@
       "level": "A",
       "score": 45.9,
       "previousRank": 91,
-      "rank": 91,
-      "change": 0,
+      "rank": 93,
+      "change": -2,
       "components": {
         "scouting": 12,
         "performance": 10.5,
@@ -2109,8 +2157,8 @@
       "level": "A",
       "score": 45.9,
       "previousRank": 92,
-      "rank": 92,
-      "change": 0,
+      "rank": 94,
+      "change": -2,
       "components": {
         "scouting": 12,
         "performance": 9.4,
@@ -2131,9 +2179,9 @@
       "affiliate": "Jersey Shore BlueClaws",
       "level": "A+",
       "score": 45.8,
-      "previousRank": 94,
-      "rank": 93,
-      "change": 1,
+      "previousRank": 93,
+      "rank": 95,
+      "change": -2,
       "components": {
         "scouting": 12,
         "performance": 9.1,
@@ -2154,9 +2202,9 @@
       "affiliate": "Jersey Shore BlueClaws",
       "level": "A+",
       "score": 45.7,
-      "previousRank": 95,
-      "rank": 94,
-      "change": 1,
+      "previousRank": 94,
+      "rank": 96,
+      "change": -2,
       "components": {
         "scouting": 12,
         "performance": 8.5,
@@ -2177,8 +2225,8 @@
       "affiliate": "Clearwater Threshers",
       "level": "A",
       "score": 45.7,
-      "previousRank": 93,
-      "rank": 95,
+      "previousRank": 95,
+      "rank": 97,
       "change": -2,
       "components": {
         "scouting": 12,
@@ -2201,8 +2249,8 @@
       "level": "A",
       "score": 45.6,
       "previousRank": 96,
-      "rank": 96,
-      "change": 0,
+      "rank": 98,
+      "change": -2,
       "components": {
         "scouting": 12,
         "performance": 10.2,
@@ -2224,8 +2272,8 @@
       "level": "A+",
       "score": 45.5,
       "previousRank": 97,
-      "rank": 97,
-      "change": 0,
+      "rank": 99,
+      "change": -2,
       "components": {
         "scouting": 12,
         "performance": 9.2,
@@ -2245,8 +2293,8 @@
       "level": "A+",
       "score": 45.4,
       "previousRank": 98,
-      "rank": 98,
-      "change": 0,
+      "rank": 100,
+      "change": -2,
       "components": {
         "scouting": 12,
         "performance": 8.2,
@@ -2268,8 +2316,8 @@
       "level": "A",
       "score": 45.3,
       "previousRank": 99,
-      "rank": 99,
-      "change": 0,
+      "rank": 101,
+      "change": -2,
       "components": {
         "scouting": 12,
         "performance": 10.1,
@@ -2284,27 +2332,27 @@
       ]
     },
     {
-      "playerId": 702911,
-      "player": "Tristan Garnett",
-      "position": "P",
-      "affiliate": "Lehigh Valley IronPigs",
-      "level": "AAA",
-      "score": 45.3,
-      "previousRank": 100,
-      "rank": 100,
+      "playerId": 684081,
+      "player": "Erick Brito",
+      "position": "SS",
+      "affiliate": "Reading Fightin Phils",
+      "level": "AA",
+      "score": 45.2,
+      "previousRank": null,
+      "rank": 102,
       "change": 0,
       "components": {
         "scouting": 12,
-        "performance": 5.5,
-        "ageLevel": 7.5,
+        "performance": 12.3,
+        "ageLevel": 6.4,
         "sentiment": 10,
-        "movement": 5.3,
-        "risk": 5
+        "movement": 4,
+        "risk": 0.5
       },
       "mediaMentions": 0,
       "reasons": [
-        "Promoted to AAA",
-        "Advanced to AAA"
+        "Major injury risk",
+        "Advanced to AA"
       ]
     },
     {
@@ -2315,8 +2363,8 @@
       "level": "Rookie",
       "score": 45.2,
       "previousRank": 101,
-      "rank": 101,
-      "change": 0,
+      "rank": 103,
+      "change": -2,
       "components": {
         "scouting": 12,
         "performance": 11.5,
@@ -2329,6 +2377,30 @@
       "reasons": []
     },
     {
+      "playerId": 702911,
+      "player": "Tristan Garnett",
+      "position": "P",
+      "affiliate": "Lehigh Valley IronPigs",
+      "level": "AAA",
+      "score": 45.2,
+      "previousRank": 100,
+      "rank": 104,
+      "change": -4,
+      "components": {
+        "scouting": 12,
+        "performance": 5.5,
+        "ageLevel": 7.5,
+        "sentiment": 10,
+        "movement": 5.2,
+        "risk": 5
+      },
+      "mediaMentions": 0,
+      "reasons": [
+        "Promoted to AAA",
+        "Advanced to AAA"
+      ]
+    },
+    {
       "playerId": 700429,
       "player": "MT Morrissey",
       "position": "P",
@@ -2336,8 +2408,8 @@
       "level": "A",
       "score": 45.1,
       "previousRank": 102,
-      "rank": 102,
-      "change": 0,
+      "rank": 105,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 9.6,
@@ -2359,9 +2431,9 @@
       "affiliate": "Lehigh Valley IronPigs",
       "level": "AAA",
       "score": 45,
-      "previousRank": 104,
-      "rank": 103,
-      "change": 1,
+      "previousRank": 103,
+      "rank": 106,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 6.4,
@@ -2384,9 +2456,9 @@
       "affiliate": "Clearwater Threshers",
       "level": "A",
       "score": 45,
-      "previousRank": 103,
-      "rank": 104,
-      "change": -1,
+      "previousRank": 104,
+      "rank": 107,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 8.9,
@@ -2409,8 +2481,8 @@
       "level": "A+",
       "score": 44.8,
       "previousRank": 105,
-      "rank": 105,
-      "change": 0,
+      "rank": 108,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 8.5,
@@ -2430,8 +2502,8 @@
       "level": "A",
       "score": 44.7,
       "previousRank": 106,
-      "rank": 106,
-      "change": 0,
+      "rank": 109,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 9.3,
@@ -2453,8 +2525,8 @@
       "level": "Rookie",
       "score": 44.4,
       "previousRank": 107,
-      "rank": 107,
-      "change": 0,
+      "rank": 110,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 10.7,
@@ -2476,8 +2548,8 @@
       "level": "A+",
       "score": 44.4,
       "previousRank": 108,
-      "rank": 108,
-      "change": 0,
+      "rank": 111,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 8.1,
@@ -2497,8 +2569,8 @@
       "level": "A",
       "score": 44.4,
       "previousRank": 109,
-      "rank": 109,
-      "change": 0,
+      "rank": 112,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 8.8,
@@ -2520,8 +2592,8 @@
       "level": "AA",
       "score": 44.3,
       "previousRank": 110,
-      "rank": 110,
-      "change": 0,
+      "rank": 113,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 6.9,
@@ -2544,8 +2616,8 @@
       "level": "A",
       "score": 44.1,
       "previousRank": 111,
-      "rank": 111,
-      "change": 0,
+      "rank": 114,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 8.7,
@@ -2567,8 +2639,8 @@
       "level": "Rookie",
       "score": 44.1,
       "previousRank": 112,
-      "rank": 112,
-      "change": 0,
+      "rank": 115,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 10.4,
@@ -2590,8 +2662,8 @@
       "level": "AA",
       "score": 44,
       "previousRank": 113,
-      "rank": 113,
-      "change": 0,
+      "rank": 116,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 6.6,
@@ -2614,8 +2686,8 @@
       "level": "Rookie",
       "score": 43.9,
       "previousRank": 114,
-      "rank": 114,
-      "change": 0,
+      "rank": 117,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 10.2,
@@ -2635,8 +2707,8 @@
       "level": "A+",
       "score": 43.8,
       "previousRank": 115,
-      "rank": 115,
-      "change": 0,
+      "rank": 118,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 7.5,
@@ -2656,8 +2728,8 @@
       "level": "A",
       "score": 43.8,
       "previousRank": 116,
-      "rank": 116,
-      "change": 0,
+      "rank": 119,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 7.2,
@@ -2679,8 +2751,8 @@
       "level": "A+",
       "score": 43.8,
       "previousRank": 117,
-      "rank": 117,
-      "change": 0,
+      "rank": 120,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 7.5,
@@ -2700,8 +2772,8 @@
       "level": "AAA",
       "score": 43.4,
       "previousRank": 118,
-      "rank": 118,
-      "change": 0,
+      "rank": 121,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 4,
@@ -2724,8 +2796,8 @@
       "level": "A+",
       "score": 43.2,
       "previousRank": 119,
-      "rank": 119,
-      "change": 0,
+      "rank": 122,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 6.9,
@@ -2745,8 +2817,8 @@
       "level": "AA",
       "score": 43,
       "previousRank": 120,
-      "rank": 120,
-      "change": 0,
+      "rank": 123,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 5.4,
@@ -2769,8 +2841,8 @@
       "level": "Rookie",
       "score": 42.9,
       "previousRank": 121,
-      "rank": 121,
-      "change": 0,
+      "rank": 124,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 9.2,
@@ -2783,6 +2855,29 @@
       "reasons": []
     },
     {
+      "playerId": 699703,
+      "player": "Saul Teran",
+      "position": "P",
+      "affiliate": "Jersey Shore BlueClaws",
+      "level": "A+",
+      "score": 42.9,
+      "previousRank": 125,
+      "rank": 125,
+      "change": 0,
+      "components": {
+        "scouting": 12,
+        "performance": 6.5,
+        "ageLevel": 5.3,
+        "sentiment": 10.1,
+        "movement": 4,
+        "risk": 5
+      },
+      "mediaMentions": 6,
+      "reasons": [
+        "6 recent media mentions"
+      ]
+    },
+    {
       "playerId": 808564,
       "player": "Scott Mudler",
       "position": "C",
@@ -2790,8 +2885,8 @@
       "level": "A+",
       "score": 42.9,
       "previousRank": 122,
-      "rank": 122,
-      "change": 0,
+      "rank": 126,
+      "change": -4,
       "components": {
         "scouting": 12,
         "performance": 5.6,
@@ -2806,29 +2901,6 @@
       ]
     },
     {
-      "playerId": 821310,
-      "player": "Brendan Sweeney",
-      "position": "P",
-      "affiliate": "Clearwater Threshers",
-      "level": "A",
-      "score": 42.8,
-      "previousRank": 123,
-      "rank": 123,
-      "change": 0,
-      "components": {
-        "scouting": 12,
-        "performance": 6.2,
-        "ageLevel": 4.2,
-        "sentiment": 10,
-        "movement": 5.4,
-        "risk": 5
-      },
-      "mediaMentions": 0,
-      "reasons": [
-        "Promoted to Single-A"
-      ]
-    },
-    {
       "playerId": 809131,
       "player": "Jacob Pruitt",
       "position": "P",
@@ -2836,8 +2908,8 @@
       "level": "A",
       "score": 42.8,
       "previousRank": 124,
-      "rank": 124,
-      "change": 0,
+      "rank": 127,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 7.4,
@@ -2852,29 +2924,6 @@
       ]
     },
     {
-      "playerId": 699703,
-      "player": "Saul Teran",
-      "position": "P",
-      "affiliate": "Jersey Shore BlueClaws",
-      "level": "A+",
-      "score": 42.8,
-      "previousRank": 125,
-      "rank": 125,
-      "change": 0,
-      "components": {
-        "scouting": 12,
-        "performance": 6.5,
-        "ageLevel": 5.3,
-        "sentiment": 10,
-        "movement": 4,
-        "risk": 5
-      },
-      "mediaMentions": 4,
-      "reasons": [
-        "4 recent media mentions"
-      ]
-    },
-    {
       "playerId": 829084,
       "player": "Yordanis Guerra",
       "position": "P",
@@ -2882,14 +2931,37 @@
       "level": "A",
       "score": 42.8,
       "previousRank": 126,
-      "rank": 126,
-      "change": 0,
+      "rank": 128,
+      "change": -2,
       "components": {
         "scouting": 12,
         "performance": 6.7,
         "ageLevel": 4.2,
         "sentiment": 10,
         "movement": 4.9,
+        "risk": 5
+      },
+      "mediaMentions": 0,
+      "reasons": [
+        "Promoted to Single-A"
+      ]
+    },
+    {
+      "playerId": 821310,
+      "player": "Brendan Sweeney",
+      "position": "P",
+      "affiliate": "Clearwater Threshers",
+      "level": "A",
+      "score": 42.7,
+      "previousRank": 123,
+      "rank": 129,
+      "change": -6,
+      "components": {
+        "scouting": 12,
+        "performance": 6.2,
+        "ageLevel": 4.2,
+        "sentiment": 10,
+        "movement": 5.3,
         "risk": 5
       },
       "mediaMentions": 0,
@@ -2905,8 +2977,8 @@
       "level": "AAA",
       "score": 42.6,
       "previousRank": 127,
-      "rank": 127,
-      "change": 0,
+      "rank": 130,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 4,
@@ -2930,8 +3002,8 @@
       "level": "AAA",
       "score": 42.6,
       "previousRank": 128,
-      "rank": 128,
-      "change": 0,
+      "rank": 131,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 4,
@@ -2954,8 +3026,8 @@
       "level": "AAA",
       "score": 42.5,
       "previousRank": 129,
-      "rank": 129,
-      "change": 0,
+      "rank": 132,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 4,
@@ -2964,9 +3036,8 @@
         "movement": 4,
         "risk": 5
       },
-      "mediaMentions": 1,
+      "mediaMentions": 0,
       "reasons": [
-        "1 recent media mention",
         "Advanced to AAA"
       ]
     },
@@ -2978,8 +3049,8 @@
       "level": "AAA",
       "score": 42.5,
       "previousRank": 130,
-      "rank": 130,
-      "change": 0,
+      "rank": 133,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 4,
@@ -3001,8 +3072,8 @@
       "level": "A+",
       "score": 42.5,
       "previousRank": 131,
-      "rank": 131,
-      "change": 0,
+      "rank": 134,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 6.2,
@@ -3022,8 +3093,8 @@
       "level": "A+",
       "score": 42.3,
       "previousRank": 132,
-      "rank": 132,
-      "change": 0,
+      "rank": 135,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 6,
@@ -3043,8 +3114,8 @@
       "level": "A",
       "score": 42.1,
       "previousRank": 133,
-      "rank": 133,
-      "change": 0,
+      "rank": 136,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 6,
@@ -3066,8 +3137,8 @@
       "level": "A+",
       "score": 41.9,
       "previousRank": 134,
-      "rank": 134,
-      "change": 0,
+      "rank": 137,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 4.6,
@@ -3089,8 +3160,8 @@
       "level": "A+",
       "score": 41.9,
       "previousRank": 135,
-      "rank": 135,
-      "change": 0,
+      "rank": 138,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 4.5,
@@ -3112,8 +3183,8 @@
       "level": "A+",
       "score": 41.8,
       "previousRank": 136,
-      "rank": 136,
-      "change": 0,
+      "rank": 139,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 5.3,
@@ -3134,9 +3205,9 @@
       "affiliate": "Jersey Shore BlueClaws",
       "level": "A+",
       "score": 41.7,
-      "previousRank": 138,
-      "rank": 137,
-      "change": 1,
+      "previousRank": 137,
+      "rank": 140,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 5.2,
@@ -3157,9 +3228,9 @@
       "affiliate": "Clearwater Threshers",
       "level": "A",
       "score": 41.6,
-      "previousRank": 137,
-      "rank": 138,
-      "change": -1,
+      "previousRank": 138,
+      "rank": 141,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 5.5,
@@ -3182,8 +3253,8 @@
       "level": "A+",
       "score": 41.5,
       "previousRank": 139,
-      "rank": 139,
-      "change": 0,
+      "rank": 142,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 5,
@@ -3205,8 +3276,8 @@
       "level": "Rookie",
       "score": 41.5,
       "previousRank": 140,
-      "rank": 140,
-      "change": 0,
+      "rank": 143,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 7.8,
@@ -3228,8 +3299,8 @@
       "level": "A",
       "score": 41.5,
       "previousRank": 141,
-      "rank": 141,
-      "change": 0,
+      "rank": 144,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 5.8,
@@ -3251,8 +3322,8 @@
       "level": "Rookie",
       "score": 41.3,
       "previousRank": 142,
-      "rank": 142,
-      "change": 0,
+      "rank": 145,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 7.6,
@@ -3272,8 +3343,8 @@
       "level": "A",
       "score": 41.1,
       "previousRank": 143,
-      "rank": 143,
-      "change": 0,
+      "rank": 146,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 5.9,
@@ -3293,8 +3364,8 @@
       "level": "A",
       "score": 40.9,
       "previousRank": 144,
-      "rank": 144,
-      "change": 0,
+      "rank": 147,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 4.7,
@@ -3316,8 +3387,8 @@
       "level": "A",
       "score": 40.7,
       "previousRank": 145,
-      "rank": 145,
-      "change": 0,
+      "rank": 148,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 5.5,
@@ -3335,16 +3406,16 @@
       "position": "P",
       "affiliate": "Clearwater Threshers",
       "level": "A",
-      "score": 40.6,
+      "score": 40.5,
       "previousRank": 146,
-      "rank": 146,
-      "change": 0,
+      "rank": 149,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 4,
         "ageLevel": 4.2,
         "sentiment": 10,
-        "movement": 5.4,
+        "movement": 5.3,
         "risk": 5
       },
       "mediaMentions": 0,
@@ -3360,8 +3431,8 @@
       "level": "A+",
       "score": 40.3,
       "previousRank": 147,
-      "rank": 147,
-      "change": 0,
+      "rank": 150,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 4,
@@ -3381,8 +3452,8 @@
       "level": "A",
       "score": 40.2,
       "previousRank": 148,
-      "rank": 148,
-      "change": 0,
+      "rank": 151,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 4,
@@ -3404,8 +3475,8 @@
       "level": "A",
       "score": 40.2,
       "previousRank": 149,
-      "rank": 149,
-      "change": 0,
+      "rank": 152,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 4,
@@ -3414,8 +3485,9 @@
         "movement": 5,
         "risk": 5
       },
-      "mediaMentions": 0,
+      "mediaMentions": 1,
       "reasons": [
+        "1 recent media mention",
         "Promoted to Single-A"
       ]
     },
@@ -3427,8 +3499,8 @@
       "level": "Rookie",
       "score": 40.2,
       "previousRank": 150,
-      "rank": 150,
-      "change": 0,
+      "rank": 153,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 6.5,
@@ -3448,8 +3520,8 @@
       "level": "A",
       "score": 40.2,
       "previousRank": 151,
-      "rank": 151,
-      "change": 0,
+      "rank": 154,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 4,
@@ -3471,8 +3543,8 @@
       "level": "A",
       "score": 40.1,
       "previousRank": 152,
-      "rank": 152,
-      "change": 0,
+      "rank": 155,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 4.7,
@@ -3481,9 +3553,8 @@
         "movement": 4.2,
         "risk": 5
       },
-      "mediaMentions": 1,
+      "mediaMentions": 0,
       "reasons": [
-        "1 recent media mention",
         "Promoted to Single-A"
       ]
     },
@@ -3495,8 +3566,8 @@
       "level": "Rookie",
       "score": 39.6,
       "previousRank": 153,
-      "rank": 153,
-      "change": 0,
+      "rank": 156,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 5.9,
@@ -3518,8 +3589,8 @@
       "level": "Rookie",
       "score": 39.5,
       "previousRank": 154,
-      "rank": 154,
-      "change": 0,
+      "rank": 157,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 5.8,
@@ -3539,8 +3610,8 @@
       "level": "A",
       "score": 39.4,
       "previousRank": 155,
-      "rank": 155,
-      "change": 0,
+      "rank": 158,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 4,
@@ -3562,8 +3633,8 @@
       "level": "A",
       "score": 39.2,
       "previousRank": 156,
-      "rank": 156,
-      "change": 0,
+      "rank": 159,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 4,
@@ -3583,8 +3654,8 @@
       "level": "A",
       "score": 39.2,
       "previousRank": 157,
-      "rank": 157,
-      "change": 0,
+      "rank": 160,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 4,
@@ -3604,8 +3675,8 @@
       "level": "A",
       "score": 39.2,
       "previousRank": 158,
-      "rank": 158,
-      "change": 0,
+      "rank": 161,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 4,
@@ -3625,8 +3696,8 @@
       "level": "Rookie",
       "score": 38.3,
       "previousRank": 159,
-      "rank": 159,
-      "change": 0,
+      "rank": 162,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 4.6,
@@ -3648,8 +3719,8 @@
       "level": "Rookie",
       "score": 38,
       "previousRank": 160,
-      "rank": 160,
-      "change": 0,
+      "rank": 163,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 4.3,
@@ -3669,8 +3740,8 @@
       "level": "Rookie",
       "score": 37.7,
       "previousRank": 161,
-      "rank": 161,
-      "change": 0,
+      "rank": 164,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 4,
@@ -3690,8 +3761,8 @@
       "level": "Rookie",
       "score": 37.7,
       "previousRank": 162,
-      "rank": 162,
-      "change": 0,
+      "rank": 165,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 4,
@@ -3711,8 +3782,8 @@
       "level": "Rookie",
       "score": 37.7,
       "previousRank": 163,
-      "rank": 163,
-      "change": 0,
+      "rank": 166,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 4,
@@ -3732,8 +3803,8 @@
       "level": "Rookie",
       "score": 37.7,
       "previousRank": 164,
-      "rank": 164,
-      "change": 0,
+      "rank": 167,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 4,
@@ -3755,8 +3826,8 @@
       "level": "Rookie",
       "score": 37.7,
       "previousRank": 165,
-      "rank": 165,
-      "change": 0,
+      "rank": 168,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 4,
@@ -3778,8 +3849,8 @@
       "level": "Rookie",
       "score": 37.7,
       "previousRank": 166,
-      "rank": 166,
-      "change": 0,
+      "rank": 169,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 4,
@@ -3799,8 +3870,8 @@
       "level": "Rookie",
       "score": 37.7,
       "previousRank": 167,
-      "rank": 167,
-      "change": 0,
+      "rank": 170,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 4,
@@ -3823,8 +3894,8 @@
       "level": "Rookie",
       "score": 37.7,
       "previousRank": 168,
-      "rank": 168,
-      "change": 0,
+      "rank": 171,
+      "change": -3,
       "components": {
         "scouting": 12,
         "performance": 4,
