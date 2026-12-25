@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T17:16:45.026Z",
+  "updatedAt": "2026-12-25T17:14:37.708Z",
   "records": [
     {
       "playerId": 683569,
@@ -9,9 +9,9 @@
       "injury": "Not publicly disclosed",
       "timeline": "7-day injured list; no public return date",
       "status": "Jersey Shore BlueClaws placed SS Jose Colmenares on the 7-day injured list.",
-      "source": "https://statsapi.mlb.com/api/v1/transactions?teamId=427&startDate=2025-12-24&endDate=2026-12-24",
+      "source": "https://statsapi.mlb.com/api/v1/transactions?teamId=427&startDate=2025-12-25&endDate=2026-12-25",
       "transactionDate": "2026-05-25",
-      "lastUpdated": "2026-12-24T17:16:42.565Z",
+      "lastUpdated": "2026-12-25T17:14:35.603Z",
       "injurySourceType": "official-transaction"
     },
     {
@@ -22,9 +22,9 @@
       "injury": "Not publicly disclosed",
       "timeline": "7-day injured list; no public return date",
       "status": "Jersey Shore BlueClaws placed RHP Ryan Degges on the 7-day injured list.",
-      "source": "https://statsapi.mlb.com/api/v1/transactions?teamId=427&startDate=2025-12-24&endDate=2026-12-24",
+      "source": "https://statsapi.mlb.com/api/v1/transactions?teamId=427&startDate=2025-12-25&endDate=2026-12-25",
       "transactionDate": "2026-05-17",
-      "lastUpdated": "2026-12-24T17:16:42.565Z",
+      "lastUpdated": "2026-12-25T17:14:35.603Z",
       "injurySourceType": "official-transaction"
     },
     {
@@ -35,9 +35,9 @@
       "injury": "Not publicly disclosed",
       "timeline": "7-day injured list; no public return date",
       "status": "Lehigh Valley IronPigs placed RF Pedro León on the 7-day injured list.",
-      "source": "https://statsapi.mlb.com/api/v1/transactions?teamId=1410&startDate=2025-12-24&endDate=2026-12-24",
+      "source": "https://statsapi.mlb.com/api/v1/transactions?teamId=1410&startDate=2025-12-25&endDate=2026-12-25",
       "transactionDate": "2026-04-11",
-      "lastUpdated": "2026-12-24T17:16:42.557Z",
+      "lastUpdated": "2026-12-25T17:14:35.561Z",
       "injurySourceType": "official-transaction"
     }
   ],
